@@ -4,6 +4,19 @@
 <meta http-equiv="Cache-Control" content="no-transform" />
 <meta http-equiv="Cache-Control" content="no-siteapp" />
 
+<script>
+  (function () {
+    var root = document.documentElement;
+    var stored = null;
+    try { stored = localStorage.getItem('theme'); } catch (e) {}
+    var theme = (stored === 'dark' || stored === 'light')
+      ? stored
+      : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    root.setAttribute('data-theme', theme);
+    root.style.colorScheme = theme;
+  })();
+</script>
+
 {{- $themeColor := .Site.Params.themeColor | default "#067a92" -}}
 <meta name="theme-color" content="{{ $themeColor }}" />
 <meta name="msapplication-navbutton-color" content="{{ $themeColor }}">

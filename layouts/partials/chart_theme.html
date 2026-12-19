@@ -1,0 +1,59 @@
+<script>
+  (function () {
+    function cssVar(name, fallback) {
+      var value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+      return value || fallback;
+    }
+
+    window.buildChartThemeOptions = function () {
+      var text = cssVar('--color-text', '#0f1b33');
+      var heading = cssVar('--color-heading', '#0f1b33');
+      var muted = cssVar('--color-muted', '#5d6f88');
+      var border = cssVar('--color-border-strong', 'rgba(21, 42, 74, 0.18)');
+      var grid = cssVar('--color-border', 'rgba(21, 42, 74, 0.11)');
+      var surface = cssVar('--color-surface', '#ffffff');
+
+      return {
+        chart: {
+          backgroundColor: 'transparent',
+          style: { color: text }
+        },
+        title: {
+          style: { color: heading }
+        },
+        subtitle: {
+          style: { color: muted }
+        },
+        xAxis: {
+          labels: { style: { color: muted } },
+          title: { style: { color: muted } },
+          lineColor: border,
+          tickColor: border,
+          gridLineColor: grid
+        },
+        yAxis: {
+          labels: { style: { color: muted } },
+          title: { style: { color: muted } },
+          gridLineColor: grid
+        },
+        legend: {
+          itemStyle: { color: text },
+          itemHoverStyle: { color: cssVar('--color-primary-dark', '#056478') },
+          itemHiddenStyle: { color: cssVar('--color-faint', '#8ea0b8') }
+        },
+        credits: {
+          style: { color: muted }
+        },
+        tooltip: {
+          backgroundColor: surface,
+          borderColor: border,
+          style: { color: text }
+        }
+      };
+    };
+
+    if (window.Highcharts) {
+      Highcharts.setOptions(window.buildChartThemeOptions());
+    }
+  })();
+</script>

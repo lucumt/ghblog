@@ -9,6 +9,7 @@
 <script src="{{ "lib/highcharts/highcharts.js" | relURL }}"></script>
 <script src="{{ "lib/highcharts/modules/wordcloud.js" | relURL }}"></script>
 <script src="{{ "lib/highcharts/modules/treemap.js" | relURL }}"></script>
+{{ partial "chart_theme.html" . }}
 <script type="text/javascript">
 const chartPrimaryColor = "{{ $chartPrimary }}";
 Highcharts.setOptions({

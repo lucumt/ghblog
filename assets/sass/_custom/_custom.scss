@@ -81,11 +81,11 @@ figcaption {
 }
 
 .codetabs {
-	border: 1px solid rgba(211, 220, 228, 1.00);
+	border: 1px solid var(--color-border-strong);
 }
 
 .codetabs .codetabs-header {
-	background: #f7f8f9;
+	background: var(--color-surface-soft);
 }
 
 .codetabs .codetabs-header .tab {
@@ -93,9 +93,9 @@ figcaption {
 	padding: 3px 20px;
 	cursor: pointer;
 	opacity: 0.5;
-	border-right: 1px solid rgba(211, 220, 228, 1.00);
-	border-bottom: 1px solid rgba(211, 220, 228, 1.00);
-	background-color: #f7f7f7;
+	border-right: 1px solid var(--color-border);
+	border-bottom: 1px solid var(--color-border);
+	background-color: var(--color-surface-soft);
 	font-weight: bold;
 	font-size: 13px;
 }
@@ -104,8 +104,8 @@ figcaption {
 	border-bottom: 0px;
 	cursor: default;
 	opacity: 1;
-	background: #fff;
-	color: #2674ba;
+	background: var(--color-surface);
+	color: var(--color-primary-dark);
 }
 
 .codetabs .codetabs-body{
@@ -121,7 +121,7 @@ figcaption {
 }
 
 details > .title > a {
-  background-color: #f5f5f5;
+  background-color: var(--color-surface-soft);
   padding: 2px 4px;
   font-weight: bold;
 }

@@ -28,6 +28,7 @@ body {
   font-weight: 400;
   line-height: 1.9;
   -webkit-font-smoothing: antialiased;
+  transition: background-color var(--transition-base), color var(--transition-base);
 }
 
 ::selection {
@@ -168,6 +169,61 @@ img {
   }
 }
 
+.header .header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  color: var(--color-text-soft);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  box-shadow: var(--shadow-xs);
+  cursor: pointer;
+  transition: color var(--transition-fast), background var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast), box-shadow var(--transition-fast);
+
+  &:hover {
+    color: var(--color-primary-dark);
+    background: var(--color-primary-softer);
+    border-color: var(--color-primary-border);
+    transform: translateY(-1px);
+  }
+
+  &:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+
+  .theme-icon {
+    display: block;
+    flex: 0 0 auto;
+  }
+
+  .theme-icon-sun {
+    display: none;
+  }
+}
+
+:root[data-theme="dark"] .theme-toggle {
+  .theme-icon-moon {
+    display: none;
+  }
+
+  .theme-icon-sun {
+    display: block;
+  }
+}
+
 .language-selector .languages-list {
   background: var(--color-primary-soft);
   border-radius: var(--radius-pill);
@@ -274,12 +330,12 @@ img {
 
 .btn-primary {
   color: var(--color-on-primary);
-  background: var(--color-primary-dark);
+  background: var(--color-primary-solid);
   box-shadow: var(--shadow-sm);
 
   &:hover {
     color: var(--color-on-primary);
-    background: var(--color-primary);
+    background: var(--color-primary-solid-hover);
     transform: translateY(-2px);
     box-shadow: var(--shadow-md);
   }
@@ -519,7 +575,7 @@ img {
 
   &:hover {
     color: var(--color-on-primary);
-    background: var(--color-primary-dark);
+    background: var(--color-primary-solid);
   }
 
   &.post-cat-muted {
@@ -734,8 +790,8 @@ img {
 
     &:hover {
       color: var(--color-on-primary);
-      background: var(--color-primary-dark);
-      border-color: var(--color-primary-dark);
+      background: var(--color-primary-solid);
+      border-color: var(--color-primary-solid);
       transform: translateY(-2px);
     }
   }
@@ -1796,7 +1852,7 @@ input[type="radio"].toggle:checked + .toggle-btn {
   flex: 0 0 auto;
   padding: 0 26px;
   color: var(--color-on-primary);
-  background: var(--color-primary-dark);
+  background: var(--color-primary-solid);
   border: 0;
   border-radius: var(--radius-pill);
   font-family: var(--font-sans);
@@ -1806,7 +1862,7 @@ input[type="radio"].toggle:checked + .toggle-btn {
   transition: background var(--transition-fast), transform var(--transition-fast);
 
   &:hover {
-    background: var(--color-primary-dark);
+    background: var(--color-primary-solid-hover);
     transform: translateY(-1px);
   }}
 
@@ -1877,7 +1933,7 @@ input[type="radio"].toggle:checked + .toggle-btn {
     margin-top: 14px;
     padding: 9px 20px;
     color: var(--color-on-primary);
-    background: var(--color-primary-dark);
+    background: var(--color-primary-solid);
     border-radius: var(--radius-pill);
     font-size: 14px;
     font-weight: 600;
@@ -1919,7 +1975,7 @@ body.is-article .reading-progress {
   padding: 0;
   overflow: hidden;
   color: var(--color-on-primary);
-  background: var(--color-primary-dark);
+  background: var(--color-primary-solid);
   border-radius: 50%;
   box-shadow: var(--shadow-md);
   line-height: 46px;
@@ -1928,7 +1984,7 @@ body.is-article .reading-progress {
 
   &:hover {
     color: var(--color-on-primary);
-    background: var(--color-primary);
+    background: var(--color-primary-solid-hover);
     transform: translateY(-3px);
   }
 
@@ -1936,6 +1992,106 @@ body.is-article .reading-progress {
     font-size: 16px;
     vertical-align: middle;
   }
+}
+
+// ---------- Theme compatibility ----------
+// Prism loads its solarized-light theme after the main stylesheet, so these
+// rules use :root to win the cascade and follow the active color scheme.
+:root code[class*="language-"],
+:root pre[class*="language-"] {
+  color: var(--color-syntax-text);
+}
+
+:root pre[class*="language-"] {
+  background-color: var(--color-code-bg);
+}
+
+:root .token.cdata,
+:root .token.comment,
+:root .token.doctype,
+:root .token.prolog {
+  color: var(--color-syntax-comment);
+}
+
+:root .token.punctuation {
+  color: var(--color-syntax-punctuation);
+}
+
+:root .token.boolean,
+:root .token.constant,
+:root .token.deleted,
+:root .token.number,
+:root .token.property,
+:root .token.symbol,
+:root .token.tag {
+  color: var(--color-syntax-number);
+}
+
+:root .token.attr-name,
+:root .token.builtin,
+:root .token.char,
+:root .token.inserted,
+:root .token.selector,
+:root .token.string,
+:root .token.url {
+  color: var(--color-syntax-string);
+}
+
+:root .token.entity {
+  color: var(--color-syntax-text);
+  background: var(--color-syntax-entity-bg);
+}
+
+:root .token.atrule,
+:root .token.attr-value,
+:root .token.keyword {
+  color: var(--color-syntax-keyword);
+}
+
+:root .token.class-name,
+:root .token.function {
+  color: var(--color-syntax-function);
+}
+
+:root .token.important,
+:root .token.regex,
+:root .token.variable {
+  color: var(--color-syntax-variable);
+}
+
+:root .line-numbers .line-numbers-rows > span::before {
+  color: var(--color-faint);
+}
+
+// Legacy components that still hard-code light colors.
+.post-outdated {
+  .hint {
+    background-color: var(--color-info-bg);
+    border-color: var(--color-info-border);
+    border-left-color: var(--color-info-border);
+  }
+
+  .warn {
+    background-color: var(--color-warn-bg);
+    border-color: var(--color-warn-border);
+    border-left-color: var(--color-warn-border);
+  }
+}
+
+details.admonition > summary::after {
+  color: var(--color-muted);
+}
+
+.post-content kbd {
+  color: var(--color-text);
+  background-color: var(--color-surface-soft);
+  border-color: var(--color-border-strong);
+  border-bottom-color: var(--color-border-strong);
+  box-shadow: inset 0 -1px 0 var(--color-border-strong);
+}
+
+:root[data-theme="dark"] .slideout-panel {
+  background-color: var(--color-bg);
 }
 
 // ---------- Responsive ----------
@@ -1976,6 +2132,10 @@ body.is-article .reading-progress {
 
 @include max-screen() {
   .header {
+    display: none;
+  }
+
+  .github-fork-ribbon {
     display: none;
   }
 
@@ -2023,8 +2183,16 @@ body.is-article .reading-progress {
       }
     }
 
-    .mobile-navbar-icon {
+    .theme-toggle {
       order: 2;
+      width: 36px;
+      height: 36px;
+      margin-right: 2px;
+      box-shadow: none;
+    }
+
+    .mobile-navbar-icon {
+      order: 3;
       float: none;
       width: 44px;
       height: 56px;
