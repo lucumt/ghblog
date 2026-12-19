@@ -8,8 +8,11 @@
   transform: translateX(-50%);
 }
 
-.image-border img {
+.image-border img,
+.single-post .post-content img,
+.single-page .post-content img {
   border: 1px dashed #a9a4a4;
+  border-radius: 0;
 }
 
 div[id^=flow_] {
@@ -36,8 +39,12 @@ figure.center {
     text-align: center;
 }
 
-figure img {
-  border: 0
+figure img,
+.image-border figure img,
+.single-post .post-content figure img,
+.single-page .post-content figure img {
+  border: 0;
+  border-radius: var(--radius-sm);
 }
 
 figure figcaption h4 {
