@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <title>Hugo博客改版升级记录 - 飞狐的部落格</title>
+  <meta name="renderer" content="webkit" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+
+<meta http-equiv="Cache-Control" content="no-transform" />
+<meta http-equiv="Cache-Control" content="no-siteapp" /><meta name="theme-color" content="#067a92" />
+<meta name="msapplication-navbutton-color" content="#067a92">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="#067a92">
+
+
+<meta name="author" content="Rosen Lu" /><meta name="description" content="记录个人Hugo博客的改版升级过程，对比当前代码与master分支的主要改进点，并对主页、归档、标签、分类页面进行新旧版本截图对比" /><meta name="keywords" content="hugo,even,主题,博客改版,网站优化" />
+<meta name="generator" content="Hugo0.170.0with theme even" />
+
+
+<link rel="canonical" href="https://lucumt.info/post/hugo/hugo-website-upgrade/" />
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#067a92">
+
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+<link href="/sass/main.min.0f04431c78972623738451de050501e79b554b40bce684b94d243628a0ddedf9.css" rel="stylesheet">
+<link href="/lib/fancybox/jquery.fancybox-3.1.20.min.css" rel="stylesheet"><meta property="og:url" content="https://lucumt.info/post/hugo/hugo-website-upgrade/">
+	<meta property="og:site_name" content="飞狐的部落格">
+	<meta property="og:title" content="Hugo博客改版升级记录">
+	<meta property="og:description" content="记录个人Hugo博客的改版升级过程，对比当前代码与master分支的主要改进点，并对主页、归档、标签、分类页面进行新旧版本截图对比">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2026-12-19T21:10:00+08:00">
+		<meta property="article:modified_time" content="2026-12-19T21:45:00+08:00">
+		<meta property="article:tag" content="Hugo">
+		<meta property="article:tag" content="Go">
+
+	<meta itemprop="name" content="Hugo博客改版升级记录">
+	<meta itemprop="description" content="记录个人Hugo博客的改版升级过程，对比当前代码与master分支的主要改进点，并对主页、归档、标签、分类页面进行新旧版本截图对比">
+	<meta itemprop="datePublished" content="2026-12-19T21:10:00+08:00">
+	<meta itemprop="dateModified" content="2026-12-19T21:45:00+08:00">
+	<meta itemprop="wordCount" content="2974">
+	<meta itemprop="keywords" content="hugo,even,主题,博客改版,网站优化">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="Hugo博客改版升级记录">
+	<meta name="twitter:description" content="记录个人Hugo博客的改版升级过程，对比当前代码与master分支的主要改进点，并对主页、归档、标签、分类页面进行新旧版本截图对比">
+
+<!--[if lte IE 9]>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/classlist/1.1.20170427/classList.min.js"></script>
+<![endif]-->
+
+<!--[if lt IE 9]>
+  <script src="https://cdn.jsdelivr.net/npm/html5shiv@3.7.3/dist/html5shiv.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/respond.js@1.4.2/dest/respond.min.js"></script>
+<![endif]-->
+</head>
+<body class="is-article">
+    
+    <a class="github-fork-ribbon" href="https://github.com/lucumt/ghblog" title="https://github.com/lucumt/ghblog" target="_blank" rel="noopener">
+      <img style="position: fixed; top: 0; right: 0; border: 0; z-index: 9999;"
+           src="/blog_img/forkme_right_gray.png"
+           alt="Fork me on GitHub">
+    </a><div class="reading-progress" aria-hidden="true"><span></span></div><div id="mobile-navbar" class="mobile-navbar">
+  <div class="mobile-header-logo">
+    <a href="/" class="logo">Rosen&#39;s World</a>
+  </div>
+  <div class="mobile-navbar-icon">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</div>
+<nav id="mobile-menu" class="mobile-menu slideout-menu">
+  <ul class="mobile-menu-list">
+    <a href="/">
+        <li class="mobile-menu-item">主页</li>
+      </a><a href="/post/">
+        <li class="mobile-menu-item">归档</li>
+      </a><a href="/categories/">
+        <li class="mobile-menu-item">分类</li>
+      </a><a href="/tags/">
+        <li class="mobile-menu-item">标签</li>
+      </a><a href="/about/">
+        <li class="mobile-menu-item">关于我</li>
+      </a><a href="/search/">
+        <li class="mobile-menu-item">搜索</li>
+      </a><a href="https://tech.lucumt.info">
+        <li class="mobile-menu-item">外链</li>
+      </a>
+  </ul>
+
+  
+
+
+</nav>
+<div class="container" id="mobile-panel"><header id="header" class="header"><div class="logo-wrapper">
+  <a href="/" class="logo">Rosen&#39;s World</a><span class="logo-tagline">记录技术 · 分享思考</span></div>
+
+
+
+
+
+<nav class="site-navbar"><ul id="menu" class="menu">
+    <li class="menu-item">
+        <a class="menu-item-link" href="/">主页</a>
+      </li><li class="menu-item">
+        <a class="menu-item-link" href="/post/">归档</a>
+      </li><li class="menu-item">
+        <a class="menu-item-link" href="/categories/">分类</a>
+      </li><li class="menu-item">
+        <a class="menu-item-link" href="/tags/">标签</a>
+      </li><li class="menu-item">
+        <a class="menu-item-link" href="/about/">关于我</a>
+      </li><li class="menu-item">
+        <a class="menu-item-link" href="/search/">搜索</a>
+      </li><li class="menu-item">
+        <a class="menu-item-link" href="https://tech.lucumt.info" target="_blank" rel="noopener">外链</a>
+      </li>
+  </ul>
+</nav>
+    </header><main id="main" class="main">
+      <div class="content-wrapper">
+        <div id="content" class="content">
+          <article class="post single-post">
+    <div class="post-body">
+      
+      <header class="post-header">
+        <div class="post-card-top">
+          <div class="post-categories"><a class="post-cat" href="/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/">个人博客</a>
+          </div>
+          <span class="post-reading">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            6 分钟阅读
+          </span>
+        </div>
+        <h1 class="post-title">Hugo博客改版升级记录</h1>
+
+        <div class="post-meta">
+          <span class="post-time">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 11h18"></path></svg>
+            <time datetime="2026-12-19">2026-12-19</time>
+          </span>
+          <span id="busuanzi_container_page_pv" class="more-meta"> <span id="busuanzi_value_page_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次阅读 </span>
+        </div>
+      </header>
+
+      
+      
+      <div class="post-content">
+        <div class="admonition warning"><p class="admonition-title">说明</p>
+<p>本文主要由AI生成，介意者勿看。</p>
+</div>
+<p>近期基于原有的 <a href="https://github.com/olOwOlo/hugo-theme-even">Even</a> 主题，对个人博客做了一次较大规模的改版升级。升级的主要原因在于：原有的博客样式已经有五年没有更新，且内容较为朴素单调，已经难以满足当前的阅读体验和视觉呈现需求。因此，这次改造不仅重新设计了页面的视觉风格与信息布局，还一并完成了 Hugo 高版本兼容、SCSS 模块化以及内容配置清理等工作。本文基于修改前后的代码比较，总结主要改进点，再通过新旧版本截图对主页、归档、标签和分类页面进行对比。</p>
+<h2 id="代码层面的改进">代码层面的改进</h2>
+<p>本次改造共修改了 65 个已跟踪文件，并新增了 <code>assets/sass/_css-variables.scss</code>、<code>assets/sass/_partial/_beautify.scss</code>、<code>layouts/partials/post/status-icon.html</code> 等核心文件。对比 <a href="https://github.com/lucumt/ghblog">lucumt/ghblog</a> 的 <code>master</code> 分支（提交 <code>7917e80f</code>），主要改进集中在以下几个方面。</p>
+<h3 id="视觉风格与设计令牌">视觉风格与设计令牌</h3>
+<ul>
+<li>引入 <code>assets/sass/_css-variables.scss</code> 作为全站设计令牌，将品牌色、文字色、背景色、边框、阴影、圆角、字体和过渡动画统一为 CSS 自定义属性。</li>
+<li>新增 <code>assets/sass/_partial/_beautify.scss</code> 完成整体视觉刷新，组件样式统一引用设计令牌，减少硬编码颜色。</li>
+<li>配色参考 <a href="https://tech.lucumt.info/">tech.lucumt.info</a> 的浅色蓝青风格：
+<ul>
+<li>页面背景：<code>#f4f8fd</code>，配合 <code>#f7fbff</code> 到 <code>#edf3fa</code> 的柔和渐变</li>
+<li>正文与标题：<code>#0f1b33</code></li>
+<li>主色：<code>#067a92</code>，强调色：<code>#0b7a5d</code></li>
+<li>代码块背景：<code>#e3eef9</code></li>
+</ul>
+</li>
+<li>字体栈调整为 <code>Noto Sans SC / PingFang SC / Microsoft YaHei / system-ui</code> 等更适合中文阅读的组合，并增加响应式断点与 <code>prefers-reduced-motion</code> 支持。</li>
+<li><code>config.toml</code> 新增 <code>themeColor = &quot;#067a92&quot;</code>，动态控制浏览器 <code>theme-color</code> 与导航栏颜色。</li>
+</ul>
+<h3 id="首页与全局框架">首页与全局框架</h3>
+<ul>
+<li>首页新增 Hero 区域（<code>layouts/index.html</code>），展示博客定位、引导按钮、文章/分类/标签统计以及代码卡片视觉元素。</li>
+<li>新增“最新文章”分区标题与“查看全部”入口，文章列表改为卡片式摘要（<code>layouts/post/summary.html</code>），包含分类标签、日期、预计阅读时间、摘要和“阅读全文”入口。</li>
+<li>Header 改为吸顶毛玻璃样式，菜单高亮规则更精确：首页及顶层菜单页面按精确路径高亮，<code>content/post/</code> 下的文章详情页不高亮任何菜单，分类和标签的子详情页则高亮对应的“分类”或“标签”菜单；同时增加 Logo 副标题 <code>记录技术 · 分享思考</code>，外链自动在新窗口打开，并移除了旧版的 GitHub Fork 角标。</li>
+<li>文章页顶部新增阅读进度条（<code>reading-progress</code>），滚动时 Header 自动切换阴影状态。</li>
+<li>重构 Footer 布局，增加“关注我”社交链接分区、版权信息和顶部渐隐渐变背景。</li>
+</ul>
+<h3 id="文章详情页与搜索页">文章详情页与搜索页</h3>
+<ul>
+<li>文章详情页（<code>layouts/post/single.html</code>）重排头部信息，展示分类胶囊、阅读时长、带图标的发布时间和标签列表。</li>
+<li>文章目录由原先的绝对定位浮动方案改为右侧粘性侧栏（<code>.post-sidebar</code>），配合 <code>assets/js/even.js</code> 中的目录高亮逻辑，在长文章中保持目录可见。</li>
+<li>优化正文排版，包括标题锚点、引用块、表格、行内代码、代码块、代码复制按钮、图片圆角和上下篇文章卡片。</li>
+<li>搜索页（<code>layouts/_default/search.html</code>）重构为统一的页面头部、带提交按钮的搜索框以及卡片式搜索结果。</li>
+<li>单页模板（<code>layouts/_default/single.html</code>）补充页面头部与描述信息展示。</li>
+</ul>
+<h3 id="归档分类标签与图表">归档、分类、标签与图表</h3>
+<ul>
+<li>归档、分类、标签页面顶部统一为紧凑的汇总工具栏：
+<ul>
+<li>将“列表/统计（图表）”切换按钮与“共计 xxx 篇文章/个分类/个标签”合并到同一行，按钮位于统计文字左侧</li>
+<li>移除原先大号加粗的“文章归档/文章分类/文章标签”标题</li>
+</ul>
+</li>
+<li>归档列表（<code>layouts/partials/section_list.html</code>）优化年份标题样式与分隔线、文章行卡片样式和悬停反馈，并为日期列设置等宽数字对齐。</li>
+<li>分类/标签列表（<code>layouts/_default/terms.html</code>）由旧版的云状排列改为响应式卡片网格，卡片展示名称与文章数量，悬停时增加强调边框与位移效果。</li>
+<li>文章状态图标改进：
+<ul>
+<li>使用直观的 SVG 图标替代原先的 <code>○</code> / <code>■</code> 符号</li>
+<li>草稿使用琥珀色铅笔图标，已发布文章使用绿色对勾图标，并补充 <code>title</code> 与 <code>aria-label</code> 提示</li>
+<li>仅当当前列表包含草稿文章时才显示文章类型图标</li>
+</ul>
+</li>
+<li>Highcharts 统计图容器统一加上方形边框（<code>border-radius: 0</code>），并调整首个图表与工具栏之间的间距。</li>
+<li>将 Highcharts 脚本从 CDN 引用改为本地静态资源（<code>static/lib/highcharts/</code>，v13.1.1），避免本地预览或 CDN 校验失败导致 <code>Highcharts is not defined</code> 错误，确保归档、分类、标签页的统计图均可正常打开。</li>
+<li>图表配色与当前主题统一：
+<ul>
+<li>归档、分类、标签图表中的旧绿色 <code>#16982B</code>（<code>rgb(22, 152, 43)</code>）替换为主色调 <code>#067a92</code></li>
+<li>分类和标签页面中可钻取的矩形树图改用低饱和度的蓝青、青绿、灰蓝与暖沙色调色板，避免原先亮红、亮紫带来的强烈视觉冲突</li>
+</ul>
+</li>
+</ul>
+<h3 id="交互脚本优化">交互脚本优化</h3>
+<ul>
+<li><code>assets/js/main.js</code> 新增阅读进度条和 Header 吸顶状态更新逻辑。</li>
+<li><code>assets/js/even.js</code> 简化目录定位逻辑，配合 CSS 粘性侧栏实现目录高亮；移动端侧滑菜单宽度改为从 CSS 变量 <code>--slideout-width</code> 读取。</li>
+<li>所有页面统一支持响应式布局、移动端导航、返回顶部按钮与语言选择器样式。</li>
+</ul>
+<h3 id="hugo-高版本兼容与构建维护">Hugo 高版本兼容与构建维护</h3>
+<ul>
+<li>GitHub Actions 工作流中的 Hugo 版本由 <code>0.126.1</code> 升级为 <code>0.170.0</code>，与本地构建版本保持一致。</li>
+<li>迁移 <code>config.toml</code> 中已废弃的配置项：
+<ul>
+<li><code>languageCode</code> → <code>locale</code></li>
+<li><code>paginate</code> → <code>[pagination] pagerSize</code></li>
+<li><code>pygments*</code> → <code>[markup.highlight]</code></li>
+<li><code>googleAnalytics</code> → <code>[services.googleAnalytics]</code></li>
+<li>修正 <code>[param.author]</code> 为 <code>[params.author]</code></li>
+</ul>
+</li>
+<li>替换模板中已移除或废弃的 Hugo API：
+<ul>
+<li><code>.Site.Author.name</code> → <code>.Site.Params.author.name</code></li>
+<li><code>.Site.IsMultiLingual</code> → <code>hugo.IsMultilingual</code></li>
+<li><code>.Site.LanguageCode</code> → <code>.Site.Language.Locale</code></li>
+<li><code>.Site.Hugo.Version</code> → <code>hugo.Version</code></li>
+<li><code>.Site.GoogleAnalytics</code> → <code>site.Config.Services.GoogleAnalytics.ID</code></li>
+<li><code>.Site.BuildDrafts</code> → 基于当前列表是否包含草稿页面进行判断</li>
+</ul>
+</li>
+<li>修复内容文件中的 YAML front matter 问题：重复的 <code>tags</code> 字段、非法日期格式（如 <code>09S:35:50</code>）以及 front matter 中的 Tab 缩进，保证高版本 Hugo 可以正常解析。</li>
+<li>SCSS 全面迁移至 Dart Sass 模块体系：
+<ul>
+<li><code>@import</code> 迁移为 <code>@use</code> 与 <code>@mixin</code> / <code>@include</code></li>
+<li><code>darken()</code> 替换为 <code>color.adjust()</code></li>
+<li><code>map-has-key()</code>、<code>map-get()</code>、<code>nth()</code> 替换为 <code>map.has-key()</code>、<code>map.get()</code>、<code>list.nth()</code></li>
+<li>编译时实现 Dart Sass 零弃用警告</li>
+</ul>
+</li>
+<li>更新 <code>README.md</code>，补充基于 <code>hugo server -w -D --renderToMemory</code> 的常用启动命令与静态 HTML 生成命令。</li>
+</ul>
+<h2 id="新旧版本页面截图对比">新旧版本页面截图对比</h2>
+<p>对比环境说明：</p>
+<ul>
+<li><strong>旧版</strong>：<code>https://lucumt.info/</code>（<code>master</code> 分支线上版本）</li>
+<li><strong>新版</strong>：<code>http://127.0.0.1:1313/</code>（本次改造后的本地预览）</li>
+<li>截图窗口尺寸：<code>1440 × 900</code>，截图日期：2026-12-19</li>
+</ul>
+<blockquote>
+<p>说明：新版截图已包含本文，因此新版归档页显示 147 篇文章；旧版截图仍为 146 篇。</p>
+</blockquote>
+<h3 id="主页对比">主页对比</h3>
+<div class="version-compare">
+  <figure class="version-shot version-shot-old">
+    <figcaption><span class="version-badge">旧版</span><span class="version-source">lucumt.info</span></figcaption>
+    <img src="/blog_img/hugo/hugo-website-upgrade/home-old.png" alt="旧版主页" title="旧版主页">
+  </figure>
+  <figure class="version-shot version-shot-new">
+    <figcaption><span class="version-badge">新版</span><span class="version-source">127.0.0.1:1313</span></figcaption>
+    <img src="/blog_img/hugo/hugo-website-upgrade/home-new.png" alt="新版主页" title="新版主页">
+  </figure>
+</div>
+<p>旧版主页采用纯白背景和单列文章列表，页面顶部带有 GitHub Fork 角标；新版主页增加了 Hero 介绍区、博客统计数据、代码卡片视觉区和卡片式文章摘要，Header 改为吸顶毛玻璃样式并增加副标题 <code>记录技术 · 分享思考</code>，整体配色调整为蓝青色调。</p>
+<h3 id="归档页面对比">归档页面对比</h3>
+<div class="version-compare">
+  <figure class="version-shot version-shot-old">
+    <figcaption><span class="version-badge">旧版</span><span class="version-source">lucumt.info</span></figcaption>
+    <img src="/blog_img/hugo/hugo-website-upgrade/archive-old.png" alt="旧版归档页" title="旧版归档页">
+  </figure>
+  <figure class="version-shot version-shot-new">
+    <figcaption><span class="version-badge">新版</span><span class="version-source">127.0.0.1:1313</span></figcaption>
+    <img src="/blog_img/hugo/hugo-website-upgrade/archive-new.png" alt="新版归档页" title="新版归档页">
+  </figure>
+</div>
+<p>旧版归档页为纯文本时间线列表；新版将“列表/统计”切换与文章总数整合到顶部工具栏，年份标题增加分隔线，文章条目改为卡片行并优化了悬停效果和日期对齐方式。</p>
+<h3 id="标签页面对比">标签页面对比</h3>
+<div class="version-compare">
+  <figure class="version-shot version-shot-old">
+    <figcaption><span class="version-badge">旧版</span><span class="version-source">lucumt.info</span></figcaption>
+    <img src="/blog_img/hugo/hugo-website-upgrade/tags-old.png" alt="旧版标签页" title="旧版标签页">
+  </figure>
+  <figure class="version-shot version-shot-new">
+    <figcaption><span class="version-badge">新版</span><span class="version-source">127.0.0.1:1313</span></figcaption>
+    <img src="/blog_img/hugo/hugo-website-upgrade/tags-new.png" alt="新版标签页" title="新版标签页">
+  </figure>
+</div>
+<p>旧版标签页使用居中云状排列展示标签和数量；新版改为响应式卡片网格，标签名称与文章数量分列左右，并整合了与归档页一致的顶部切换工具栏。</p>
+<h3 id="分类页面对比">分类页面对比</h3>
+<div class="version-compare">
+  <figure class="version-shot version-shot-old">
+    <figcaption><span class="version-badge">旧版</span><span class="version-source">lucumt.info</span></figcaption>
+    <img src="/blog_img/hugo/hugo-website-upgrade/categories-old.png" alt="旧版分类页" title="旧版分类页">
+  </figure>
+  <figure class="version-shot version-shot-new">
+    <figcaption><span class="version-badge">新版</span><span class="version-source">127.0.0.1:1313</span></figcaption>
+    <img src="/blog_img/hugo/hugo-website-upgrade/categories-new.png" alt="新版分类页" title="新版分类页">
+  </figure>
+</div>
+<p>旧版分类页同样采用云状排列；新版使用与标签页统一的卡片网格布局，分类数量以胶囊样式展示，顶部工具栏与卡片间距针对桌面端和移动端分别做了适配。</p>
+      </div>
+
+      
+<footer class="post-footer">
+        <div class="post-tags">
+            <span class="post-tags-label">标签</span>
+            <a href="/tags/hugo/">hugo</a>
+            <a href="/tags/go/">go</a>
+            </div><nav class="post-nav nav-single">
+          
+          <a class="next" href="/post/gitbook/add-browser-check-function/">
+              <span class="nav-direction">下一篇 <i class="iconfont icon-right"></i></span>
+              <span class="nav-title nav-default">在GitBook中添加浏览器类型与版本检测</span>
+              <span class="nav-title nav-mobile">下一篇</span>
+            </a>
+        </nav>
+      </footer>
+    </div>
+    <aside class="post-sidebar" aria-label="文章目录"><div class="post-toc" id="post-toc">
+  <h2 class="post-toc-title">文章目录</h2>
+  <div class="post-toc-content">
+    <nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#代码层面的改进">代码层面的改进</a>
+          <ul>
+            <li><a href="#视觉风格与设计令牌">视觉风格与设计令牌</a></li>
+            <li><a href="#首页与全局框架">首页与全局框架</a></li>
+            <li><a href="#文章详情页与搜索页">文章详情页与搜索页</a></li>
+            <li><a href="#归档分类标签与图表">归档、分类、标签与图表</a></li>
+            <li><a href="#交互脚本优化">交互脚本优化</a></li>
+            <li><a href="#hugo-高版本兼容与构建维护">Hugo 高版本兼容与构建维护</a></li>
+          </ul>
+        </li>
+        <li><a href="#新旧版本页面截图对比">新旧版本页面截图对比</a>
+          <ul>
+            <li><a href="#主页对比">主页对比</a></li>
+            <li><a href="#归档页面对比">归档页面对比</a></li>
+            <li><a href="#标签页面对比">标签页面对比</a></li>
+            <li><a href="#分类页面对比">分类页面对比</a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+  </div>
+</div></aside>
+  </article>
+        </div>
+        
+
+  
+
+  
+    <script src="https://giscus.app/client.js"
+            data-repo="lucumt/ghblog"
+            data-repo-id="MDEwOlJlcG9zaXRvcnk0MTQ3MDEzOA=="
+            data-category="General"
+            data-category-id="DIC_kwDOAnjIus4CRN6c"
+            data-mapping="pathname"
+            data-strict="0"
+            data-reactions-enabled="1"
+            data-emit-metadata="0"
+            data-input-position="top"
+            data-theme="light"
+            data-lang="zh-cn"
+            data-loading="lazy"
+            crossorigin="anonymous"
+            async>
+    </script>
+    <noscript>Please enable JavaScript to view the <a href="https://github.com/giscus/giscus">comments powered by giscus.</a></noscript>
+
+      </div>
+    </main>
+	<footer id="footer" class="footer">
+      <div class="footer-inner">
+  <div class="footer-top">
+    <div class="footer-links-wrap">
+      <h3 class="footer-heading">关注我</h3>
+
+      <div class="social-links">
+            <a href="mailto:cumtlu@126.com" class="iconfont icon-email" title="email" aria-label="email"></a>
+            <a href="https://stackoverflow.com/users/3176419" class="iconfont icon-stack-overflow" title="stack-overflow" aria-label="stack-overflow"></a>
+            <a href="https://www.linkedin.com/in/%E8%BF%90%E5%BC%BA-%E5%8D%A2-50a08bb5/" class="iconfont icon-linkedin" title="linkedin" aria-label="linkedin"></a>
+            <a href="https://github.com/lucumt" class="iconfont icon-github" title="github" aria-label="github"></a>
+        <a href="" type="application/rss+xml" class="iconfont icon-rss" title="rss" aria-label="rss"></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="copyright">
+      <span class="copyright-year">
+        &copy; 2016 - 
+        2026
+        <span class="copyright-author">Rosen Lu</span>
+      </span>
+      <span class="footer-sep">·</span>
+      <span class="power-by">由 <a class="hexo-link" href="https://gohugo.io">Hugo</a> 强力驱动</span>
+      <span class="footer-sep">·</span>
+      <span class="theme-info">主题 <a class="theme-link" href="https://github.com/olOwOlo/hugo-theme-even">Even</a></span>
+    </div>
+
+    <div class="busuanzi-footer">
+      <span id="busuanzi_container_site_pv"> 本站总访问量 <span id="busuanzi_value_site_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次 </span>
+        <span class="division">|</span>
+      <span id="busuanzi_container_site_uv"> 本站总访客数 <span id="busuanzi_value_site_uv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 人 </span>
+    </div>
+  </div>
+</div>
+    </footer><div class="back-to-top" id="back-to-top" title="回到顶部">
+      <i class="iconfont icon-up"></i>
+    </div>
+  </div><script type="text/javascript" src="/lib/jquery/jquery-3.6.4.min.js"></script>
+  <script type="text/javascript" src="/lib/slideout/slideout-1.0.1.min.js"></script><script type="text/javascript" src="/lib/fancybox/jquery.fancybox-3.1.20.min.js"></script><script type="text/javascript" src="/js/main.min.02f55d309816965a4de110010cdbe1a468a13966ca3845d06f146b729cf1ff40.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7546563545653680"
+            crossorigin="anonymous"></script><script id="baidu_analytics">
+	  var _hmt = _hmt || [];
+	  (function() {
+		if (window.location.hostname === 'localhost') return;
+		var hm = document.createElement("script"); hm.async = true;
+		hm.src = "https://hm.baidu.com/hm.js?cabc0a71f63da092412d82d1aefe7d1c";
+		var s = document.getElementsByTagName("script")[0];
+		s.parentNode.insertBefore(hm, s);
+	  })();
+	</script>
+
+
+	<script id="baidu_push">
+	  (function(){
+		if (window.location.hostname === 'localhost') return;
+		var bp = document.createElement('script'); bp.async = true;
+		var curProtocol = window.location.protocol.split(':')[0];
+		if (curProtocol === 'https') {
+		  bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+		}
+		else {
+		  bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+		}
+		var s = document.getElementsByTagName("script")[0];
+		s.parentNode.insertBefore(bp, s);
+	  })();
+	</script>
+
+
+<script>
+  let copyIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" 
+  d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zM2 
+      5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1z"/>
+</svg>`;
+  let copiedIcon=`<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" width="16" height="16" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path d="m2.25 12.321 7.27 6.491c.143.127.321.19.499.19.206 0 .41-.084.559-.249l11.23-12.501c.129-.143.192-.321.192-.5 0-.419-.338-.75-.749-.75-.206 0-.411.084-.559.249l-10.731 11.945-6.711-5.994c-.144-.127-.322-.19-.5-.19-.417 0-.75.336-.75.749 0 .206.084.412.25.56" fill-rule="nonzero"/></svg>`;
+  function createCopyButton(codeDiv) {
+    const div = document.createElement("div");
+    div.className = "copy-code";
+    div.innerHTML = copyIcon;
+    div.addEventListener("click", () =>
+      copyCodeToClipboard(div, codeDiv)
+    );
+    addCopyButtonToDom(div, codeDiv);
+  }
+
+  async function copyCodeToClipboard(button, codeDiv) {
+    const codeToCopy = codeDiv.querySelector(":scope > code")
+      .innerText;
+    await navigator.clipboard.writeText(codeToCopy);
+    button.blur();
+	button.innerHTML = copiedIcon;
+    setTimeout(() => button.innerHTML = copyIcon, 2000);
+  }
+
+  function addCopyButtonToDom(button, codeDiv) {
+    const wrapper = document.createElement("div");
+    wrapper.className = "highlight-wrapper";
+    codeDiv.parentNode.insertBefore(wrapper, codeDiv);
+    wrapper.appendChild(codeDiv);
+	wrapper.insertBefore(button, wrapper.firstChild);
+  }
+
+  var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+  if(!isMobile){
+     document.querySelectorAll("pre[class*=language]").forEach((codeDiv) => createCopyButton(codeDiv));
+  }
+</script>  
+
+
+
+</body>
+</html>

@@ -1,194 +1,199 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Categories on 飞狐的部落格</title>
-    <link>https://lucumt.info/categories/</link>
-    <description>Recent content in Categories on 飞狐的部落格</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Mon, 09 Jun 2025 18:32:17 +0800</lastBuildDate>
-    <atom:link href="https://lucumt.info/categories/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>工具使用</title>
-      <link>https://lucumt.info/categories/%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>单元测试</title>
-      <link>https://lucumt.info/categories/%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Web编程</title>
-      <link>https://lucumt.info/categories/web%E7%BC%96%E7%A8%8B/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/web%E7%BC%96%E7%A8%8B/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>翻译</title>
-      <link>https://lucumt.info/categories/%E7%BF%BB%E8%AF%91/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E7%BF%BB%E8%AF%91/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>人工智能</title>
-      <link>https://lucumt.info/categories/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>算法</title>
-      <link>https://lucumt.info/categories/%E7%AE%97%E6%B3%95/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E7%AE%97%E6%B3%95/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>数据库</title>
-      <link>https://lucumt.info/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>文档管理</title>
-      <link>https://lucumt.info/categories/%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>个人博客</title>
-      <link>https://lucumt.info/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>持续集成</title>
-      <link>https://lucumt.info/categories/%E6%8C%81%E7%BB%AD%E9%9B%86%E6%88%90/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E6%8C%81%E7%BB%AD%E9%9B%86%E6%88%90/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>容器化</title>
-      <link>https://lucumt.info/categories/%E5%AE%B9%E5%99%A8%E5%8C%96/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E5%AE%B9%E5%99%A8%E5%8C%96/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Java编程</title>
-      <link>https://lucumt.info/categories/java%E7%BC%96%E7%A8%8B/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/java%E7%BC%96%E7%A8%8B/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>其它</title>
-      <link>https://lucumt.info/categories/%E5%85%B6%E5%AE%83/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E5%85%B6%E5%AE%83/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>编程杂想</title>
-      <link>https://lucumt.info/categories/%E7%BC%96%E7%A8%8B%E6%9D%82%E6%83%B3/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E7%BC%96%E7%A8%8B%E6%9D%82%E6%83%B3/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>消息队列</title>
-      <link>https://lucumt.info/categories/%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>JUnit5翻译系列集合</title>
-      <link>https://lucumt.info/categories/junit5%E7%BF%BB%E8%AF%91/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/junit5%E7%BF%BB%E8%AF%91/</guid>
-      <description>下述文章翻译自CODE WITH ARHO JUnit 5 教程 JUnit5教程关注于如何为Java和Kotlin代码块编写和运行单元测试，本教程针对初学者和已经熟悉JU</description>
-    </item>
-    <item>
-      <title>数据计算</title>
-      <link>https://lucumt.info/categories/%E6%95%B0%E6%8D%AE%E8%AE%A1%E7%AE%97/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E6%95%B0%E6%8D%AE%E8%AE%A1%E7%AE%97/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>系统集成</title>
-      <link>https://lucumt.info/categories/%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Python编程</title>
-      <link>https://lucumt.info/categories/python%E7%BC%96%E7%A8%8B/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/python%E7%BC%96%E7%A8%8B/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>脚本操作</title>
-      <link>https://lucumt.info/categories/%E8%84%9A%E6%9C%AC%E6%93%8D%E4%BD%9C/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E8%84%9A%E6%9C%AC%E6%93%8D%E4%BD%9C/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>位操作</title>
-      <link>https://lucumt.info/categories/%E4%BD%8D%E6%93%8D%E4%BD%9C/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E4%BD%8D%E6%93%8D%E4%BD%9C/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Spring系列</title>
-      <link>https://lucumt.info/categories/spring%E7%B3%BB%E5%88%97/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/spring%E7%B3%BB%E5%88%97/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>MyBatis系列</title>
-      <link>https://lucumt.info/categories/mybatis%E7%B3%BB%E5%88%97/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/mybatis%E7%B3%BB%E5%88%97/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Java多线程</title>
-      <link>https://lucumt.info/categories/java%E5%A4%9A%E7%BA%BF%E7%A8%8B/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/java%E5%A4%9A%E7%BA%BF%E7%A8%8B/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Go编程</title>
-      <link>https://lucumt.info/categories/go%E7%BC%96%E7%A8%8B/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/go%E7%BC%96%E7%A8%8B/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>位运算</title>
-      <link>https://lucumt.info/categories/%E4%BD%8D%E8%BF%90%E7%AE%97/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>https://lucumt.info/categories/%E4%BD%8D%E8%BF%90%E7%AE%97/</guid>
-      <description></description>
-    </item>
-  </channel>
+	<channel>
+		<title>Categories on 飞狐的部落格</title>
+		<link>https://lucumt.info/categories/</link>
+		<description>Recent content in Categories on 飞狐的部落格</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 21:45:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://lucumt.info/categories/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>个人博客</title>
+				<link>https://lucumt.info/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</link>
+				<pubDate>Sat, 19 Dec 2026 21:10:00 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>工具使用</title>
+				<link>https://lucumt.info/categories/%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8/</link>
+				<pubDate>Mon, 09 Jun 2025 18:32:17 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>单元测试</title>
+				<link>https://lucumt.info/categories/%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95/</link>
+				<pubDate>Mon, 24 Mar 2025 10:18:30 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Web编程</title>
+				<link>https://lucumt.info/categories/web%E7%BC%96%E7%A8%8B/</link>
+				<pubDate>Tue, 11 Mar 2025 10:13:14 +0800</pubDate>
+				<guid>https://lucumt.info/categories/web%E7%BC%96%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>翻译</title>
+				<link>https://lucumt.info/categories/%E7%BF%BB%E8%AF%91/</link>
+				<pubDate>Mon, 17 Feb 2025 11:21:37 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E7%BF%BB%E8%AF%91/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>人工智能</title>
+				<link>https://lucumt.info/categories/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</link>
+				<pubDate>Mon, 17 Feb 2025 11:21:37 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>算法</title>
+				<link>https://lucumt.info/categories/%E7%AE%97%E6%B3%95/</link>
+				<pubDate>Thu, 06 Feb 2025 14:16:03 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E7%AE%97%E6%B3%95/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>数据库</title>
+				<link>https://lucumt.info/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/</link>
+				<pubDate>Mon, 16 Dec 2024 13:17:29 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E6%95%B0%E6%8D%AE%E5%BA%93/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>文档管理</title>
+				<link>https://lucumt.info/categories/%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86/</link>
+				<pubDate>Mon, 25 Nov 2024 10:22:35 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>持续集成</title>
+				<link>https://lucumt.info/categories/%E6%8C%81%E7%BB%AD%E9%9B%86%E6%88%90/</link>
+				<pubDate>Thu, 24 Oct 2024 10:09:39 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E6%8C%81%E7%BB%AD%E9%9B%86%E6%88%90/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>容器化</title>
+				<link>https://lucumt.info/categories/%E5%AE%B9%E5%99%A8%E5%8C%96/</link>
+				<pubDate>Thu, 24 Oct 2024 10:09:39 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E5%AE%B9%E5%99%A8%E5%8C%96/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Java编程</title>
+				<link>https://lucumt.info/categories/java%E7%BC%96%E7%A8%8B/</link>
+				<pubDate>Wed, 21 Aug 2024 19:51:08 +0800</pubDate>
+				<guid>https://lucumt.info/categories/java%E7%BC%96%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>其它</title>
+				<link>https://lucumt.info/categories/%E5%85%B6%E5%AE%83/</link>
+				<pubDate>Mon, 20 May 2024 09:44:44 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E5%85%B6%E5%AE%83/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>编程杂想</title>
+				<link>https://lucumt.info/categories/%E7%BC%96%E7%A8%8B%E6%9D%82%E6%83%B3/</link>
+				<pubDate>Wed, 03 Apr 2024 10:12:47 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E7%BC%96%E7%A8%8B%E6%9D%82%E6%83%B3/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>消息队列</title>
+				<link>https://lucumt.info/categories/%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/</link>
+				<pubDate>Mon, 20 Nov 2023 15:37:31 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E6%B6%88%E6%81%AF%E9%98%9F%E5%88%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>JUnit5翻译系列集合</title>
+				<link>https://lucumt.info/categories/junit5%E7%BF%BB%E8%AF%91/</link>
+				<pubDate>Mon, 03 Jul 2023 22:42:07 +0800</pubDate>
+				<guid>https://lucumt.info/categories/junit5%E7%BF%BB%E8%AF%91/</guid>
+				<description>&lt;p&gt;下述文章翻译自&lt;a href=&#34;https://www.arhohuttunen.com/&#34;&gt;&lt;strong&gt;CODE WITH ARHO&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.arhohuttunen.com/junit-5-tutorial/&#34;&gt;&lt;strong&gt;JUnit 5 教程&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;&lt;code&gt;JUnit5&lt;/code&gt;教程关注于如何为&lt;code&gt;Java&lt;/code&gt;和&lt;code&gt;Kotlin&lt;/code&gt;代码块编写和运行单元测试，本教程针对初学者和已经熟悉&lt;code&gt;JUnit&lt;/code&gt;某些版本的人员，本教程中的文章已分为不同的部分。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;table&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;        &lt;td rowspan=&#34;5&#34;&gt;&#xA;            &lt;b&gt;入门&lt;/b&gt;&#xA;            &lt;br/&gt;&#xA;            &lt;small&gt;&lt;code&gt;JUnit5&lt;/code&gt;的基本特性&lt;/small&gt;&#xA;        &lt;/td&gt;&#xA;        &lt;td&gt;&#xA;            &lt;b&gt;&lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-getting-started/&#34;&gt;[译]JUnit 5 入门 - 编写第一段测试代码&lt;/a&gt;&lt;/b&gt;&#xA;        &lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&#xA;              &lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-assertions/&#34;&gt;&lt;b&gt;[译]JUnit 5 断言 - 验证测试结果&lt;/b&gt;&lt;/a&gt;&#xA;          &lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&#xA;              &lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-nested-tests/&#34;&gt;&lt;b&gt;[译]JUnit 5 嵌套测试 - 将关联的测试分组在一起&lt;/b&gt;&lt;/a&gt;&#xA;          &lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-test-lifecycle/&#34;&gt;&lt;b&gt;[译]JUnit 5 生命周期 - 注释之前和之后&lt;/b&gt;&lt;/a&gt;&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&#xA;              &lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-parameterized-tests/&#34;&gt;&lt;b&gt;[译]JUnit 5 参数化测试实用指南&lt;/b&gt;&lt;/a&gt;&#xA;          &lt;/td&gt;  &#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;        &lt;td rowspan=&#34;3&#34;&gt;&#xA;            &lt;b&gt;进阶&lt;/b&gt;&#xA;            &lt;br/&gt;&#xA;            &lt;small&gt;已经掌握基础知识后&lt;/small&gt;&#xA;        &lt;/td&gt;&#xA;        &lt;td&gt;&#xA;             &lt;a href=&#34;https://lucumt.info/post/translate/junit5/using-mockito-in-junit5/&#34;&gt;&lt;b&gt;[译]JUnit 5 使用Mockito&lt;/b&gt;&lt;/a&gt;&#xA;  &#x9;  &lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&#xA;  &#x9;&#x9;  &lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-kotlin/&#34;&gt;&lt;b&gt;[译]JUnit 5 整合Kotlin&lt;/b&gt;&lt;/a&gt;&#xA;  &#x9;&#x9;&lt;/td&gt;  &#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&#xA;  &#x9;&#x9;&#x9;&lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-migration/&#34;&gt;&lt;b&gt;[译]从JUnit 4 迁移到JUnit 5 - 权威指南&lt;/b&gt;&lt;/a&gt;&#xA;  &#x9;&#x9;&lt;/td&gt;  &#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;        &lt;td rowspan=&#34;2&#34;&gt;&#xA;            &lt;b&gt;构建支持&lt;/b&gt;&#xA;            &lt;br/&gt;&#xA;            &lt;small&gt;运行&lt;code&gt;JUnit5&lt;/code&gt;单元测试&lt;/small&gt;&#xA;        &lt;/td&gt;&#xA;        &lt;td&gt;&#xA;  &#x9;&#x9;&lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-maven-example/&#34;&gt;&lt;b&gt;[译]JUnit5 Maven示例 - 基于Surefire运行测试&lt;/b&gt;&lt;/a&gt;&#xA;  &#x9;  &lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&#xA;  &#x9;&#x9;&#x9;&lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-gradle-example/&#34;&gt;&lt;b&gt;[译]JUnit5 Gradle示例 - 基于Gradle运行测试&lt;/b&gt;&lt;/a&gt;&#xA;  &#x9;&#x9;&lt;/td&gt;  &#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;        &lt;td rowspan=&#34;2&#34;&gt;&#xA;            &lt;b&gt;常见问题&lt;/b&gt;&#xA;            &lt;br/&gt;&#xA;            &lt;small&gt;常见问题解答&lt;/small&gt;&#xA;        &lt;/td&gt;&#xA;        &lt;td&gt;&#xA;  &#x9;  &#x9;   &lt;a href=&#34;https://lucumt.info/post/translate/junit5/junit-5-expected-exception/&#34;&gt;&lt;b&gt;[译]Junit 5 预期异常 - 如何检测异常是否抛出&lt;/b&gt;&lt;/a&gt;&#xA;  &#x9;  &lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;&#xA;  &#x9;&#x9;&#x9;&lt;a href=&#34;https://lucumt.info/post/translate/junit5/testing-private-methods/&#34;&gt;&lt;b&gt;[译]如何测试私有方法&lt;/b&gt;&lt;/a&gt;&#xA;  &#x9;&#x9;&lt;/td&gt;  &#xA;      &lt;/tr&gt;      &#xA;  &lt;/tbody&gt;    &#xA;&lt;/table&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.arhohuttunen.com/spring-boot-testing-tutorial/&#34;&gt;&lt;strong&gt;SpringBoot单元测试教程&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;在本教程中，我们将了解如何为&lt;code&gt;Spring Boot&lt;/code&gt;应用程序编写测试，我们将使用&lt;code&gt;Spring Boot&lt;/code&gt;提供的测试支持和附加测试库。&lt;/p&gt;&#xA;&lt;p&gt;我们将从基础知识开始，逐步完成更高级的主题， 这些主题将涵盖不同级别的测试，从独立的单元测试到针对整个&lt;code&gt;Spring Boot&lt;/code&gt;应用程序执行的集成测试。&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;table&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;        &lt;td rowspan=&#34;5&#34;&gt;&#xA;            &lt;b&gt;&lt;code&gt;SpringBoot&lt;/code&gt;单元测试基础&lt;/b&gt;&#xA;            &lt;br/&gt;&#xA;            &lt;small&gt;从这里开始&lt;/small&gt;&#xA;        &lt;/td&gt;&#xA;        &lt;td&gt;Introduction to Testing Spring Boot Applications&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Spring Boot Unit Testing&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Testing Web Controllers With Spring Boot @WebMvcTest&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Testing the Persistence Layer With Spring Boot @DataJpaTest&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;A More Practical Guide to JUnit 5 Parameterized Tests&lt;/td&gt;  &#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;        &lt;td rowspan=&#34;4&#34;&gt;&#xA;            &lt;b&gt;中级主题&lt;/b&gt;&#xA;            &lt;br/&gt;&#xA;            &lt;small&gt;已经掌握基础知识后&lt;/small&gt;&#xA;        &lt;/td&gt;&#xA;        &lt;td&gt;Testing Serialization With Spring Boot @JsonTest&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Testing Spring Boot WebClient With MockWebServer&lt;/td&gt;  &#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Testing Spring Security&lt;/td&gt;  &#xA;      &lt;/tr&gt; &#xA;      &lt;tr&gt;&#xA;          &lt;td&gt;Spring Boot Testing Strategy&lt;/td&gt;  &#xA;      &lt;/tr&gt;         &#xA;  &lt;/tbody&gt;    &#xA;&lt;/table&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>数据计算</title>
+				<link>https://lucumt.info/categories/%E6%95%B0%E6%8D%AE%E8%AE%A1%E7%AE%97/</link>
+				<pubDate>Tue, 16 May 2023 10:09:16 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E6%95%B0%E6%8D%AE%E8%AE%A1%E7%AE%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>系统集成</title>
+				<link>https://lucumt.info/categories/%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90/</link>
+				<pubDate>Fri, 14 Apr 2023 11:22:34 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E7%B3%BB%E7%BB%9F%E9%9B%86%E6%88%90/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Python编程</title>
+				<link>https://lucumt.info/categories/python%E7%BC%96%E7%A8%8B/</link>
+				<pubDate>Tue, 11 Apr 2023 09:25:53 +0800</pubDate>
+				<guid>https://lucumt.info/categories/python%E7%BC%96%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>脚本操作</title>
+				<link>https://lucumt.info/categories/%E8%84%9A%E6%9C%AC%E6%93%8D%E4%BD%9C/</link>
+				<pubDate>Thu, 16 Mar 2023 11:22:47 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E8%84%9A%E6%9C%AC%E6%93%8D%E4%BD%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>位操作</title>
+				<link>https://lucumt.info/categories/%E4%BD%8D%E6%93%8D%E4%BD%9C/</link>
+				<pubDate>Thu, 08 Sep 2022 10:04:59 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E4%BD%8D%E6%93%8D%E4%BD%9C/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Spring系列</title>
+				<link>https://lucumt.info/categories/spring%E7%B3%BB%E5%88%97/</link>
+				<pubDate>Sun, 16 Jan 2022 11:00:01 +0800</pubDate>
+				<guid>https://lucumt.info/categories/spring%E7%B3%BB%E5%88%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>MyBatis系列</title>
+				<link>https://lucumt.info/categories/mybatis%E7%B3%BB%E5%88%97/</link>
+				<pubDate>Thu, 15 Apr 2021 09:37:41 +0800</pubDate>
+				<guid>https://lucumt.info/categories/mybatis%E7%B3%BB%E5%88%97/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Java多线程</title>
+				<link>https://lucumt.info/categories/java%E5%A4%9A%E7%BA%BF%E7%A8%8B/</link>
+				<pubDate>Sat, 15 Dec 2018 11:57:36 +0800</pubDate>
+				<guid>https://lucumt.info/categories/java%E5%A4%9A%E7%BA%BF%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>Go编程</title>
+				<link>https://lucumt.info/categories/go%E7%BC%96%E7%A8%8B/</link>
+				<pubDate>Sun, 05 Mar 2017 14:04:43 +0800</pubDate>
+				<guid>https://lucumt.info/categories/go%E7%BC%96%E7%A8%8B/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>位运算</title>
+				<link>https://lucumt.info/categories/%E4%BD%8D%E8%BF%90%E7%AE%97/</link>
+				<pubDate>Fri, 12 Aug 2016 11:03:09 +0800</pubDate>
+				<guid>https://lucumt.info/categories/%E4%BD%8D%E8%BF%90%E7%AE%97/</guid>
+				<description></description>
+			</item>
+	</channel>
 </rss>

@@ -1,96 +1,108 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Hugo on 飞狐的部落格</title>
-    <link>https://lucumt.info/tags/hugo/</link>
-    <description>Recent content in Hugo on 飞狐的部落格</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Fri, 01 Nov 2024 21:13:04 +0800</lastBuildDate>
-    <atom:link href="https://lucumt.info/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>给Hugo博客添加代码分组</title>
-      <link>https://lucumt.info/post/hugo/add-code-tab-in-hugo/</link>
-      <pubDate>Fri, 01 Nov 2024 21:13:04 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/add-code-tab-in-hugo/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://gohugo.io/&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;默认没有提供代码分组的支持，本文基于&lt;a href=&#34;https://discourse.gohugo.io/t/code-tabs-widget/975&#34;&gt;这条帖子&lt;/a&gt;和&lt;a href=&#34;https://github.com/gitbook-plugin-fox/gitbook-plugin-prism-codetab-fox&#34;&gt;gitbook-plugin-prism-codetab-fox&lt;/a&gt;通过修改&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;Even&lt;/a&gt;主题的相关代码，实现基于Tab的代码块分组功能。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>记录如何解决Hugo博客没有被Bing检索收录的问题</title>
-      <link>https://lucumt.info/post/hugo/enable-bing-index-for-my-hugo-website/</link>
-      <pubDate>Mon, 07 Oct 2024 21:24:46 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/enable-bing-index-for-my-hugo-website/</guid>
-      <description>&lt;p&gt;自己的&lt;code&gt;Hugo&lt;/code&gt;博客一直以来都无法被&lt;a href=&#34;https://www.bing.com/&#34;&gt;&lt;strong&gt;Bing&lt;/strong&gt;&lt;/a&gt;收录检索，本文简要记录自己通过改进&lt;a href=&#34;https://gohugo.io/&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;博客内容以及给&lt;code&gt;Bing&lt;/code&gt;多次发送技术支持邮件来解决这一问题的过程。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>利用Hugo来替代GitBook实现文档展示</title>
-      <link>https://lucumt.info/post/hugo/using-hugo-to-show-document-like-gitbook/</link>
-      <pubDate>Fri, 06 Sep 2024 10:26:52 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/using-hugo-to-show-document-like-gitbook/</guid>
-      <description>&lt;p&gt;基于&lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt;中的&lt;a href=&#34;https://github.com/alex-shpak/hugo-book&#34;&gt;hugo-book&lt;/a&gt;主题简要记录搭建并生成类似&lt;code&gt;GitBook&lt;/code&gt;的展示效果，以便在需要进行文档管理与展示时，可以多一种选择。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>在Hugo中利用Prism进行代码高亮</title>
-      <link>https://lucumt.info/post/hugo/using-prismjs-to-highlight-code/</link>
-      <pubDate>Tue, 30 Jul 2024 18:31:44 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/using-prismjs-to-highlight-code/</guid>
-      <description>&lt;p&gt;简要介绍如何在基于&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;&lt;strong&gt;Even&lt;/strong&gt;&lt;/a&gt;主题的&lt;a href=&#34;https://gohugo.io&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;博客中采用&lt;a href=&#34;https://prismjs.com&#34;&gt;&lt;strong&gt;Prism&lt;/strong&gt;&lt;/a&gt;替换默认的&lt;a href=&#34;https://github.com/alecthomas/chroma&#34;&gt;&lt;strong&gt;Chroma&lt;/strong&gt;&lt;/a&gt;进行代码高亮显示，实现支持更多的语言和更好的识别。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>给Hugo中的Even主题添加搜索功能</title>
-      <link>https://lucumt.info/post/hugo/enable-search-in-even-theme/</link>
-      <pubDate>Thu, 30 Nov 2023 10:35:48 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/enable-search-in-even-theme/</guid>
-      <description>&lt;p&gt;介绍如何在&lt;a href=&#34;https://gohugo.io/&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;的&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;&lt;strong&gt;Even&lt;/strong&gt;&lt;/a&gt;主题中添加基于&lt;a href=&#34;https://www.fusejs.io/&#34;&gt;&lt;strong&gt;Fuse.js&lt;/strong&gt;&lt;/a&gt;的搜索功能。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>在Hugo中开启Highcharts图表支持</title>
-      <link>https://lucumt.info/post/hugo/enable-highcharts-in-hugo/</link>
-      <pubDate>Sun, 02 Apr 2023 16:39:51 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/enable-highcharts-in-hugo/</guid>
-      <description>&lt;p&gt;基于&lt;a href=&#34;https://lucumt.info/post/hugo/enable-diagrams-in-hugo/&#34;&gt;在Hugo中开启图表支持&lt;/a&gt;一文，简要说明如何在&lt;code&gt;Hugo&lt;/code&gt;中基于&lt;code&gt;Markdown&lt;/code&gt;以优雅的方式集成&lt;a href=&#34;https://www.highcharts.com/&#34;&gt;Highcharts&lt;/a&gt;。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>在Hugo中开启图表支持</title>
-      <link>https://lucumt.info/post/hugo/enable-diagrams-in-hugo/</link>
-      <pubDate>Mon, 27 Mar 2023 09:46:50 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/enable-diagrams-in-hugo/</guid>
-      <description>&lt;div class=&#34;admonition info&#34;&gt;&lt;p class=&#34;admonition-title&#34;&gt;说明&lt;/p&gt;&#xA;&lt;p&gt;若页面中图表显示不正常，可能是由于&lt;code&gt;js&lt;/code&gt;文件加载和图表渲染需要时间，请多等待几秒钟！&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;简要介绍在如何在&lt;code&gt;Hugo&lt;/code&gt;博客中基于&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;Even&lt;/a&gt;主题开启&lt;a href=&#34;https://flowchart.js.org/&#34;&gt;flowchart&lt;/a&gt;、&lt;a href=&#34;https://bramp.github.io/js-sequence-diagrams/&#34;&gt;sequence&lt;/a&gt;和&lt;a href=&#34;https://mermaid.js.org/&#34;&gt;mermaid&lt;/a&gt;图表的支持。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>个人Hugo博客关于Even主题的一些使用改进</title>
-      <link>https://lucumt.info/post/hugo/share-experience-for-using-hugo-even-theme/</link>
-      <pubDate>Sun, 18 Sep 2022 09:43:19 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/share-experience-for-using-hugo-even-theme/</guid>
-      <description>&lt;p&gt;记录下个人&lt;a href=&#34;https://gohugo.io/&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;博客使用&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;&lt;strong&gt;Even&lt;/strong&gt;&lt;/a&gt;主题时的一些使用心得与个人改进。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>利用GitHub Action实现Hugo博客在GitHub Pages自动部署</title>
-      <link>https://lucumt.info/post/hugo/using-github-action-to-auto-build-deploy/</link>
-      <pubDate>Sat, 03 Sep 2022 18:35:57 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/using-github-action-to-auto-build-deploy/</guid>
-      <description>&lt;p&gt;作为一名IT民工，善于利用各种工具提升工作效率才算合格，本文简单记录自己如何利用&lt;a href=&#34;https://github.com/features/actions&#34;&gt;GitHub Actions&lt;/a&gt;实现个人&lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt;博客在&lt;a href=&#34;https://pages.github.com/&#34;&gt;GitHub Pages&lt;/a&gt;中的自动化部署。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>在Hugo生成的博客中动态的修改样式</title>
-      <link>https://lucumt.info/post/hugo/change-hugo-style-in-even-theme/</link>
-      <pubDate>Mon, 01 Aug 2022 17:04:09 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/change-hugo-style-in-even-theme/</guid>
-      <description>&lt;p&gt;自己一直特别羡慕&lt;a href=&#34;https://www.cnblogs.com&#34;&gt;&lt;strong&gt;博客园&lt;/strong&gt;&lt;/a&gt;上某些博主的博文样式（如&lt;a href=&#34;https://www.cnblogs.com/wupeixuan/p/13450815.html&#34;&gt;武培轩&lt;/a&gt;,&lt;a href=&#34;https://www.cnblogs.com/javaguide/p/16385150.html&#34;&gt;JavaGuide&lt;/a&gt;)，这些博文样式第一眼看起来就很清爽,让人很有阅读的欲望，而我总感觉自己博客的样式特丑陋。即使不关注内容，只看排版布局和样式，有时候自己写完一篇文章自己都不想去看，何况别人！&lt;/p&gt;&#xA;&lt;p&gt;终于有一天我受不了自己的博客样式，决定对其升级一版，在这个过程中发现个人采用的博客主题&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;&lt;strong&gt;Even&lt;/strong&gt;&lt;/a&gt;功能很强大，基于上没做啥修改就达到了自己想要的效果，特此记录下。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[译]如何检测一个Hugo站点是开发环境还是生产环境</title>
-      <link>https://lucumt.info/post/hugo/check-if-a-hugo-site-is-in-development-or-production/</link>
-      <pubDate>Sun, 19 Jun 2022 12:09:19 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/check-if-a-hugo-site-is-in-development-or-production/</guid>
-      <description>&lt;p&gt;本文翻译自&lt;a href=&#34;https://dev.to/tylerlwsmith/check-if-a-hugo-site-is-in-development-or-production-2beb&#34;&gt;&lt;strong&gt;How to check if a Hugo site is in development or production&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>利用Github Pages和基于Go的Hugo搭建个人博客</title>
-      <link>https://lucumt.info/post/hugo/create-website-with-hugo/</link>
-      <pubDate>Sat, 27 Feb 2016 22:23:37 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/create-website-with-hugo/</guid>
-      <description>&lt;p&gt;一直以来都想拥有一个属于自己的博客，前段时间在学习&lt;code&gt;Go&lt;/code&gt; ，于是利用&lt;code&gt;Hugo&lt;/code&gt; 和&lt;code&gt;Github Pages&lt;/code&gt; 搭建了一个简易的个人博客，先简单记录下。&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Hugo on 飞狐的部落格</title>
+		<link>https://lucumt.info/tags/hugo/</link>
+		<description>Recent content in Hugo on 飞狐的部落格</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 19 Dec 2026 21:45:00 +0800</lastBuildDate>
+		
+			<atom:link href="https://lucumt.info/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Hugo博客改版升级记录</title>
+				<link>https://lucumt.info/post/hugo/hugo-website-upgrade/</link>
+				<pubDate>Sat, 19 Dec 2026 21:10:00 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/hugo-website-upgrade/</guid>
+				<description>&lt;div class=&#34;admonition warning&#34;&gt;&lt;p class=&#34;admonition-title&#34;&gt;说明&lt;/p&gt;&#xA;&lt;p&gt;本文主要由AI生成，介意者勿看。&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;近期基于原有的 &lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;Even&lt;/a&gt; 主题，对个人博客做了一次较大规模的改版升级。升级的主要原因在于：原有的博客样式已经有五年没有更新，且内容较为朴素单调，已经难以满足当前的阅读体验和视觉呈现需求。因此，这次改造不仅重新设计了页面的视觉风格与信息布局，还一并完成了 Hugo 高版本兼容、SCSS 模块化以及内容配置清理等工作。本文基于修改前后的代码比较，总结主要改进点，再通过新旧版本截图对主页、归档、标签和分类页面进行对比。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>给Hugo博客添加代码分组</title>
+				<link>https://lucumt.info/post/hugo/add-code-tab-in-hugo/</link>
+				<pubDate>Fri, 01 Nov 2024 21:13:04 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/add-code-tab-in-hugo/</guid>
+				<description>&lt;p&gt;&lt;a href=&#34;https://gohugo.io/&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;默认没有提供代码分组的支持，本文基于&lt;a href=&#34;https://discourse.gohugo.io/t/code-tabs-widget/975&#34;&gt;这条帖子&lt;/a&gt;和&lt;a href=&#34;https://github.com/gitbook-plugin-fox/gitbook-plugin-prism-codetab-fox&#34;&gt;gitbook-plugin-prism-codetab-fox&lt;/a&gt;通过修改&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;Even&lt;/a&gt;主题的相关代码，实现基于Tab的代码块分组功能。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>记录如何解决Hugo博客没有被Bing检索收录的问题</title>
+				<link>https://lucumt.info/post/hugo/enable-bing-index-for-my-hugo-website/</link>
+				<pubDate>Mon, 07 Oct 2024 21:24:46 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/enable-bing-index-for-my-hugo-website/</guid>
+				<description>&lt;p&gt;自己的&lt;code&gt;Hugo&lt;/code&gt;博客一直以来都无法被&lt;a href=&#34;https://www.bing.com/&#34;&gt;&lt;strong&gt;Bing&lt;/strong&gt;&lt;/a&gt;收录检索，本文简要记录自己通过改进&lt;a href=&#34;https://gohugo.io/&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;博客内容以及给&lt;code&gt;Bing&lt;/code&gt;多次发送技术支持邮件来解决这一问题的过程。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>利用Hugo来替代GitBook实现文档展示</title>
+				<link>https://lucumt.info/post/hugo/using-hugo-to-show-document-like-gitbook/</link>
+				<pubDate>Fri, 06 Sep 2024 10:26:52 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/using-hugo-to-show-document-like-gitbook/</guid>
+				<description>&lt;p&gt;基于&lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt;中的&lt;a href=&#34;https://github.com/alex-shpak/hugo-book&#34;&gt;hugo-book&lt;/a&gt;主题简要记录搭建并生成类似&lt;code&gt;GitBook&lt;/code&gt;的展示效果，以便在需要进行文档管理与展示时，可以多一种选择。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>在Hugo中利用Prism进行代码高亮</title>
+				<link>https://lucumt.info/post/hugo/using-prismjs-to-highlight-code/</link>
+				<pubDate>Tue, 30 Jul 2024 18:31:44 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/using-prismjs-to-highlight-code/</guid>
+				<description>&lt;p&gt;简要介绍如何在基于&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;&lt;strong&gt;Even&lt;/strong&gt;&lt;/a&gt;主题的&lt;a href=&#34;https://gohugo.io&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;博客中采用&lt;a href=&#34;https://prismjs.com&#34;&gt;&lt;strong&gt;Prism&lt;/strong&gt;&lt;/a&gt;替换默认的&lt;a href=&#34;https://github.com/alecthomas/chroma&#34;&gt;&lt;strong&gt;Chroma&lt;/strong&gt;&lt;/a&gt;进行代码高亮显示，实现支持更多的语言和更好的识别。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>给Hugo中的Even主题添加搜索功能</title>
+				<link>https://lucumt.info/post/hugo/enable-search-in-even-theme/</link>
+				<pubDate>Thu, 30 Nov 2023 10:35:48 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/enable-search-in-even-theme/</guid>
+				<description>&lt;p&gt;介绍如何在&lt;a href=&#34;https://gohugo.io/&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;的&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;&lt;strong&gt;Even&lt;/strong&gt;&lt;/a&gt;主题中添加基于&lt;a href=&#34;https://www.fusejs.io/&#34;&gt;&lt;strong&gt;Fuse.js&lt;/strong&gt;&lt;/a&gt;的搜索功能。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>在Hugo中开启Highcharts图表支持</title>
+				<link>https://lucumt.info/post/hugo/enable-highcharts-in-hugo/</link>
+				<pubDate>Sun, 02 Apr 2023 16:39:51 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/enable-highcharts-in-hugo/</guid>
+				<description>&lt;p&gt;基于&lt;a href=&#34;https://lucumt.info/post/hugo/enable-diagrams-in-hugo/&#34;&gt;在Hugo中开启图表支持&lt;/a&gt;一文，简要说明如何在&lt;code&gt;Hugo&lt;/code&gt;中基于&lt;code&gt;Markdown&lt;/code&gt;以优雅的方式集成&lt;a href=&#34;https://www.highcharts.com/&#34;&gt;Highcharts&lt;/a&gt;。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>在Hugo中开启图表支持</title>
+				<link>https://lucumt.info/post/hugo/enable-diagrams-in-hugo/</link>
+				<pubDate>Mon, 27 Mar 2023 09:46:50 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/enable-diagrams-in-hugo/</guid>
+				<description>&lt;div class=&#34;admonition info&#34;&gt;&lt;p class=&#34;admonition-title&#34;&gt;说明&lt;/p&gt;&#xA;&lt;p&gt;若页面中图表显示不正常，可能是由于&lt;code&gt;js&lt;/code&gt;文件加载和图表渲染需要时间，请多等待几秒钟！&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;简要介绍在如何在&lt;code&gt;Hugo&lt;/code&gt;博客中基于&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;Even&lt;/a&gt;主题开启&lt;a href=&#34;https://flowchart.js.org/&#34;&gt;flowchart&lt;/a&gt;、&lt;a href=&#34;https://bramp.github.io/js-sequence-diagrams/&#34;&gt;sequence&lt;/a&gt;和&lt;a href=&#34;https://mermaid.js.org/&#34;&gt;mermaid&lt;/a&gt;图表的支持。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>个人Hugo博客关于Even主题的一些使用改进</title>
+				<link>https://lucumt.info/post/hugo/share-experience-for-using-hugo-even-theme/</link>
+				<pubDate>Sun, 18 Sep 2022 09:43:19 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/share-experience-for-using-hugo-even-theme/</guid>
+				<description>&lt;p&gt;记录下个人&lt;a href=&#34;https://gohugo.io/&#34;&gt;&lt;strong&gt;Hugo&lt;/strong&gt;&lt;/a&gt;博客使用&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;&lt;strong&gt;Even&lt;/strong&gt;&lt;/a&gt;主题时的一些使用心得与个人改进。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>利用GitHub Action实现Hugo博客在GitHub Pages自动部署</title>
+				<link>https://lucumt.info/post/hugo/using-github-action-to-auto-build-deploy/</link>
+				<pubDate>Sat, 03 Sep 2022 18:35:57 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/using-github-action-to-auto-build-deploy/</guid>
+				<description>&lt;p&gt;作为一名IT民工，善于利用各种工具提升工作效率才算合格，本文简单记录自己如何利用&lt;a href=&#34;https://github.com/features/actions&#34;&gt;GitHub Actions&lt;/a&gt;实现个人&lt;a href=&#34;https://gohugo.io/&#34;&gt;Hugo&lt;/a&gt;博客在&lt;a href=&#34;https://pages.github.com/&#34;&gt;GitHub Pages&lt;/a&gt;中的自动化部署。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>在Hugo生成的博客中动态的修改样式</title>
+				<link>https://lucumt.info/post/hugo/change-hugo-style-in-even-theme/</link>
+				<pubDate>Mon, 01 Aug 2022 17:04:09 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/change-hugo-style-in-even-theme/</guid>
+				<description>&lt;p&gt;自己一直特别羡慕&lt;a href=&#34;https://www.cnblogs.com&#34;&gt;&lt;strong&gt;博客园&lt;/strong&gt;&lt;/a&gt;上某些博主的博文样式（如&lt;a href=&#34;https://www.cnblogs.com/wupeixuan/p/13450815.html&#34;&gt;武培轩&lt;/a&gt;,&lt;a href=&#34;https://www.cnblogs.com/javaguide/p/16385150.html&#34;&gt;JavaGuide&lt;/a&gt;)，这些博文样式第一眼看起来就很清爽,让人很有阅读的欲望，而我总感觉自己博客的样式特丑陋。即使不关注内容，只看排版布局和样式，有时候自己写完一篇文章自己都不想去看，何况别人！&lt;/p&gt;&#xA;&lt;p&gt;终于有一天我受不了自己的博客样式，决定对其升级一版，在这个过程中发现个人采用的博客主题&lt;a href=&#34;https://github.com/olOwOlo/hugo-theme-even&#34;&gt;&lt;strong&gt;Even&lt;/strong&gt;&lt;/a&gt;功能很强大，基于上没做啥修改就达到了自己想要的效果，特此记录下。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>[译]如何检测一个Hugo站点是开发环境还是生产环境</title>
+				<link>https://lucumt.info/post/hugo/check-if-a-hugo-site-is-in-development-or-production/</link>
+				<pubDate>Sun, 19 Jun 2022 12:09:19 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/check-if-a-hugo-site-is-in-development-or-production/</guid>
+				<description>&lt;p&gt;本文翻译自&lt;a href=&#34;https://dev.to/tylerlwsmith/check-if-a-hugo-site-is-in-development-or-production-2beb&#34;&gt;&lt;strong&gt;How to check if a Hugo site is in development or production&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>利用Github Pages和基于Go的Hugo搭建个人博客</title>
+				<link>https://lucumt.info/post/hugo/create-website-with-hugo/</link>
+				<pubDate>Sat, 27 Feb 2016 22:23:37 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/create-website-with-hugo/</guid>
+				<description>&lt;p&gt;一直以来都想拥有一个属于自己的博客，前段时间在学习&lt;code&gt;Go&lt;/code&gt; ，于是利用&lt;code&gt;Hugo&lt;/code&gt; 和&lt;code&gt;Github Pages&lt;/code&gt; 搭建了一个简易的个人博客，先简单记录下。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

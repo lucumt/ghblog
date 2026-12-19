@@ -1,61 +1,66 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Gitbook on 飞狐的部落格</title>
-    <link>https://lucumt.info/tags/gitbook/</link>
-    <description>Recent content in Gitbook on 飞狐的部落格</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Mon, 09 Jun 2025 18:32:17 +0800</lastBuildDate>
-    <atom:link href="https://lucumt.info/tags/gitbook/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>在GitBook中添加浏览器类型与版本检测</title>
-      <link>https://lucumt.info/post/gitbook/add-browser-check-function/</link>
-      <pubDate>Mon, 09 Jun 2025 18:32:17 +0800</pubDate>
-      <guid>https://lucumt.info/post/gitbook/add-browser-check-function/</guid>
-      <description>&lt;p&gt;在部门使用&lt;code&gt;GitBook&lt;/code&gt;的过程中，发现有些同事使用旧版的&lt;code&gt;Chrome&lt;/code&gt;浏览器会造成&lt;code&gt;GitBook&lt;/code&gt;页面显示不正常，故开发了一款插件对当前使用的浏览器类型和版本进行检测，强制使用不能低于特定版本的&lt;code&gt;Chrome&lt;/code&gt;浏览器，否则会弹出提示信息。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>给GitBook生成的html页面中添加水印支持</title>
-      <link>https://lucumt.info/post/gitbook/add-watermark-in-gitbook/</link>
-      <pubDate>Thu, 16 Jan 2025 13:38:21 +0800</pubDate>
-      <guid>https://lucumt.info/post/gitbook/add-watermark-in-gitbook/</guid>
-      <description>&lt;p&gt;简要介绍个人基于&lt;a href=&#34;https://zhensherlock.github.io/watermark-js-plus/&#34;&gt;&lt;strong&gt;watermark-js-plus&lt;/strong&gt;&lt;/a&gt;开发的一款&lt;code&gt;GitBook&lt;/code&gt;&lt;a href=&#34;https://github.com/gitbook-plugin-fox/gitbook-plugin-watermark-fox&#34;&gt;&lt;strong&gt;水印插件&lt;/strong&gt;&lt;/a&gt;，可用于给&lt;code&gt;GitBook&lt;/code&gt;所有页面添加自定义水印，且能根据需求动态的开启或关闭。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>利用Hugo来替代GitBook实现文档展示</title>
-      <link>https://lucumt.info/post/hugo/using-hugo-to-show-document-like-gitbook/</link>
-      <pubDate>Fri, 06 Sep 2024 10:26:52 +0800</pubDate>
-      <guid>https://lucumt.info/post/hugo/using-hugo-to-show-document-like-gitbook/</guid>
-      <description>&lt;p&gt;基于&lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt;中的&lt;a href=&#34;https://github.com/alex-shpak/hugo-book&#34;&gt;hugo-book&lt;/a&gt;主题简要记录搭建并生成类似&lt;code&gt;GitBook&lt;/code&gt;的展示效果，以便在需要进行文档管理与展示时，可以多一种选择。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>给GitBook中的SVG图像提供缩放和下载功能</title>
-      <link>https://lucumt.info/post/gitbook/add-zoom-and-export-feature-for-svg-inside-gitbook/</link>
-      <pubDate>Thu, 27 Jun 2024 20:35:45 +0800</pubDate>
-      <guid>https://lucumt.info/post/gitbook/add-zoom-and-export-feature-for-svg-inside-gitbook/</guid>
-      <description>&lt;p&gt;简要说明如何给&lt;code&gt;GitBook&lt;/code&gt;中的&lt;code&gt;SVG&lt;/code&gt;图像提供缩放和下载功能，实现可对复杂的&lt;code&gt;SVG&lt;/code&gt;图像进行缩放和下载。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>GitBook插件中实现从多个不同的文件夹下加载css和js文件</title>
-      <link>https://lucumt.info/post/gitbook/gitbook-plugin-load-css-and-js-from-multiple-folder/</link>
-      <pubDate>Sun, 10 Dec 2023 16:21:12 +0800</pubDate>
-      <guid>https://lucumt.info/post/gitbook/gitbook-plugin-load-css-and-js-from-multiple-folder/</guid>
-      <description>&lt;p&gt;在&lt;a href=&#34;https://lucumt.info/post/gitbook/using-docker-to-build-gitbook-with-gitlab-runner/&#34;&gt;&lt;strong&gt;在Docker中构建GitBook并整合GitLab Runner的使用经验分享&lt;/strong&gt;&lt;/a&gt;一文中，自己在&lt;code&gt;Docker&lt;/code&gt;环境下基于&lt;code&gt;GitLab Runner&lt;/code&gt;实现了&lt;code&gt;GitBook&lt;/code&gt;的自动构建，同时基于实际使用需求添加了很多&lt;code&gt;GitBook&lt;/code&gt;插件，在此过程中积累了一些&lt;code&gt;GitBook&lt;/code&gt;插件的开发与使用经验。&lt;/p&gt;&#xA;&lt;p&gt;本文简要介绍自己在&lt;code&gt;GitBook&lt;/code&gt;插件定制化修改过程中如何实现从多个不同的文件夹下加载&lt;code&gt;js&lt;/code&gt;和&lt;code&gt;css&lt;/code&gt;文件的实现过程。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[非原创]解决Gitbook安装过程中出现的Error: Missing required argument #1错误</title>
-      <link>https://lucumt.info/post/gitbook/gitbook-install-missing-required-argement/</link>
-      <pubDate>Fri, 13 Oct 2023 19:10:56 +0800</pubDate>
-      <guid>https://lucumt.info/post/gitbook/gitbook-install-missing-required-argement/</guid>
-      <description>&lt;p&gt;本文来源于个人在使用&lt;code&gt;GitBook&lt;/code&gt;中遇到的问题，尽管自己通过 &lt;strong&gt;&lt;a href=&#34;https://blog.csdn.net/AntiO2/article/details/125964797&#34;&gt;gitbook出现if (args[ii] == null) throw missingRequiredArg(ii 解决&lt;/a&gt;&lt;/strong&gt; 这篇文章很快的找到了问题的解决方案，但该文章发布在CSDN，而CSDN的使用体验糟糕已是尽人皆知(此处不得不说一声 &lt;strong&gt;CSDN fuck you!&lt;/strong&gt;)。&lt;/p&gt;&#xA;&lt;p&gt;为了给其他使用者提供一个简洁干净的参考，故写此文章。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>在Docker中构建GitBook并整合GitLab Runner的使用经验分享</title>
-      <link>https://lucumt.info/post/gitbook/using-docker-to-build-gitbook-with-gitlab-runner/</link>
-      <pubDate>Sat, 07 Oct 2023 10:14:02 +0800</pubDate>
-      <guid>https://lucumt.info/post/gitbook/using-docker-to-build-gitbook-with-gitlab-runner/</guid>
-      <description>&lt;p&gt;由于&lt;code&gt;Docsify&lt;/code&gt;采用单页渲染的方式，在初次打开是特别慢，近期将团队内部的知识库工具从&lt;code&gt;Docsify&lt;/code&gt;迁移到基于&lt;code&gt;Docker&lt;/code&gt;搭建的&lt;code&gt;GitBook&lt;/code&gt;并结合&lt;code&gt;GitLab Runner&lt;/code&gt;实现自动更新，在这其中踩了一些坑，简单记录下。&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Gitbook on 飞狐的部落格</title>
+		<link>https://lucumt.info/tags/gitbook/</link>
+		<description>Recent content in Gitbook on 飞狐的部落格</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Mon, 09 Jun 2025 18:32:17 +0800</lastBuildDate>
+		
+			<atom:link href="https://lucumt.info/tags/gitbook/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>在GitBook中添加浏览器类型与版本检测</title>
+				<link>https://lucumt.info/post/gitbook/add-browser-check-function/</link>
+				<pubDate>Mon, 09 Jun 2025 18:32:17 +0800</pubDate>
+				<guid>https://lucumt.info/post/gitbook/add-browser-check-function/</guid>
+				<description>&lt;p&gt;在部门使用&lt;code&gt;GitBook&lt;/code&gt;的过程中，发现有些同事使用旧版的&lt;code&gt;Chrome&lt;/code&gt;浏览器会造成&lt;code&gt;GitBook&lt;/code&gt;页面显示不正常，故开发了一款插件对当前使用的浏览器类型和版本进行检测，强制使用不能低于特定版本的&lt;code&gt;Chrome&lt;/code&gt;浏览器，否则会弹出提示信息。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>给GitBook生成的html页面中添加水印支持</title>
+				<link>https://lucumt.info/post/gitbook/add-watermark-in-gitbook/</link>
+				<pubDate>Thu, 16 Jan 2025 13:38:21 +0800</pubDate>
+				<guid>https://lucumt.info/post/gitbook/add-watermark-in-gitbook/</guid>
+				<description>&lt;p&gt;简要介绍个人基于&lt;a href=&#34;https://zhensherlock.github.io/watermark-js-plus/&#34;&gt;&lt;strong&gt;watermark-js-plus&lt;/strong&gt;&lt;/a&gt;开发的一款&lt;code&gt;GitBook&lt;/code&gt;&lt;a href=&#34;https://github.com/gitbook-plugin-fox/gitbook-plugin-watermark-fox&#34;&gt;&lt;strong&gt;水印插件&lt;/strong&gt;&lt;/a&gt;，可用于给&lt;code&gt;GitBook&lt;/code&gt;所有页面添加自定义水印，且能根据需求动态的开启或关闭。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>利用Hugo来替代GitBook实现文档展示</title>
+				<link>https://lucumt.info/post/hugo/using-hugo-to-show-document-like-gitbook/</link>
+				<pubDate>Fri, 06 Sep 2024 10:26:52 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/using-hugo-to-show-document-like-gitbook/</guid>
+				<description>&lt;p&gt;基于&lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt;中的&lt;a href=&#34;https://github.com/alex-shpak/hugo-book&#34;&gt;hugo-book&lt;/a&gt;主题简要记录搭建并生成类似&lt;code&gt;GitBook&lt;/code&gt;的展示效果，以便在需要进行文档管理与展示时，可以多一种选择。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>给GitBook中的SVG图像提供缩放和下载功能</title>
+				<link>https://lucumt.info/post/gitbook/add-zoom-and-export-feature-for-svg-inside-gitbook/</link>
+				<pubDate>Thu, 27 Jun 2024 20:35:45 +0800</pubDate>
+				<guid>https://lucumt.info/post/gitbook/add-zoom-and-export-feature-for-svg-inside-gitbook/</guid>
+				<description>&lt;p&gt;简要说明如何给&lt;code&gt;GitBook&lt;/code&gt;中的&lt;code&gt;SVG&lt;/code&gt;图像提供缩放和下载功能，实现可对复杂的&lt;code&gt;SVG&lt;/code&gt;图像进行缩放和下载。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>GitBook插件中实现从多个不同的文件夹下加载css和js文件</title>
+				<link>https://lucumt.info/post/gitbook/gitbook-plugin-load-css-and-js-from-multiple-folder/</link>
+				<pubDate>Sun, 10 Dec 2023 16:21:12 +0800</pubDate>
+				<guid>https://lucumt.info/post/gitbook/gitbook-plugin-load-css-and-js-from-multiple-folder/</guid>
+				<description>&lt;p&gt;在&lt;a href=&#34;https://lucumt.info/post/gitbook/using-docker-to-build-gitbook-with-gitlab-runner/&#34;&gt;&lt;strong&gt;在Docker中构建GitBook并整合GitLab Runner的使用经验分享&lt;/strong&gt;&lt;/a&gt;一文中，自己在&lt;code&gt;Docker&lt;/code&gt;环境下基于&lt;code&gt;GitLab Runner&lt;/code&gt;实现了&lt;code&gt;GitBook&lt;/code&gt;的自动构建，同时基于实际使用需求添加了很多&lt;code&gt;GitBook&lt;/code&gt;插件，在此过程中积累了一些&lt;code&gt;GitBook&lt;/code&gt;插件的开发与使用经验。&lt;/p&gt;&#xA;&lt;p&gt;本文简要介绍自己在&lt;code&gt;GitBook&lt;/code&gt;插件定制化修改过程中如何实现从多个不同的文件夹下加载&lt;code&gt;js&lt;/code&gt;和&lt;code&gt;css&lt;/code&gt;文件的实现过程。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>[非原创]解决Gitbook安装过程中出现的Error: Missing required argument #1错误</title>
+				<link>https://lucumt.info/post/gitbook/gitbook-install-missing-required-argement/</link>
+				<pubDate>Fri, 13 Oct 2023 19:10:56 +0800</pubDate>
+				<guid>https://lucumt.info/post/gitbook/gitbook-install-missing-required-argement/</guid>
+				<description>&lt;p&gt;本文来源于个人在使用&lt;code&gt;GitBook&lt;/code&gt;中遇到的问题，尽管自己通过 &lt;strong&gt;&lt;a href=&#34;https://blog.csdn.net/AntiO2/article/details/125964797&#34;&gt;gitbook出现if (args[ii] == null) throw missingRequiredArg(ii 解决&lt;/a&gt;&lt;/strong&gt; 这篇文章很快的找到了问题的解决方案，但该文章发布在CSDN，而CSDN的使用体验糟糕已是尽人皆知(此处不得不说一声 &lt;strong&gt;CSDN fuck you!&lt;/strong&gt;)。&lt;/p&gt;&#xA;&lt;p&gt;为了给其他使用者提供一个简洁干净的参考，故写此文章。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>在Docker中构建GitBook并整合GitLab Runner的使用经验分享</title>
+				<link>https://lucumt.info/post/gitbook/using-docker-to-build-gitbook-with-gitlab-runner/</link>
+				<pubDate>Sat, 07 Oct 2023 10:14:02 +0800</pubDate>
+				<guid>https://lucumt.info/post/gitbook/using-docker-to-build-gitbook-with-gitlab-runner/</guid>
+				<description>&lt;p&gt;由于&lt;code&gt;Docsify&lt;/code&gt;采用单页渲染的方式，在初次打开是特别慢，近期将团队内部的知识库工具从&lt;code&gt;Docsify&lt;/code&gt;迁移到基于&lt;code&gt;Docker&lt;/code&gt;搭建的&lt;code&gt;GitBook&lt;/code&gt;并结合&lt;code&gt;GitLab Runner&lt;/code&gt;实现自动更新，在这其中踩了一些坑，简单记录下。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

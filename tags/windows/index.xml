@@ -1,26 +1,31 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Windows on 飞狐的部落格</title>
-    <link>https://lucumt.info/tags/windows/</link>
-    <description>Recent content in Windows on 飞狐的部落格</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Wed, 12 Jun 2024 13:26:28 +0800</lastBuildDate>
-    <atom:link href="https://lucumt.info/tags/windows/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>给Windows中的命令添加别名</title>
-      <link>https://lucumt.info/post/other/add-alias-to-commands-on-windows/</link>
-      <pubDate>Wed, 12 Jun 2024 13:26:28 +0800</pubDate>
-      <guid>https://lucumt.info/post/other/add-alias-to-commands-on-windows/</guid>
-      <description>&lt;p&gt;简要记录如何在&lt;code&gt;Windows&lt;/code&gt;操作系统中通过&lt;a href=&#34;https://en.wikipedia.org/wiki/Batch_file&#34;&gt;&lt;strong&gt;批处理脚本&lt;/strong&gt;&lt;/a&gt;来给复杂的命令添加别名以简化使用。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>将Windows中的画图工具默认菜单从“文件”切换到“菜单”</title>
-      <link>https://lucumt.info/post/other/switch-windows-paint-default-tab-to-home/</link>
-      <pubDate>Tue, 07 Apr 2020 15:21:27 +0800</pubDate>
-      <guid>https://lucumt.info/post/other/switch-windows-paint-default-tab-to-home/</guid>
-      <description>&lt;p&gt;简要介绍如何在&lt;code&gt;Windows&lt;/code&gt;中的画图工具新打开一个画图时将其默认菜单从&lt;code&gt;文件&lt;/code&gt;切换到&lt;code&gt;菜单&lt;/code&gt;。&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Windows on 飞狐的部落格</title>
+		<link>https://lucumt.info/tags/windows/</link>
+		<description>Recent content in Windows on 飞狐的部落格</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 12 Jun 2024 13:26:28 +0800</lastBuildDate>
+		
+			<atom:link href="https://lucumt.info/tags/windows/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>给Windows中的命令添加别名</title>
+				<link>https://lucumt.info/post/other/add-alias-to-commands-on-windows/</link>
+				<pubDate>Wed, 12 Jun 2024 13:26:28 +0800</pubDate>
+				<guid>https://lucumt.info/post/other/add-alias-to-commands-on-windows/</guid>
+				<description>&lt;p&gt;简要记录如何在&lt;code&gt;Windows&lt;/code&gt;操作系统中通过&lt;a href=&#34;https://en.wikipedia.org/wiki/Batch_file&#34;&gt;&lt;strong&gt;批处理脚本&lt;/strong&gt;&lt;/a&gt;来给复杂的命令添加别名以简化使用。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>将Windows中的画图工具默认菜单从“文件”切换到“菜单”</title>
+				<link>https://lucumt.info/post/other/switch-windows-paint-default-tab-to-home/</link>
+				<pubDate>Tue, 07 Apr 2020 15:21:27 +0800</pubDate>
+				<guid>https://lucumt.info/post/other/switch-windows-paint-default-tab-to-home/</guid>
+				<description>&lt;p&gt;简要介绍如何在&lt;code&gt;Windows&lt;/code&gt;中的画图工具新打开一个画图时将其默认菜单从&lt;code&gt;文件&lt;/code&gt;切换到&lt;code&gt;菜单&lt;/code&gt;。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>

@@ -8,49 +8,49 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
 
 <meta http-equiv="Cache-Control" content="no-transform" />
-<meta http-equiv="Cache-Control" content="no-siteapp" />
-
-<meta name="theme-color" content="#f8f5ec" />
-<meta name="msapplication-navbutton-color" content="#f8f5ec">
+<meta http-equiv="Cache-Control" content="no-siteapp" /><meta name="theme-color" content="#067a92" />
+<meta name="msapplication-navbutton-color" content="#067a92">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="#f8f5ec">
+<meta name="apple-mobile-web-app-status-bar-style" content="#067a92">
 
 
 <meta name="author" content="Rosen Lu" /><meta name="description" content="简单记录在利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针的问题，以及对应的解决方案" /><meta name="keywords" content="junit5,springboot,“空指针”" />
-<meta name="generator" content="Hugo0.126.1with theme even" />
+<meta name="generator" content="Hugo0.170.0with theme even" />
 
 
 <link rel="canonical" href="https://lucumt.info/post/junit/autowire-object-is-null-when-run-maven-test/" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/manifest.json">
-<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#067a92">
 
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
-<link href="/sass/main.min.f8a15eb0c012e3545d8b6ed47dcb94694059de6131ffb16c8bf6a65b3af1bf61.css" rel="stylesheet">
+<link href="/sass/main.min.0f04431c78972623738451de050501e79b554b40bce684b94d243628a0ddedf9.css" rel="stylesheet">
 <link href="/lib/fancybox/jquery.fancybox-3.1.20.min.css" rel="stylesheet"><meta property="og:url" content="https://lucumt.info/post/junit/autowire-object-is-null-when-run-maven-test/">
-  <meta property="og:site_name" content="飞狐的部落格">
-  <meta property="og:title" content="利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针">
-  <meta property="og:description" content="简单记录在利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针的问题，以及对应的解决方案">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="post">
-    <meta property="article:published_time" content="2025-03-24T10:18:30+08:00">
-    <meta property="article:modified_time" content="2025-03-24T10:18:30+08:00">
-    <meta property="article:tag" content="Junit5">
-    <meta property="article:tag" content="Springboot">
+	<meta property="og:site_name" content="飞狐的部落格">
+	<meta property="og:title" content="利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针">
+	<meta property="og:description" content="简单记录在利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针的问题，以及对应的解决方案">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2025-03-24T10:18:30+08:00">
+		<meta property="article:modified_time" content="2025-03-24T10:18:30+08:00">
+		<meta property="article:tag" content="Junit5">
+		<meta property="article:tag" content="Springboot">
 
-  <meta itemprop="name" content="利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针">
-  <meta itemprop="description" content="简单记录在利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针的问题，以及对应的解决方案">
-  <meta itemprop="datePublished" content="2025-03-24T10:18:30+08:00">
-  <meta itemprop="dateModified" content="2025-03-24T10:18:30+08:00">
-  <meta itemprop="wordCount" content="1144">
-  <meta itemprop="keywords" content="junit5,springboot,“空指针”">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针">
-  <meta name="twitter:description" content="简单记录在利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针的问题，以及对应的解决方案">
+	<meta itemprop="name" content="利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针">
+	<meta itemprop="description" content="简单记录在利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针的问题，以及对应的解决方案">
+	<meta itemprop="datePublished" content="2025-03-24T10:18:30+08:00">
+	<meta itemprop="dateModified" content="2025-03-24T10:18:30+08:00">
+	<meta itemprop="wordCount" content="1144">
+	<meta itemprop="keywords" content="junit5,springboot,“空指针”">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针">
+	<meta name="twitter:description" content="简单记录在利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针的问题，以及对应的解决方案">
 
 <!--[if lte IE 9]>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/classlist/1.1.20170427/classList.min.js"></script>
@@ -63,13 +63,13 @@
 <link href="/lib/prism-1.29.0/plugins/line-highlight/prism-line-highlight.min.css" rel="stylesheet">
 <link href="/lib/prism-1.29.0/plugins/line-numbers/prism-line-numbers.min.css" rel="stylesheet">
 </head>
-<body>
-	  
-	  <a href="https://github.com/lucumt/ghblog" title="https://github.com/lucumt/ghblog" target="_blank">  
-	  <img style="position: fixed; top: 0; right: 0; border: 0; z-index:9999;" 
-		 src="/blog_img/forkme_right_gray.png" 
-		 alt="Fork me on GitHub">
-	  </a><div id="mobile-navbar" class="mobile-navbar">
+<body class="is-article">
+    
+    <a class="github-fork-ribbon" href="https://github.com/lucumt/ghblog" title="https://github.com/lucumt/ghblog" target="_blank" rel="noopener">
+      <img style="position: fixed; top: 0; right: 0; border: 0; z-index: 9999;"
+           src="/blog_img/forkme_right_gray.png"
+           alt="Fork me on GitHub">
+    </a><div class="reading-progress" aria-hidden="true"><span></span></div><div id="mobile-navbar" class="mobile-navbar">
   <div class="mobile-header-logo">
     <a href="/" class="logo">Rosen&#39;s World</a>
   </div>
@@ -85,16 +85,16 @@
         <li class="mobile-menu-item">主页</li>
       </a><a href="/post/">
         <li class="mobile-menu-item">归档</li>
-      </a><a href="/tags/">
-        <li class="mobile-menu-item">标签</li>
       </a><a href="/categories/">
         <li class="mobile-menu-item">分类</li>
+      </a><a href="/tags/">
+        <li class="mobile-menu-item">标签</li>
       </a><a href="/about/">
         <li class="mobile-menu-item">关于我</li>
-      </a><a href="https://tech.lucumt.info">
-        <li class="mobile-menu-item">外链</li>
       </a><a href="/search/">
         <li class="mobile-menu-item">搜索</li>
+      </a><a href="https://tech.lucumt.info">
+        <li class="mobile-menu-item">外链</li>
       </a>
   </ul>
 
@@ -103,58 +103,62 @@
 
 </nav>
 <div class="container" id="mobile-panel"><header id="header" class="header"><div class="logo-wrapper">
-  <a href="/" class="logo">Rosen&#39;s World</a>
-</div>
+  <a href="/" class="logo">Rosen&#39;s World</a><span class="logo-tagline">记录技术 · 分享思考</span></div>
 
 
 
 
 
-<nav class="site-navbar">
-  <ul id="menu" class="menu">
+<nav class="site-navbar"><ul id="menu" class="menu">
     <li class="menu-item">
         <a class="menu-item-link" href="/">主页</a>
       </li><li class="menu-item">
         <a class="menu-item-link" href="/post/">归档</a>
       </li><li class="menu-item">
-        <a class="menu-item-link" href="/tags/">标签</a>
-      </li><li class="menu-item">
         <a class="menu-item-link" href="/categories/">分类</a>
+      </li><li class="menu-item">
+        <a class="menu-item-link" href="/tags/">标签</a>
       </li><li class="menu-item">
         <a class="menu-item-link" href="/about/">关于我</a>
       </li><li class="menu-item">
-        <a class="menu-item-link" href="https://tech.lucumt.info">外链</a>
-      </li><li class="menu-item">
         <a class="menu-item-link" href="/search/">搜索</a>
+      </li><li class="menu-item">
+        <a class="menu-item-link" href="https://tech.lucumt.info" target="_blank" rel="noopener">外链</a>
       </li>
   </ul>
 </nav>
-
     </header><main id="main" class="main">
       <div class="content-wrapper">
         <div id="content" class="content">
-          <article class="post">
-    
-    <header class="post-header">
-      <h1 class="post-title">利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针</h1>
+          <article class="post single-post no-toc">
+    <div class="post-body">
+      
+      <header class="post-header">
+        <div class="post-card-top">
+          <div class="post-categories"><a class="post-cat" href="/categories/%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95/">单元测试</a>
+          </div>
+          <span class="post-reading">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            3 分钟阅读
+          </span>
+        </div>
+        <h1 class="post-title">利用SpringBoot3与JUnit5进行单元测试时依赖注入对象报空指针</h1>
 
-      <div class="post-meta">
-        <span class="post-time"> 2025-03-24 </span>
-        <div class="post-category">
-            <a href="/categories/%E5%8D%95%E5%85%83%E6%B5%8B%E8%AF%95/"> 单元测试 </a>
-            </div>
-          <span class="more-meta"> 约 1144 字 </span>
-          <span class="more-meta"> 预计阅读 3 分钟 </span>
-        <span id="busuanzi_container_page_pv" class="more-meta"> <span id="busuanzi_value_page_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次阅读 </span>
-      </div>
-    </header>
+        <div class="post-meta">
+          <span class="post-time">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 11h18"></path></svg>
+            <time datetime="2025-03-24">2025-03-24</time>
+          </span>
+          <span id="busuanzi_container_page_pv" class="more-meta"> <span id="busuanzi_value_page_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次阅读 </span>
+        </div>
+      </header>
 
-    
-	 
-	  	
-	
-    <div class="post-content image-border">
-	 <p>近期有个项目采用了<a href="https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Release-Notes"><strong>SpringBoot3</strong> </a>以及<a href="https://junit.org/junit5"><strong>JUnit5</strong></a>进行单元测试，在此过程中一直提示<code>Spring</code>中依赖注入报错的问题，该问题的解决方案比较特殊，主要是升级<a href="https://maven.apache.org/surefire/maven-surefire-plugin"><strong>maven-surefire-plugin</strong></a>的版本，故简单记录下。</p>
+      
+      
+        
+      
+      <div class="post-content image-border">
+        <p>近期有个项目采用了<a href="https://github.com/spring-projects/spring-boot/wiki/Spring-Boot-3.0-Release-Notes"><strong>SpringBoot3</strong> </a>以及<a href="https://junit.org/junit5"><strong>JUnit5</strong></a>进行单元测试，在此过程中一直提示<code>Spring</code>中依赖注入报错的问题，该问题的解决方案比较特殊，主要是升级<a href="https://maven.apache.org/surefire/maven-surefire-plugin"><strong>maven-surefire-plugin</strong></a>的版本，故简单记录下。</p>
 <h2 id="问题描述">问题描述</h2>
 <p>相关代码如下，主要基于<code>UserMapperTest</code>进行测试</p>
 <div class='codetabs'>
@@ -475,65 +479,65 @@ public class AuthApplication {
 <p>一开始自己主要通过<code>Google</code>搜索，主要找到<a href="https://stackoverflow.com/questions/62871584/why-is-an-autowired-controller-always-null-in-junit5-tests">回复1</a>和<a href="https://stackoverflow.com/questions/54928869/migrating-from-junit4-to-junit5-throws-nullpointerexception-on-autowired-reposi">回复2</a>，但均未能解决报错问题。</p>
 <p>咨询<code>Deepseek</code>后，其给出的解决方案如下，挨个对照检查，自己的项目中并没有违反相关约束。</p>
 <table>
-<thead>
-<tr>
-<th style="text-align:left">错误原因</th>
-<th style="text-align:left">解决方案</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left">缺少 <code>@SpringBootTest</code></td>
-<td style="text-align:left">添加 <code>@SpringBootTest</code> 注解</td>
-</tr>
-<tr>
-<td style="text-align:left">包路径不正确</td>
-<td style="text-align:left">调整测试类包位置或显式指定扫描路径</td>
-</tr>
-<tr>
-<td style="text-align:left">依赖未正确引入</td>
-<td style="text-align:left">检查 <code>spring-boot-starter-test</code> 依赖</td>
-</tr>
-<tr>
-<td style="text-align:left">Bean未被<code>Spring</code>管理</td>
-<td style="text-align:left">添加 <code>@Component</code> 等注解或检查扫描配置</td>
-</tr>
-<tr>
-<td style="text-align:left">混淆<code>JUnit4</code>/<code>JUnit5</code> 注解</td>
-<td style="text-align:left">移除 <code>@RunWith</code>，使用<code>JUnit5</code>注解</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left">错误原因</th>
+					<th style="text-align: left">解决方案</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left">缺少 <code>@SpringBootTest</code></td>
+					<td style="text-align: left">添加 <code>@SpringBootTest</code> 注解</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">包路径不正确</td>
+					<td style="text-align: left">调整测试类包位置或显式指定扫描路径</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">依赖未正确引入</td>
+					<td style="text-align: left">检查 <code>spring-boot-starter-test</code> 依赖</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">Bean未被<code>Spring</code>管理</td>
+					<td style="text-align: left">添加 <code>@Component</code> 等注解或检查扫描配置</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">混淆<code>JUnit4</code>/<code>JUnit5</code> 注解</td>
+					<td style="text-align: left">移除 <code>@RunWith</code>，使用<code>JUnit5</code>注解</td>
+			</tr>
+	</tbody>
 </table>
 <p>通过添加<code>MyBatis</code>相关的说明，对提示词进行细化后，回答如下，挨个对照检查，依旧不能解决问题。</p>
 <table>
-<thead>
-<tr>
-<th style="text-align:left"><strong>现象</strong></th>
-<th style="text-align:left"><strong>解决方案</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left"><code>Mapper</code>接口未被扫描到</td>
-<td style="text-align:left">添加 <code>@MapperScan</code> 或检查包路径</td>
-</tr>
-<tr>
-<td style="text-align:left">数据源配置错误导致<code>MyBatis</code>初始化失败</td>
-<td style="text-align:left">检查测试环境的 <code>application.properties</code></td>
-</tr>
-<tr>
-<td style="text-align:left"><code>XML</code>映射文件未找到</td>
-<td style="text-align:left">确认 <code>mybatis.mapper-locations</code> 配置正确</td>
-</tr>
-<tr>
-<td style="text-align:left"><code>MyBatis</code>依赖版本不兼容</td>
-<td style="text-align:left">升级至与<code>Spring Boot 3.2</code>兼容的版本</td>
-</tr>
-<tr>
-<td style="text-align:left">测试未使用 <code>@Transactional</code> 导致数据库回滚问题</td>
-<td style="text-align:left">添加 <code>@Transactional</code> 注解在测试类或方法</td>
-</tr>
-</tbody>
+	<thead>
+			<tr>
+					<th style="text-align: left"><strong>现象</strong></th>
+					<th style="text-align: left"><strong>解决方案</strong></th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td style="text-align: left"><code>Mapper</code>接口未被扫描到</td>
+					<td style="text-align: left">添加 <code>@MapperScan</code> 或检查包路径</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">数据源配置错误导致<code>MyBatis</code>初始化失败</td>
+					<td style="text-align: left">检查测试环境的 <code>application.properties</code></td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><code>XML</code>映射文件未找到</td>
+					<td style="text-align: left">确认 <code>mybatis.mapper-locations</code> 配置正确</td>
+			</tr>
+			<tr>
+					<td style="text-align: left"><code>MyBatis</code>依赖版本不兼容</td>
+					<td style="text-align: left">升级至与<code>Spring Boot 3.2</code>兼容的版本</td>
+			</tr>
+			<tr>
+					<td style="text-align: left">测试未使用 <code>@Transactional</code> 导致数据库回滚问题</td>
+					<td style="text-align: left">添加 <code>@Transactional</code> 注解在测试类或方法</td>
+			</tr>
+	</tbody>
 </table>
 <p>无奈之下只能继续搜索，找到了印度三哥写的<a href="https://mkyong.com/maven/maven-test-failed-on-spring-autowired-and-junit-5">这篇文章</a>，其中说明<code>maven-surefire-plugin</code>的版本太旧，需要进行升级。</p>
 <p>去对应报错信息处查看，确实如此</p>
@@ -563,27 +567,28 @@ public class AuthApplication {
 &lt;/build&gt;</code>
 </pre><p>重新执行<code>mvn clean compile test</code>，可看出能正常执行成功。</p>
 <p><img src="/blog_img/junit/autowire-object-is-null-when-run-maven-test/run-junit-test-with-maven-success.png" alt="命令行中通过maven运行成功" title="命令行中通过maven运行成功"></p>
-    </div>
+      </div>
 
-    
+      
 <footer class="post-footer">
-      <div class="post-tags">
-          <a href="/tags/junit5/">junit5</a>
-          <a href="/tags/springboot/">springboot</a>
-          </div>
-      <nav class="post-nav">
-        <a class="prev" href="/post/gitbook/add-browser-check-function/">
-            <i class="iconfont icon-left"></i>
-            <span class="prev-text nav-default">在GitBook中添加浏览器类型与版本检测</span>
-            <span class="prev-text nav-mobile">上一篇</span>
-          </a>
-        <a class="next" href="/post/pointcloud/show-pcd-data-via-bytes-in-threejs/">
-            <span class="next-text nav-default">在three.js中加载字节形式的点云数据并利用Draco加快渲染速度</span>
-            <span class="next-text nav-mobile">下一篇</span>
-            <i class="iconfont icon-right"></i>
-          </a>
-      </nav>
-    </footer>
+        <div class="post-tags">
+            <span class="post-tags-label">标签</span>
+            <a href="/tags/junit5/">junit5</a>
+            <a href="/tags/springboot/">springboot</a>
+            </div><nav class="post-nav">
+          <a class="prev" href="/post/gitbook/add-browser-check-function/">
+              <span class="nav-direction"><i class="iconfont icon-left"></i> 上一篇</span>
+              <span class="nav-title nav-default">在GitBook中添加浏览器类型与版本检测</span>
+              <span class="nav-title nav-mobile">上一篇</span>
+            </a>
+          <a class="next" href="/post/pointcloud/show-pcd-data-via-bytes-in-threejs/">
+              <span class="nav-direction">下一篇 <i class="iconfont icon-right"></i></span>
+              <span class="nav-title nav-default">在three.js中加载字节形式的点云数据并利用Draco加快渲染速度</span>
+              <span class="nav-title nav-mobile">下一篇</span>
+            </a>
+        </nav>
+      </footer>
+    </div>
   </article>
         </div>
         
@@ -602,7 +607,7 @@ public class AuthApplication {
             data-emit-metadata="0"
             data-input-position="top"
             data-theme="light"
-            data-lang="en"
+            data-lang="zh-cn"
             data-loading="lazy"
             crossorigin="anonymous"
             async>
@@ -612,61 +617,47 @@ public class AuthApplication {
       </div>
     </main>
 	<footer id="footer" class="footer">
+      <div class="footer-inner">
+  <div class="footer-top">
+    <div class="footer-links-wrap">
+      <h3 class="footer-heading">关注我</h3>
+
       <div class="social-links">
-      <a href="mailto:cumtlu@126.com" class="iconfont icon-email" title="email"></a>
-      <a href="https://stackoverflow.com/users/3176419" class="iconfont icon-stack-overflow" title="stack-overflow"></a>
-      <a href="https://www.linkedin.com/in/%E8%BF%90%E5%BC%BA-%E5%8D%A2-50a08bb5/" class="iconfont icon-linkedin" title="linkedin"></a>
-      <a href="https://github.com/lucumt" class="iconfont icon-github" title="github"></a>
-  <a href="" type="application/rss+xml" class="iconfont icon-rss" title="rss"></a>
-</div>
-
-<div class="copyright">
-  <span class="power-by">
-    由 <a class="hexo-link" href="https://gohugo.io">Hugo</a> 强力驱动
-  </span>
-  <span class="division">|</span>
-  <span class="theme-info">
-    主题 - 
-    <a class="theme-link" href="https://github.com/olOwOlo/hugo-theme-even">Even</a>
-  </span>
-
-  <div class="busuanzi-footer">
-    <span id="busuanzi_container_site_pv"> 本站总访问量 <span id="busuanzi_value_site_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次 </span>
-      <span class="division">|</span>
-    <span id="busuanzi_container_site_uv"> 本站总访客数 <span id="busuanzi_value_site_uv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 人 </span>
+            <a href="mailto:cumtlu@126.com" class="iconfont icon-email" title="email" aria-label="email"></a>
+            <a href="https://stackoverflow.com/users/3176419" class="iconfont icon-stack-overflow" title="stack-overflow" aria-label="stack-overflow"></a>
+            <a href="https://www.linkedin.com/in/%E8%BF%90%E5%BC%BA-%E5%8D%A2-50a08bb5/" class="iconfont icon-linkedin" title="linkedin" aria-label="linkedin"></a>
+            <a href="https://github.com/lucumt" class="iconfont icon-github" title="github" aria-label="github"></a>
+        <a href="" type="application/rss+xml" class="iconfont icon-rss" title="rss" aria-label="rss"></a>
+      </div>
+    </div>
   </div>
 
-  <span class="copyright-year">
-    &copy; 
-    2016 - 
-    2025<span class="heart"><i class="iconfont icon-heart"></i></span><span></span>
-  </span>
-</div>
+  <div class="footer-bottom">
+    <div class="copyright">
+      <span class="copyright-year">
+        &copy; 2016 - 
+        2026
+        <span class="copyright-author">Rosen Lu</span>
+      </span>
+      <span class="footer-sep">·</span>
+      <span class="power-by">由 <a class="hexo-link" href="https://gohugo.io">Hugo</a> 强力驱动</span>
+      <span class="footer-sep">·</span>
+      <span class="theme-info">主题 <a class="theme-link" href="https://github.com/olOwOlo/hugo-theme-even">Even</a></span>
+    </div>
 
+    <div class="busuanzi-footer">
+      <span id="busuanzi_container_site_pv"> 本站总访问量 <span id="busuanzi_value_site_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次 </span>
+        <span class="division">|</span>
+      <span id="busuanzi_container_site_uv"> 本站总访客数 <span id="busuanzi_value_site_uv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 人 </span>
+    </div>
+  </div>
+</div>
     </footer><div class="back-to-top" id="back-to-top" title="回到顶部">
       <i class="iconfont icon-up"></i>
     </div>
   </div><script type="text/javascript" src="/lib/jquery/jquery-3.6.4.min.js"></script>
-  <script type="text/javascript" src="/lib/slideout/slideout-1.0.1.min.js"></script><script type="text/javascript" src="/lib/fancybox/jquery.fancybox-3.1.20.min.js"></script><script type="text/javascript" src="/js/main.min.4ae89da218555efa0e7093a20b92017d2e1202b66fff9fc2edf4cb8d44b44c6e.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7546563545653680"
-            crossorigin="anonymous"></script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=UA-75123653-1"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'UA-75123653-1');
-</script>
-
-
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3S3FFW5PH3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-3S3FFW5PH3');
-</script><script id="baidu_analytics">
+  <script type="text/javascript" src="/lib/slideout/slideout-1.0.1.min.js"></script><script type="text/javascript" src="/lib/fancybox/jquery.fancybox-3.1.20.min.js"></script><script type="text/javascript" src="/js/main.min.02f55d309816965a4de110010cdbe1a468a13966ca3845d06f146b729cf1ff40.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7546563545653680"
+            crossorigin="anonymous"></script><script id="baidu_analytics">
 	  var _hmt = _hmt || [];
 	  (function() {
 		if (window.location.hostname === 'localhost') return;

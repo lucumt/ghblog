@@ -1,47 +1,52 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-  <channel>
-    <title>Devops on 飞狐的部落格</title>
-    <link>https://lucumt.info/tags/devops/</link>
-    <description>Recent content in Devops on 飞狐的部落格</description>
-    <generator>Hugo</generator>
-    <language>en</language>
-    <lastBuildDate>Wed, 23 Oct 2024 15:21:19 +0800</lastBuildDate>
-    <atom:link href="https://lucumt.info/tags/devops/index.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Harbor清理垃圾时一直提示10010 object is not found导致清理失败</title>
-      <link>https://lucumt.info/post/devops/can-not-garbage-collection-in-harbor/</link>
-      <pubDate>Wed, 23 Oct 2024 15:21:19 +0800</pubDate>
-      <guid>https://lucumt.info/post/devops/can-not-garbage-collection-in-harbor/</guid>
-      <description>&lt;p&gt;记录&lt;code&gt;Harbor&lt;/code&gt;清理镜像垃圾时遇到的错误&lt;code&gt;{&amp;quot;errors&amp;quot;:[{&amp;quot;code&amp;quot;:&amp;quot;NOT_FOUND&amp;quot;,&amp;quot;message&amp;quot;:&amp;quot;{\&amp;quot;code\&amp;quot;:10010,\&amp;quot;message\&amp;quot;:\&amp;quot;object is not found\&amp;quot;,\&amp;quot;details\&amp;quot;:\&amp;quot;2cc49b89751876fa18acb008\&amp;quot;}&amp;quot;}]}&lt;/code&gt;导致回收失败，不能正常清理，最终占用越来越多的磁盘空间的解决过程。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>在基于MySQL的Grafana的柱状中不显示0值</title>
-      <link>https://lucumt.info/post/devops/hidden-zero-value-in-grafana-bar-chart/</link>
-      <pubDate>Fri, 19 Apr 2024 17:21:43 +0800</pubDate>
-      <guid>https://lucumt.info/post/devops/hidden-zero-value-in-grafana-bar-chart/</guid>
-      <description>&lt;p&gt;简单记录下自己在使用&lt;code&gt;Grafana&lt;/code&gt;过程中的一点点经验总结：通过修改sql的方式来消除柱状图中多余的0值。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>在KubeSphere的流水线中下载构建具有子模块的项目</title>
-      <link>https://lucumt.info/post/devops/checkout-project-with-submodule-in-kubesphere/</link>
-      <pubDate>Sat, 17 Jun 2023 14:27:13 +0800</pubDate>
-      <guid>https://lucumt.info/post/devops/checkout-project-with-submodule-in-kubesphere/</guid>
-      <description>&lt;p&gt;在使用&lt;a href=&#34;https://www.kubesphere.io/zh/&#34;&gt;&lt;strong&gt;KubeSphere&lt;/strong&gt;&lt;/a&gt;对公司项目进行持续集成时，有一个项目在&lt;code&gt;Gitlab&lt;/code&gt;中采用了&lt;a href=&#34;https://git-scm.com/book/en/v2/Git-Tools-Submodules&#34;&gt;&lt;strong&gt;Submodules&lt;/strong&gt;&lt;/a&gt;结构，导致原有的流水线不能直接使用，一番折腾后找到两种方案，其中一种比较优雅，简单记录下。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>利用Grafana和Prometheus对系统进行监控</title>
-      <link>https://lucumt.info/post/devops/using-grafana-and-prometheus-to-monitor-systems/</link>
-      <pubDate>Thu, 15 Dec 2022 10:56:54 +0800</pubDate>
-      <guid>https://lucumt.info/post/devops/using-grafana-and-prometheus-to-monitor-systems/</guid>
-      <description>&lt;p&gt;简要介绍如何在&lt;code&gt;docker&lt;/code&gt;环境下利用&lt;a href=&#34;https://grafana.com/&#34;&gt;&lt;strong&gt;Grafana&lt;/strong&gt;&lt;/a&gt;和&lt;a href=&#34;https://prometheus.io/&#34;&gt;&lt;strong&gt;Prometheus&lt;/strong&gt;&lt;/a&gt;对系统进行监控。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>基于Docker创建Harbor镜像仓库系统</title>
-      <link>https://lucumt.info/post/docker/install-harbor-via-docker/</link>
-      <pubDate>Tue, 25 May 2021 10:05:48 +0800</pubDate>
-      <guid>https://lucumt.info/post/docker/install-harbor-via-docker/</guid>
-      <description>&lt;p&gt;简要介绍基于&lt;code&gt;docker-compose&lt;/code&gt;安装&lt;code&gt;Harbor&lt;/code&gt;的过程，供后续参考。&lt;/p&gt;</description>
-    </item>
-  </channel>
+	<channel>
+		<title>Devops on 飞狐的部落格</title>
+		<link>https://lucumt.info/tags/devops/</link>
+		<description>Recent content in Devops on 飞狐的部落格</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Wed, 23 Oct 2024 15:21:19 +0800</lastBuildDate>
+		
+			<atom:link href="https://lucumt.info/tags/devops/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Harbor清理垃圾时一直提示10010 object is not found导致清理失败</title>
+				<link>https://lucumt.info/post/devops/can-not-garbage-collection-in-harbor/</link>
+				<pubDate>Wed, 23 Oct 2024 15:21:19 +0800</pubDate>
+				<guid>https://lucumt.info/post/devops/can-not-garbage-collection-in-harbor/</guid>
+				<description>&lt;p&gt;记录&lt;code&gt;Harbor&lt;/code&gt;清理镜像垃圾时遇到的错误&lt;code&gt;{&amp;quot;errors&amp;quot;:[{&amp;quot;code&amp;quot;:&amp;quot;NOT_FOUND&amp;quot;,&amp;quot;message&amp;quot;:&amp;quot;{\&amp;quot;code\&amp;quot;:10010,\&amp;quot;message\&amp;quot;:\&amp;quot;object is not found\&amp;quot;,\&amp;quot;details\&amp;quot;:\&amp;quot;2cc49b89751876fa18acb008\&amp;quot;}&amp;quot;}]}&lt;/code&gt;导致回收失败，不能正常清理，最终占用越来越多的磁盘空间的解决过程。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>在基于MySQL的Grafana的柱状中不显示0值</title>
+				<link>https://lucumt.info/post/devops/hidden-zero-value-in-grafana-bar-chart/</link>
+				<pubDate>Fri, 19 Apr 2024 17:21:43 +0800</pubDate>
+				<guid>https://lucumt.info/post/devops/hidden-zero-value-in-grafana-bar-chart/</guid>
+				<description>&lt;p&gt;简单记录下自己在使用&lt;code&gt;Grafana&lt;/code&gt;过程中的一点点经验总结：通过修改sql的方式来消除柱状图中多余的0值。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>在KubeSphere的流水线中下载构建具有子模块的项目</title>
+				<link>https://lucumt.info/post/devops/checkout-project-with-submodule-in-kubesphere/</link>
+				<pubDate>Sat, 17 Jun 2023 14:27:13 +0800</pubDate>
+				<guid>https://lucumt.info/post/devops/checkout-project-with-submodule-in-kubesphere/</guid>
+				<description>&lt;p&gt;在使用&lt;a href=&#34;https://www.kubesphere.io/zh/&#34;&gt;&lt;strong&gt;KubeSphere&lt;/strong&gt;&lt;/a&gt;对公司项目进行持续集成时，有一个项目在&lt;code&gt;Gitlab&lt;/code&gt;中采用了&lt;a href=&#34;https://git-scm.com/book/en/v2/Git-Tools-Submodules&#34;&gt;&lt;strong&gt;Submodules&lt;/strong&gt;&lt;/a&gt;结构，导致原有的流水线不能直接使用，一番折腾后找到两种方案，其中一种比较优雅，简单记录下。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>利用Grafana和Prometheus对系统进行监控</title>
+				<link>https://lucumt.info/post/devops/using-grafana-and-prometheus-to-monitor-systems/</link>
+				<pubDate>Thu, 15 Dec 2022 10:56:54 +0800</pubDate>
+				<guid>https://lucumt.info/post/devops/using-grafana-and-prometheus-to-monitor-systems/</guid>
+				<description>&lt;p&gt;简要介绍如何在&lt;code&gt;docker&lt;/code&gt;环境下利用&lt;a href=&#34;https://grafana.com/&#34;&gt;&lt;strong&gt;Grafana&lt;/strong&gt;&lt;/a&gt;和&lt;a href=&#34;https://prometheus.io/&#34;&gt;&lt;strong&gt;Prometheus&lt;/strong&gt;&lt;/a&gt;对系统进行监控。&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>基于Docker创建Harbor镜像仓库系统</title>
+				<link>https://lucumt.info/post/docker/install-harbor-via-docker/</link>
+				<pubDate>Tue, 25 May 2021 10:05:48 +0800</pubDate>
+				<guid>https://lucumt.info/post/docker/install-harbor-via-docker/</guid>
+				<description>&lt;p&gt;简要介绍基于&lt;code&gt;docker-compose&lt;/code&gt;安装&lt;code&gt;Harbor&lt;/code&gt;的过程，供后续参考。&lt;/p&gt;</description>
+			</item>
+	</channel>
 </rss>
