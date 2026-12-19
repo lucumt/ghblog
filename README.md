@@ -32,9 +32,7 @@
 
 ## 启动命令
 
-以下命令基于 `hugo server -w -D --renderToMemory`：
-
-### 包含所有文档（含草稿）
+### 包含草稿的所有文档
 
 ```bash
 hugo server -w -D --renderToMemory
