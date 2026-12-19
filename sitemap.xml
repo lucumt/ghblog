@@ -2,6 +2,16 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://lucumt.info/</loc>
+    <lastmod>2026-12-20T00:00:00+08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://lucumt.info/links/</loc>
+    <lastmod>2026-12-20T00:00:00+08:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://lucumt.info/categories/</loc>
     <lastmod>2026-12-19T23:07:00+08:00</lastmod>
   </url>
@@ -29,11 +39,6 @@
   <url>
     <loc>https://lucumt.info/tags/</loc>
     <lastmod>2026-12-19T23:07:00+08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://lucumt.info/</loc>
-    <lastmod>2026-12-19T23:20:00+08:00</lastmod>
   </url>
   
   <url>
