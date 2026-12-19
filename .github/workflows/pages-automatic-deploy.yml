@@ -20,6 +20,9 @@ jobs:
           hugo-version: '0.170.0'
           extended: true
 
+      - name: Install Sass
+        run: npm install --global sass
+
       - name: Build Hugo
         run: hugo -b "https://lucumt.info/" -e "production"
 
