@@ -384,10 +384,6 @@
       transition: opacity var(--transition-base);
     }
 
-    &:nth-child(4),
-    &:nth-child(5) {
-      grid-column: span 3;
-    }
 
     &:hover {
       border-color: var(--color-primary-border);
@@ -861,9 +857,7 @@
     .about-skills {
       grid-template-columns: repeat(2, minmax(0, 1fr));
 
-      .about-skill,
-      .about-skill:nth-child(4),
-      .about-skill:nth-child(5) {
+      .about-skill {
         grid-column: auto;
       }
     }

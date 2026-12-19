@@ -44,7 +44,7 @@ sequenceDiagrams:
     <div class="about-hero-copy">
       <p class="about-eyebrow">ABOUT ME · 关于我</p>
       <h1 class="about-title">你好，我是 <span>Rosen Lu</span></h1>
-      <p class="about-lead">一个混迹于帝都的程序猿，主要从事 <strong>Java</strong>、<strong>Python</strong> 和 <strong>Golang</strong> 相关的开发工作，欢迎互相交流！</p>
+      <p class="about-lead">一个混迹于帝都的各种打杂的中年油腻男与程序猿，欢迎互相交流~</p>
       <div class="about-hero-tags">
         <span>Java</span>
         <span>Python</span>
@@ -65,7 +65,7 @@ sequenceDiagrams:
     <aside class="about-profile">
       <div class="about-avatar"><img src="/blog_img/about/qisimao.jpg" alt="Rosen Lu 的头像"></div>
       <h2 class="about-profile-name">Rosen Lu</h2>
-      <p class="about-profile-role">Backend Developer · 北京</p>
+      <p class="about-profile-role">Full-Stack Engineer / Architect · 北京</p>
       <div class="about-social">
         <a class="iconfont icon-email" href="mailto:cumtlu@126.com" title="Email" aria-label="Email"></a>
         <a class="iconfont icon-github" href="https://github.com/lucumt" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"></a>
@@ -74,7 +74,7 @@ sequenceDiagrams:
       </div>
       <dl class="about-facts">
         <div><dt>坐标</dt><dd>北京</dd></div>
-        <div><dt>专注</dt><dd>Java · Python · Golang</dd></div>
+        <div><dt>专注</dt><dd>Java · Python · Golang · Node.js · AI</dd></div>
         <div><dt>母校</dt><dd>中国矿业大学</dd></div>
       </dl>
     </aside>
@@ -175,6 +175,12 @@ sequenceDiagrams:
         <h3 class="about-skill-title">Web 开发</h3>
         <p class="about-skill-desc">AI时代不区分前后端，两手都要抓</p>
         <div class="about-skill-tags"><span>HTML</span><span>JavaScript</span><span>jQuery</span><span>CSS</span><span>Node.js</span></div>
+      </article>
+      <article class="about-skill">
+        <span class="about-skill-index">06</span>
+        <h3 class="about-skill-title">AI</h3>
+        <p class="about-skill-desc">主要是AI规范落地与业务结合提效</p>
+        <div class="about-skill-tags"><span>Harness</span><span>AI提效</span></div>
       </article>
     </div>
   </section>
