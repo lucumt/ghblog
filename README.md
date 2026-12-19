@@ -16,11 +16,19 @@
 
 ## 技术实现
 - 访问地址: **[https://lucumt.info](https://lucumt.info)**
-- 博客引擎: **[Hugo](https://gohugo.io/)**（`hugo v0.170.0`）
+- 博客引擎: **[Hugo](https://gohugo.io/)**
+- 博客引擎运行时依赖版本: **`Hugo v0.170.0`**
 - 域名托管: **[GoDaddy](https://www.godaddy.com)**
 - 博客托管: **[Github Pages](https://pages.github.com/)**  
 
 其中[Hugo](https://gohugo.io/)博客引擎的样式采用[hugo-theme-even](https://github.com/olOwOlo/hugo-theme-even),博客搭建请参见[利用Github Pages和基于Go的Hugo搭建个人博客](http://lucumt.info/post/hugo/create-website-with-hugo/) 
+
+## 运行环境要求
+
+- 当前项目运行和构建依赖的 Hugo 版本：**`v0.170.0`**
+- SCSS 编译需要 **Dart Sass** 支持
+- GitHub Actions 工作流已固定使用 Hugo `0.170.0`
+
 
 ## 启动命令
 
