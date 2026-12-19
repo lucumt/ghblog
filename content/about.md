@@ -50,7 +50,8 @@ sequenceDiagrams:
         <span>Python</span>
         <span>Golang</span>
         <span>MySQL</span>
-        <span>MongoDB</span>
+        <span>NoSQL</span>
+        <span>Node.js</span>
       </div>
       <div class="about-actions">
         <a class="about-btn about-btn-light" href="mailto:cumtlu@126.com">
@@ -165,15 +166,15 @@ sequenceDiagrams:
       </article>
       <article class="about-skill">
         <span class="about-skill-index">04</span>
-        <h3 class="about-skill-title">MySQL / MongoDB</h3>
-        <p class="about-skill-desc">关系型数据库与文档数据库的日常使用与实践。</p>
-        <div class="about-skill-tags"><span>MySQL</span><span>MongoDB</span></div>
+        <h3 class="about-skill-title">MySQL / NoSQL</h3>
+        <p class="about-skill-desc">关系型数据库与非关系型数据库的日常使用与实践。</p>
+        <div class="about-skill-tags"><span>MySQL</span><span>NoSQL</span></div>
       </article>
       <article class="about-skill">
         <span class="about-skill-index">05</span>
-        <h3 class="about-skill-title">Web 前端</h3>
-        <p class="about-skill-desc">了解前端基础技术，能够配合后端完成页面开发与调试。</p>
-        <div class="about-skill-tags"><span>HTML</span><span>JavaScript</span><span>jQuery</span><span>CSS</span></div>
+        <h3 class="about-skill-title">Web 开发</h3>
+        <p class="about-skill-desc">AI时代不区分前后端，两手都要抓</p>
+        <div class="about-skill-tags"><span>HTML</span><span>JavaScript</span><span>jQuery</span><span>CSS</span><span>Node.js</span></div>
       </article>
     </div>
   </section>
