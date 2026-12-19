@@ -147,7 +147,7 @@
             data-emit-metadata="0"
             data-input-position="top"
             data-theme="{{ .Site.Params.giscus.theme}}"
-            data-lang="{{ .Site.Language.Locale }}"
+            data-lang="{{ .Site.Params.giscus.lang | default .Site.Language.Locale }}"
             data-loading="lazy"
             crossorigin="anonymous"
             async>

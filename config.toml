@@ -176,7 +176,8 @@ copyright = ""            # default: author.name ↓        # 默认为下面配
     repoId = "MDEwOlJlcG9zaXRvcnk0MTQ3MDEzOA=="
     category = "General"
     categoryId = "DIC_kwDOAnjIus4CRN6c"
-    theme = "light" 	
+    theme = "light"
+    lang = "zh-CN"          # giscus 语言代码区分大小写，需使用 zh-CN 而非 zh-cn
 
   [params.gitalk]           # Gitalk is a comment system based on GitHub issues. see https://github.com/gitalk/gitalk
     owner = ""              # Your GitHub ID
