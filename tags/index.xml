@@ -10,21 +10,35 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 21:45:00 +0800</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 23:07:00 +0800</lastBuildDate>
 		
 			<atom:link href="https://lucumt.info/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>Go</title>
 				<link>https://lucumt.info/tags/go/</link>
-				<pubDate>Sat, 19 Dec 2026 21:10:00 +0800</pubDate>
+				<pubDate>Sat, 19 Dec 2026 23:00:00 +0800</pubDate>
 				<guid>https://lucumt.info/tags/go/</guid>
 				<description></description>
 			</item>
 			<item>
 				<title>Hugo</title>
 				<link>https://lucumt.info/tags/hugo/</link>
-				<pubDate>Sat, 19 Dec 2026 21:10:00 +0800</pubDate>
+				<pubDate>Sat, 19 Dec 2026 23:00:00 +0800</pubDate>
 				<guid>https://lucumt.info/tags/hugo/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>JavaScript</title>
+				<link>https://lucumt.info/tags/javascript/</link>
+				<pubDate>Sat, 19 Dec 2026 23:00:00 +0800</pubDate>
+				<guid>https://lucumt.info/tags/javascript/</guid>
+				<description></description>
+			</item>
+			<item>
+				<title>主题</title>
+				<link>https://lucumt.info/tags/%E4%B8%BB%E9%A2%98/</link>
+				<pubDate>Sat, 19 Dec 2026 23:00:00 +0800</pubDate>
+				<guid>https://lucumt.info/tags/%E4%B8%BB%E9%A2%98/</guid>
 				<description></description>
 			</item>
 			<item>
@@ -91,7 +105,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>MySQL</title>
+				<title>Mysql</title>
 				<link>https://lucumt.info/tags/mysql/</link>
 				<pubDate>Mon, 16 Dec 2024 13:17:29 +0800</pubDate>
 				<guid>https://lucumt.info/tags/mysql/</guid>
@@ -175,7 +189,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Github</title>
+				<title>GitHub</title>
 				<link>https://lucumt.info/tags/github/</link>
 				<pubDate>Mon, 20 May 2024 09:44:44 +0800</pubDate>
 				<guid>https://lucumt.info/tags/github/</guid>
@@ -273,7 +287,7 @@
 				<description></description>
 			</item>
 			<item>
-				<title>Junit</title>
+				<title>JUnit</title>
 				<link>https://lucumt.info/tags/junit/</link>
 				<pubDate>Mon, 03 Jul 2023 22:42:07 +0800</pubDate>
 				<guid>https://lucumt.info/tags/junit/</guid>
@@ -340,13 +354,6 @@
 				<link>https://lucumt.info/tags/log4j/</link>
 				<pubDate>Thu, 13 Oct 2022 17:47:46 +0800</pubDate>
 				<guid>https://lucumt.info/tags/log4j/</guid>
-				<description></description>
-			</item>
-			<item>
-				<title>Javascript</title>
-				<link>https://lucumt.info/tags/javascript/</link>
-				<pubDate>Mon, 26 Sep 2022 09:39:47 +0800</pubDate>
-				<guid>https://lucumt.info/tags/javascript/</guid>
 				<description></description>
 			</item>
 			<item>

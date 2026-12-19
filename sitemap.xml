@@ -3,41 +3,56 @@
   
   <url>
     <loc>https://lucumt.info/categories/</loc>
-    <lastmod>2026-12-19T21:45:00+08:00</lastmod>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
   </url>
   
   <url>
     <loc>https://lucumt.info/tags/go/</loc>
-    <lastmod>2026-12-19T21:45:00+08:00</lastmod>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
   </url>
   
   <url>
     <loc>https://lucumt.info/tags/hugo/</loc>
-    <lastmod>2026-12-19T21:45:00+08:00</lastmod>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
   </url>
   
   <url>
-    <loc>https://lucumt.info/post/hugo/hugo-website-upgrade/</loc>
-    <lastmod>2026-12-19T21:45:00+08:00</lastmod>
+    <loc>https://lucumt.info/tags/javascript/</loc>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
   </url>
   
   <url>
     <loc>https://lucumt.info/post/</loc>
-    <lastmod>2026-12-19T21:45:00+08:00</lastmod>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
   </url>
   
   <url>
     <loc>https://lucumt.info/tags/</loc>
-    <lastmod>2026-12-19T21:45:00+08:00</lastmod>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
   </url>
   
   <url>
     <loc>https://lucumt.info/</loc>
-    <lastmod>2026-12-19T21:45:00+08:00</lastmod>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
   </url>
   
   <url>
     <loc>https://lucumt.info/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/</loc>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://lucumt.info/post/hugo/add-day-night-theme-toggle/</loc>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://lucumt.info/tags/%E4%B8%BB%E9%A2%98/</loc>
+    <lastmod>2026-12-19T23:07:00+08:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://lucumt.info/post/hugo/hugo-website-upgrade/</loc>
     <lastmod>2026-12-19T21:45:00+08:00</lastmod>
   </url>
   
@@ -759,11 +774,6 @@
   <url>
     <loc>https://lucumt.info/post/log4j/show-trace-id-only-if-exists-in-log4j2/</loc>
     <lastmod>2022-10-13T17:47:46+08:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://lucumt.info/tags/javascript/</loc>
-    <lastmod>2022-09-26T09:39:47+08:00</lastmod>
   </url>
   
   <url>

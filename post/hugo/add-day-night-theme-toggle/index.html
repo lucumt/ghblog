@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+  <title>为博客添加白天与夜间模式切换功能 - 飞狐的部落格</title>
+  <meta name="renderer" content="webkit" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+
+<meta http-equiv="Cache-Control" content="no-transform" />
+<meta http-equiv="Cache-Control" content="no-siteapp" />
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var stored = null;
+    try { stored = localStorage.getItem('theme'); } catch (e) {}
+    var theme = (stored === 'dark' || stored === 'light')
+      ? stored
+      : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    root.setAttribute('data-theme', theme);
+    root.style.colorScheme = theme;
+  })();
+</script><meta name="theme-color" content="#067a92" />
+<meta name="msapplication-navbutton-color" content="#067a92">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="#067a92">
+
+
+<meta name="author" content="Rosen Lu" /><meta name="description" content="记录为 Hugo 博客新增白天/夜间模式切换功能的完整实现过程，包括设计令牌、防闪烁初始化、顶部切换按钮、主题持久化以及 giscus、Prism、Highcharts 等第三方组件的适配" /><meta name="keywords" content="hugo,even,主题,夜间模式,暗黑模式,CSS变量,JavaScript" />
+<meta name="generator" content="Hugo0.170.0with theme even" />
+
+
+<link rel="canonical" href="https://lucumt.info/post/hugo/add-day-night-theme-toggle/" />
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<link rel="mask-icon" href="/safari-pinned-tab.svg" color="#067a92">
+
+<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
+
+<link href="/sass/main.min.ed11b39965a23e7a4707bd844dec87fd7fe1c6b595c6b1b3b903f469b3fa12aa.css" rel="stylesheet">
+<link href="/lib/fancybox/jquery.fancybox-3.1.20.min.css" rel="stylesheet"><meta property="og:url" content="https://lucumt.info/post/hugo/add-day-night-theme-toggle/">
+	<meta property="og:site_name" content="飞狐的部落格">
+	<meta property="og:title" content="为博客添加白天与夜间模式切换功能">
+	<meta property="og:description" content="记录为 Hugo 博客新增白天/夜间模式切换功能的完整实现过程，包括设计令牌、防闪烁初始化、顶部切换按钮、主题持久化以及 giscus、Prism、Highcharts 等第三方组件的适配">
+	<meta property="og:locale" content="zh_cn">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="post">
+		<meta property="article:published_time" content="2026-12-19T23:00:00+08:00">
+		<meta property="article:modified_time" content="2026-12-19T23:07:00+08:00">
+		<meta property="article:tag" content="Hugo">
+		<meta property="article:tag" content="Go">
+		<meta property="article:tag" content="主题">
+		<meta property="article:tag" content="JavaScript">
+
+	<meta itemprop="name" content="为博客添加白天与夜间模式切换功能">
+	<meta itemprop="description" content="记录为 Hugo 博客新增白天/夜间模式切换功能的完整实现过程，包括设计令牌、防闪烁初始化、顶部切换按钮、主题持久化以及 giscus、Prism、Highcharts 等第三方组件的适配">
+	<meta itemprop="datePublished" content="2026-12-19T23:00:00+08:00">
+	<meta itemprop="dateModified" content="2026-12-19T23:07:00+08:00">
+	<meta itemprop="wordCount" content="2166">
+	<meta itemprop="keywords" content="hugo,even,主题,夜间模式,暗黑模式,CSS变量,JavaScript">
+	<meta name="twitter:card" content="summary">
+	<meta name="twitter:title" content="为博客添加白天与夜间模式切换功能">
+	<meta name="twitter:description" content="记录为 Hugo 博客新增白天/夜间模式切换功能的完整实现过程，包括设计令牌、防闪烁初始化、顶部切换按钮、主题持久化以及 giscus、Prism、Highcharts 等第三方组件的适配">
+
+<!--[if lte IE 9]>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/classlist/1.1.20170427/classList.min.js"></script>
+<![endif]-->
+
+<!--[if lt IE 9]>
+  <script src="https://cdn.jsdelivr.net/npm/html5shiv@3.7.3/dist/html5shiv.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/respond.js@1.4.2/dest/respond.min.js"></script>
+<![endif]--><link href="/lib/prism-1.29.0/themes/prism-solarizedlight.min.css" rel="stylesheet">
+<link href="/lib/prism-1.29.0/plugins/line-highlight/prism-line-highlight.min.css" rel="stylesheet">
+<link href="/lib/prism-1.29.0/plugins/line-numbers/prism-line-numbers.min.css" rel="stylesheet">
+</head>
+<body class="is-article">
+    
+    <a class="github-fork-ribbon" href="https://github.com/lucumt/ghblog" title="https://github.com/lucumt/ghblog" target="_blank" rel="noopener">
+      <img style="position: fixed; top: 0; right: 0; border: 0; z-index: 9999;"
+           src="/blog_img/forkme_right_gray.png"
+           alt="Fork me on GitHub">
+    </a><div class="reading-progress" aria-hidden="true"><span></span></div><div id="mobile-navbar" class="mobile-navbar">
+  <div class="mobile-header-logo">
+    <a href="/" class="logo">Rosen&#39;s World</a>
+  </div>
+  <button type="button" class="theme-toggle" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+  <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+  </svg>
+  <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4"></circle>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+  </svg>
+</button>
+
+  <div class="mobile-navbar-icon">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</div>
+<nav id="mobile-menu" class="mobile-menu slideout-menu">
+  <ul class="mobile-menu-list">
+    <a href="/">
+        <li class="mobile-menu-item">主页</li>
+      </a><a href="/post/">
+        <li class="mobile-menu-item">归档</li>
+      </a><a href="/categories/">
+        <li class="mobile-menu-item">分类</li>
+      </a><a href="/tags/">
+        <li class="mobile-menu-item">标签</li>
+      </a><a href="/about/">
+        <li class="mobile-menu-item">关于我</li>
+      </a><a href="/search/">
+        <li class="mobile-menu-item">搜索</li>
+      </a><a href="https://tech.lucumt.info">
+        <li class="mobile-menu-item">外链</li>
+      </a>
+  </ul>
+
+  
+
+
+</nav>
+<div class="container" id="mobile-panel"><header id="header" class="header"><div class="logo-wrapper">
+  <a href="/" class="logo">Rosen&#39;s World</a><span class="logo-tagline">记录技术 · 分享思考</span></div>
+
+
+
+
+
+<div class="header-actions">
+  <nav class="site-navbar"><ul id="menu" class="menu">
+      <li class="menu-item">
+          <a class="menu-item-link" href="/">主页</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/post/">归档</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/categories/">分类</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/tags/">标签</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/about/">关于我</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/search/">搜索</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="https://tech.lucumt.info" target="_blank" rel="noopener">外链</a>
+        </li>
+    </ul>
+  </nav>
+  <button type="button" class="theme-toggle" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+  <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+  </svg>
+  <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4"></circle>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+  </svg>
+</button>
+
+</div>
+    </header><main id="main" class="main">
+      <div class="content-wrapper">
+        <div id="content" class="content">
+          <article class="post single-post">
+    <div class="post-body">
+      
+      <header class="post-header">
+        <div class="post-card-top">
+          <div class="post-categories"><a class="post-cat" href="/categories/%E4%B8%AA%E4%BA%BA%E5%8D%9A%E5%AE%A2/">个人博客</a>
+          </div>
+          <span class="post-reading">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            5 分钟阅读
+          </span>
+        </div>
+        <h1 class="post-title">为博客添加白天与夜间模式切换功能</h1>
+
+        <div class="post-meta">
+          <span class="post-time">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 11h18"></path></svg>
+            <time datetime="2026-12-19">2026-12-19</time>
+          </span>
+          <span id="busuanzi_container_page_pv" class="more-meta"> <span id="busuanzi_value_page_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次阅读 </span>
+        </div>
+      </header>
+
+      
+      
+        
+      
+      <div class="post-content image-border">
+        <div class="admonition warning"><p class="admonition-title">说明</p>
+<p>本文由AI生成，介意者勿看。</p>
+</div>
+<p>博客完成主题改版后，整体配色以浅色蓝青风格为主，白天阅读体验比较清爽，但晚上长时间浏览时屏幕亮度仍然偏高。因此这次为站点补充了白天与夜间模式的切换能力：切换按钮放在页面右上角，与顶部导航菜单保持水平对齐，选择结果会保存在浏览器本地，刷新或再次访问时自动恢复。</p>
+<h2 id="整体设计">整体设计</h2>
+<p>主题改版时已经把主要颜色抽离为 <code>_css-variables.scss</code> 中的 CSS 自定义属性，页面大部分组件都通过 <code>var(--color-*)</code> 引用颜色。因此夜间模式不需要再写一套组件样式，只需要在 <code>&lt;html&gt;</code> 上切换 <code>data-theme=&quot;dark&quot;</code>，并覆盖同名 CSS 变量即可。</p>
+<p>整体实现包含四个部分：</p>
+<ol>
+<li><strong>设计令牌</strong>：在 <code>_css-variables.scss</code> 中为 <code>:root[data-theme=&quot;dark&quot;]</code> 定义夜间配色变量。</li>
+<li><strong>防闪烁初始化</strong>：在 <code>&lt;head&gt;</code> 中同步读取 <code>localStorage</code> 与系统主题偏好，在样式加载前设置 <code>data-theme</code>，避免首屏白闪。</li>
+<li><strong>切换按钮</strong>：在桌面端 Header 菜单右侧、移动端导航栏右侧增加主题切换按钮。</li>
+<li><strong>交互与适配</strong>：在 <code>main.js</code> 中处理点击切换、持久化、giscus 评论主题同步、Prism 代码高亮与 Highcharts 图表重绘。</li>
+</ol>
+<h2 id="夜间配色与设计令牌">夜间配色与设计令牌</h2>
+<p>白天的设计令牌定义在 <code>:root</code> 中，夜间模式通过属性选择器覆盖。除了常规的文字、背景、边框、阴影变量外，还补充了实心按钮用途的 <code>--color-primary-solid</code>、Prism 代码高亮用途的 <code>--color-syntax-*</code> 以及提示块颜色等变量，避免夜间模式下出现亮度不足或对比度不够的问题。</p>
+<pre class="line-numbers language-scss " title="scss">
+<code>:root {
+  --color-primary: #067a92;
+  --color-primary-dark: #056478;
+  --color-primary-solid: #056478;
+  --color-primary-solid-hover: #067a92;
+  --color-bg: #f4f8fd;
+  --color-surface: #ffffff;
+  --color-text: #0f1b33;
+  --color-border: rgba(21, 42, 74, 0.11);
+}
+
+:root[data-theme=&#34;dark&#34;] {
+  color-scheme: dark;
+
+  --color-primary: #0c839a;
+  --color-primary-dark: #5fd3e6;
+  --color-primary-solid: #0b7a90;
+  --color-primary-solid-hover: #0d8ca4;
+  --color-bg: #0a1120;
+  --color-surface: #111c2f;
+  --color-text: #d3deed;
+  --color-border: rgba(148, 178, 215, 0.16);
+}</code>
+</pre><p>这里有两个细节值得说明：</p>
+<ul>
+<li><code>color-scheme: dark</code> 会让浏览器原生控件（滚动条、表单控件等）也切换到暗色外观。</li>
+<li><code>--color-primary-dark</code> 在浅色主题下用于深色文字强调，在夜间主题下调整为更亮的青色 <code>#5fd3e6</code>，保证在深色背景上的文字对比度；而需要填充背景并搭配白色文字的按钮改用 <code>--color-primary-solid</code>，避免亮色按钮配白字导致对比度不足。</li>
+</ul>
+<h2 id="防止主题闪烁的初始化脚本">防止主题闪烁的初始化脚本</h2>
+<p>如果等页面脚本加载完成后再切换主题，首屏会先闪现一帧浅色页面。为此在 <code>&lt;head&gt;</code> 中放置一段同步脚本，在 CSS 加载前就确定主题：</p>
+<pre class="line-numbers language-javascript " title="javascript">
+<code>&lt;script&gt;
+  (function () {
+    var root = document.documentElement;
+    var stored = null;
+    try { stored = localStorage.getItem(&#39;theme&#39;); } catch (e) {}
+    var theme = (stored === &#39;dark&#39; || stored === &#39;light&#39;)
+      ? stored
+      : (window.matchMedia &amp;&amp; window.matchMedia(&#39;(prefers-color-scheme: dark)&#39;).matches ? &#39;dark&#39; : &#39;light&#39;);
+    root.setAttribute(&#39;data-theme&#39;, theme);
+    root.style.colorScheme = theme;
+  })();
+&lt;/script&gt;</code>
+</pre><p>主题选择遵循以下优先级：</p>
+<ol>
+<li>用户手动切换并写入 <code>localStorage</code> 的选择；</li>
+<li>没有保存过选择时，跟随操作系统的 <code>prefers-color-scheme</code>；</li>
+<li>两者都不可用时回退为白天模式。</li>
+</ol>
+<h2 id="右上角切换按钮与布局">右上角切换按钮与布局</h2>
+<h3 id="桌面端-header">桌面端 Header</h3>
+<p>页面顶部 Header 使用 Flex 布局，左侧是 Logo 与副标题，右侧是导航菜单。为了让按钮与菜单处于同一水平线上，将导航与按钮包裹在 <code>.header-actions</code> 容器中：</p>
+<pre class="line-numbers language-html " title="html">
+<code>&lt;div class=&#34;header-actions&#34;&gt;
+  &lt;nav class=&#34;site-navbar&#34;&gt;
+    &lt;!-- 原有菜单 --&gt;
+  &lt;/nav&gt;
+  {{ partial &#34;theme-toggle.html&#34; . }}
+&lt;/div&gt;</code>
+</pre><p>按钮本身抽离为 <code>layouts/partials/theme-toggle.html</code>，内部同时放置月亮与太阳两个 SVG 图标，根据当前主题显示对应图标：</p>
+<pre class="line-numbers language-html " title="html">
+<code>&lt;button type=&#34;button&#34; class=&#34;theme-toggle&#34; aria-label=&#34;切换到夜间模式&#34; title=&#34;切换到夜间模式&#34; aria-pressed=&#34;false&#34;&gt;
+  &lt;svg class=&#34;theme-icon theme-icon-moon&#34; viewBox=&#34;0 0 24 24&#34; width=&#34;18&#34; height=&#34;18&#34; ...&gt;
+    &lt;path d=&#34;M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z&#34;&gt;&lt;/path&gt;
+  &lt;/svg&gt;
+  &lt;svg class=&#34;theme-icon theme-icon-sun&#34; viewBox=&#34;0 0 24 24&#34; width=&#34;18&#34; height=&#34;18&#34; ...&gt;
+    &lt;circle cx=&#34;12&#34; cy=&#34;12&#34; r=&#34;4&#34;&gt;&lt;/circle&gt;
+    &lt;path d=&#34;M12 2v2M12 20v2M4.93 4.93l1.41 1.41...&#34;&gt;&lt;/path&gt;
+  &lt;/svg&gt;
+&lt;/button&gt;</code>
+</pre><p>样式上让容器垂直居中并靠右排列，按钮固定为圆形尺寸，鼠标悬停时有轻微反馈：</p>
+<pre class="line-numbers language-scss " title="scss">
+<code>.header .header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  color: var(--color-text-soft);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.theme-toggle .theme-icon-sun { display: none; }
+:root[data-theme=&#34;dark&#34;] .theme-toggle .theme-icon-moon { display: none; }
+:root[data-theme=&#34;dark&#34;] .theme-toggle .theme-icon-sun { display: block; }</code>
+</pre><h3 id="移动端导航栏">移动端导航栏</h3>
+<p>桌面 Header 在 1024px 以下会隐藏，因此移动端顶部导航栏也复用了同一个按钮模板，放在菜单图标左侧，并调整 Flex 的 <code>order</code> 保证顺序为“Logo - 切换按钮 - 菜单按钮”。</p>
+<h2 id="切换逻辑与持久化">切换逻辑与持久化</h2>
+<p>交互逻辑放在 <code>assets/js/main.js</code> 中。点击按钮时读取当前 <code>data-theme</code> 并切换为相反主题，同时写入 <code>localStorage</code>，更新按钮的无障碍标签与 <code>meta[name=&quot;theme-color&quot;]</code>。如果用户没有手动保存过主题，系统配色发生变化时也会实时跟随。</p>
+<pre class="line-numbers language-js " title="js">
+<code>function applyTheme(theme, persist) {
+  if (theme !== &#39;dark&#39; &amp;&amp; theme !== &#39;light&#39;) theme = &#39;light&#39;;
+  root.setAttribute(&#39;data-theme&#39;, theme);
+  root.style.colorScheme = theme;
+  if (persist) {
+    try { localStorage.setItem(&#39;theme&#39;, theme); } catch (e) {}
+  }
+  updateToggleLabels(theme);
+  syncGiscusTheme(theme);
+  updateCharts();
+}
+
+toggleButtons.forEach(function (button) {
+  button.addEventListener(&#39;click&#39;, function () {
+    applyTheme(currentTheme() === &#39;dark&#39; ? &#39;light&#39; : &#39;dark&#39;, true);
+  });
+});</code>
+</pre><h2 id="第三方组件与历史样式适配">第三方组件与历史样式适配</h2>
+<p>主题切换会同时影响页面里的第三方组件和少量仍使用固定颜色的旧样式：</p>
+<ul>
+<li>
+<p><strong>giscus 评论</strong>：评论以 iframe 形式嵌入，页面主题变化后通过 <code>postMessage</code> 通知 giscus 切换主题，并监听 giscus 的首次消息，避免 iframe 尚未加载完成时消息丢失。</p>
+<pre class="line-numbers language-js " title="js">
+<code>function syncGiscusTheme(theme) {
+  const iframe = document.querySelector(&#39;iframe.giscus-frame&#39;);
+  if (!iframe || !iframe.contentWindow || giscusTheme === theme) return;
+  iframe.contentWindow.postMessage(
+    { giscus: { setConfig: { theme: theme } } },
+    &#39;https://giscus.app&#39;
+  );
+  giscusTheme = theme;
+}</code>
+</pre><!-- -->
+</li>
+<li>
+<p><strong>Prism 代码高亮</strong>：Prism 的 <code>prism-solarizedlight</code> 主题在样式表之后加载，因此使用 <code>:root .token.*</code> 提高优先级，并改用 <code>--color-syntax-*</code> 变量，夜间模式下自动切换为深色代码配色。</p>
+</li>
+<li>
+<p><strong>Highcharts 图表</strong>：新增 <code>chart_theme.html</code> 局部模板，在图表创建前根据当前 CSS 变量设置标题、坐标轴、图例、提示框的颜色；切换主题时遍历 <code>Highcharts.charts</code> 重绘现存图表。同时保留亮色模式下作者为坐标轴指定的特殊颜色，夜间模式则统一使用设计令牌中的可读颜色。</p>
+</li>
+<li>
+<p><strong>旧样式兼容</strong>：将 <code>codetabs</code>、<code>details</code> 标题、<code>kbd</code>、文章过期提示等仍写死浅色背景的样式改为引用 CSS 变量，并为 <code>details.admonition</code> 折叠箭头等细节补充变量适配。</p>
+</li>
+</ul>
+<h2 id="验证">验证</h2>
+<p>构建后分别检查了以下场景：</p>
+<ol>
+<li>首次访问无本地记录时，能按系统偏好自动进入对应主题，且首屏不闪烁；</li>
+<li>点击右上角按钮在白天与夜间之间切换，图标、提示文字、<code>theme-color</code> 同步更新；</li>
+<li>刷新页面或重新打开标签页后保持上次选择；</li>
+<li>文章页代码块、提示块、图片、目录以及 giscus 评论区域在两种主题下均可读；</li>
+<li>归档、分类、标签页的统计图表在切换主题后文字与网格线随之更新。</li>
+</ol>
+<p>通过 CSS 变量 + 属性选择器的方式扩展主题，后续如果还需要调整夜间配色，只需维护 <code>_css-variables.scss</code> 中的暗色令牌，不需要逐个修改组件样式。</p>
+      </div>
+
+      
+<footer class="post-footer">
+        <div class="post-tags">
+            <span class="post-tags-label">标签</span>
+            <a href="/tags/hugo/">hugo</a>
+            <a href="/tags/go/">go</a>
+            <a href="/tags/%E4%B8%BB%E9%A2%98/">主题</a>
+            <a href="/tags/javascript/">JavaScript</a>
+            </div><nav class="post-nav nav-single">
+          
+          <a class="next" href="/post/hugo/hugo-website-upgrade/">
+              <span class="nav-direction">下一篇 <i class="iconfont icon-right"></i></span>
+              <span class="nav-title nav-default">Hugo博客改版升级记录</span>
+              <span class="nav-title nav-mobile">下一篇</span>
+            </a>
+        </nav>
+      </footer>
+    </div>
+    <aside class="post-sidebar" aria-label="文章目录"><div class="post-toc" id="post-toc">
+  <h2 class="post-toc-title">文章目录</h2>
+  <div class="post-toc-content always-active">
+    <nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#整体设计">整体设计</a></li>
+        <li><a href="#夜间配色与设计令牌">夜间配色与设计令牌</a></li>
+        <li><a href="#防止主题闪烁的初始化脚本">防止主题闪烁的初始化脚本</a></li>
+        <li><a href="#右上角切换按钮与布局">右上角切换按钮与布局</a>
+          <ul>
+            <li><a href="#桌面端-header">桌面端 Header</a></li>
+            <li><a href="#移动端导航栏">移动端导航栏</a></li>
+          </ul>
+        </li>
+        <li><a href="#切换逻辑与持久化">切换逻辑与持久化</a></li>
+        <li><a href="#第三方组件与历史样式适配">第三方组件与历史样式适配</a></li>
+        <li><a href="#验证">验证</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+  </div>
+</div></aside>
+  </article>
+        </div>
+        
+
+  
+
+  
+    <script src="https://giscus.app/client.js"
+            data-repo="lucumt/ghblog"
+            data-repo-id="MDEwOlJlcG9zaXRvcnk0MTQ3MDEzOA=="
+            data-category="General"
+            data-category-id="DIC_kwDOAnjIus4CRN6c"
+            data-mapping="pathname"
+            data-strict="0"
+            data-reactions-enabled="1"
+            data-emit-metadata="0"
+            data-input-position="top"
+            data-theme="light"
+            data-lang="zh-CN"
+            data-loading="lazy"
+            crossorigin="anonymous"
+            async>
+    </script>
+    <noscript>Please enable JavaScript to view the <a href="https://github.com/giscus/giscus">comments powered by giscus.</a></noscript>
+
+      </div>
+    </main>
+	<footer id="footer" class="footer">
+      <div class="footer-inner">
+  <div class="footer-top">
+    <div class="footer-links-wrap">
+      <h3 class="footer-heading">关注我</h3>
+
+      <div class="social-links">
+            <a href="mailto:cumtlu@126.com" class="iconfont icon-email" title="email" aria-label="email"></a>
+            <a href="https://stackoverflow.com/users/3176419" class="iconfont icon-stack-overflow" title="stack-overflow" aria-label="stack-overflow"></a>
+            <a href="https://www.linkedin.com/in/%E8%BF%90%E5%BC%BA-%E5%8D%A2-50a08bb5/" class="iconfont icon-linkedin" title="linkedin" aria-label="linkedin"></a>
+            <a href="https://github.com/lucumt" class="iconfont icon-github" title="github" aria-label="github"></a>
+        <a href="" type="application/rss+xml" class="iconfont icon-rss" title="rss" aria-label="rss"></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="copyright">
+      <span class="copyright-year">
+        &copy; 2016 - 
+        2026
+        <span class="copyright-author">Rosen Lu</span>
+      </span>
+      <span class="footer-sep">·</span>
+      <span class="power-by">由 <a class="hexo-link" href="https://gohugo.io">Hugo</a> 强力驱动</span>
+      <span class="footer-sep">·</span>
+      <span class="theme-info">主题 <a class="theme-link" href="https://github.com/olOwOlo/hugo-theme-even">Even</a></span>
+    </div>
+
+    <div class="busuanzi-footer">
+      <span id="busuanzi_container_site_pv"> 本站总访问量 <span id="busuanzi_value_site_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次 </span>
+        <span class="division">|</span>
+      <span id="busuanzi_container_site_uv"> 本站总访客数 <span id="busuanzi_value_site_uv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 人 </span>
+    </div>
+  </div>
+</div>
+    </footer><div class="back-to-top" id="back-to-top" title="回到顶部">
+      <i class="iconfont icon-up"></i>
+    </div>
+  </div><script type="text/javascript" src="/lib/jquery/jquery-3.6.4.min.js"></script>
+  <script type="text/javascript" src="/lib/slideout/slideout-1.0.1.min.js"></script><script type="text/javascript" src="/lib/fancybox/jquery.fancybox-3.1.20.min.js"></script><script type="text/javascript" src="/js/main.min.4e5a2a57dd6b43a4f1b596480d1856d4c874307730a7b099f980666f288ed8ba.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7546563545653680"
+            crossorigin="anonymous"></script><script id="baidu_analytics">
+	  var _hmt = _hmt || [];
+	  (function() {
+		if (window.location.hostname === 'localhost') return;
+		var hm = document.createElement("script"); hm.async = true;
+		hm.src = "https://hm.baidu.com/hm.js?cabc0a71f63da092412d82d1aefe7d1c";
+		var s = document.getElementsByTagName("script")[0];
+		s.parentNode.insertBefore(hm, s);
+	  })();
+	</script>
+
+
+	<script id="baidu_push">
+	  (function(){
+		if (window.location.hostname === 'localhost') return;
+		var bp = document.createElement('script'); bp.async = true;
+		var curProtocol = window.location.protocol.split(':')[0];
+		if (curProtocol === 'https') {
+		  bp.src = 'https://zz.bdstatic.com/linksubmit/push.js';
+		}
+		else {
+		  bp.src = 'http://push.zhanzhang.baidu.com/push.js';
+		}
+		var s = document.getElementsByTagName("script")[0];
+		s.parentNode.insertBefore(bp, s);
+	  })();
+	</script>
+
+
+<script>
+  let copyIcon = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" 
+  d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1zM2 
+      5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1z"/>
+</svg>`;
+  let copiedIcon=`<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" width="16" height="16" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+  <path d="m2.25 12.321 7.27 6.491c.143.127.321.19.499.19.206 0 .41-.084.559-.249l11.23-12.501c.129-.143.192-.321.192-.5 0-.419-.338-.75-.749-.75-.206 0-.411.084-.559.249l-10.731 11.945-6.711-5.994c-.144-.127-.322-.19-.5-.19-.417 0-.75.336-.75.749 0 .206.084.412.25.56" fill-rule="nonzero"/></svg>`;
+  function createCopyButton(codeDiv) {
+    const div = document.createElement("div");
+    div.className = "copy-code";
+    div.innerHTML = copyIcon;
+    div.addEventListener("click", () =>
+      copyCodeToClipboard(div, codeDiv)
+    );
+    addCopyButtonToDom(div, codeDiv);
+  }
+
+  async function copyCodeToClipboard(button, codeDiv) {
+    const codeToCopy = codeDiv.querySelector(":scope > code")
+      .innerText;
+    await navigator.clipboard.writeText(codeToCopy);
+    button.blur();
+	button.innerHTML = copiedIcon;
+    setTimeout(() => button.innerHTML = copyIcon, 2000);
+  }
+
+  function addCopyButtonToDom(button, codeDiv) {
+    const wrapper = document.createElement("div");
+    wrapper.className = "highlight-wrapper";
+    codeDiv.parentNode.insertBefore(wrapper, codeDiv);
+    wrapper.appendChild(codeDiv);
+	wrapper.insertBefore(button, wrapper.firstChild);
+  }
+
+  var isMobile = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent);
+  if(!isMobile){
+     document.querySelectorAll("pre[class*=language]").forEach((codeDiv) => createCopyButton(codeDiv));
+  }
+</script>  
+
+
+
+
+  <script type="text/javascript" src="/lib/prism-1.29.0/components/prism-core.min.js"></script>
+  <script type="text/javascript" src="/lib/prism-1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+  <script type="text/javascript" src="/lib/prism-1.29.0/plugins/line-highlight/prism-line-highlight.min.js"></script>
+  <script type="text/javascript" src="/lib/prism-1.29.0/plugins/line-numbers/prism-line-numbers.min.js"></script>
+  
+  <script type="text/javascript">
+     document.addEventListener('DOMContentLoaded', initCodeTabs);
+	 document.addEventListener('DOMContentLoaded', switchTabCodes);
+	 function initCodeTabs(){
+	     document.querySelectorAll('.codetabs').forEach(tab =>{
+		    let tabHeader = tab.querySelector('.codetabs-header');
+			let tabBody = tab.querySelector('.codetabs-body');
+		    let codeblocks = tab.querySelectorAll('.codetabs-body > .highlight-wrapper');
+			codeblocks.forEach((block,index) =>{
+			   let titleContent = block.querySelector('pre').getAttribute('title');
+			   let title = document.createElement('div');
+			   title.classList.add('tab');
+			   if(index == 0){
+			   	  title.classList.add('active');
+			   }
+			   title.setAttribute('data-codetab',index);
+			   title.appendChild(document.createTextNode(titleContent));
+			   tabHeader.appendChild(title);
+			   
+			   let div = document.createElement('div');
+			   div.classList.add('tab');
+			   if(index == 0){
+			   	  div.classList.add('active');
+			   }
+			   div.setAttribute('data-codetab',index);
+			   div.appendChild(block);
+			   tabBody.appendChild(div);
+			});
+		 });
+	 }
+	 function switchTabCodes(){
+		 document.querySelectorAll('.codetabs  .codetabs-header > .tab').forEach(tab => {
+			 tab.addEventListener('click', function() {
+			      if(tab.classList.contains('active')){
+					 return;
+				  }
+				  let tabId = tab.getAttribute('data-codetab');
+				  let codetabs = tab.parentNode.parentNode;
+				  
+				  codetabs.querySelectorAll('.codetabs .tab.active').forEach(e => e.classList.remove('active'));
+				  codetabs.querySelectorAll('.codetabs .tab[data-codetab="' + tabId + '"]').forEach(e => e.classList.add('active'));  
+			 });
+		 });
+	 }
+  </script>
+</body>
+</html>

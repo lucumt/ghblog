@@ -1,18 +1,25 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
-		<title>Javascript on 飞狐的部落格</title>
+		<title>JavaScript on 飞狐的部落格</title>
 		<link>https://lucumt.info/tags/javascript/</link>
-		<description>Recent content in Javascript on 飞狐的部落格</description>
+		<description>Recent content in JavaScript on 飞狐的部落格</description>
 		<generator>Hugo</generator>
 		<language>zh-cn</language>
 		
 		
 		
 		
-			<lastBuildDate>Mon, 26 Sep 2022 09:39:47 +0800</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 23:07:00 +0800</lastBuildDate>
 		
 			<atom:link href="https://lucumt.info/tags/javascript/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>为博客添加白天与夜间模式切换功能</title>
+				<link>https://lucumt.info/post/hugo/add-day-night-theme-toggle/</link>
+				<pubDate>Sat, 19 Dec 2026 23:00:00 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/add-day-night-theme-toggle/</guid>
+				<description>&lt;div class=&#34;admonition warning&#34;&gt;&lt;p class=&#34;admonition-title&#34;&gt;说明&lt;/p&gt;&#xA;&lt;p&gt;本文由AI生成，介意者勿看。&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;博客完成主题改版后，整体配色以浅色蓝青风格为主，白天阅读体验比较清爽，但晚上长时间浏览时屏幕亮度仍然偏高。因此这次为站点补充了白天与夜间模式的切换能力：切换按钮放在页面右上角，与顶部导航菜单保持水平对齐，选择结果会保存在浏览器本地，刷新或再次访问时自动恢复。&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>JavaScript学习-reduce函数</title>
 				<link>https://lucumt.info/post/js/using-reduce-function-on-array/</link>

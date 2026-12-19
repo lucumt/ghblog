@@ -8,7 +8,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
 
 <meta http-equiv="Cache-Control" content="no-transform" />
-<meta http-equiv="Cache-Control" content="no-siteapp" /><meta name="theme-color" content="#067a92" />
+<meta http-equiv="Cache-Control" content="no-siteapp" />
+
+<script>
+  (function () {
+    var root = document.documentElement;
+    var stored = null;
+    try { stored = localStorage.getItem('theme'); } catch (e) {}
+    var theme = (stored === 'dark' || stored === 'light')
+      ? stored
+      : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    root.setAttribute('data-theme', theme);
+    root.style.colorScheme = theme;
+  })();
+</script><meta name="theme-color" content="#067a92" />
 <meta name="msapplication-navbutton-color" content="#067a92">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="#067a92">
@@ -29,7 +42,7 @@
 
 <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 
-<link href="/sass/main.min.8f8490d79d461e773772f86ce487003880beee006d31c10266963fb23713c666.css" rel="stylesheet">
+<link href="/sass/main.min.ed11b39965a23e7a4707bd844dec87fd7fe1c6b595c6b1b3b903f469b3fa12aa.css" rel="stylesheet">
 <link href="/lib/fancybox/jquery.fancybox-3.1.20.min.css" rel="stylesheet"><meta property="og:url" content="https://lucumt.info/post/ldap/using-ldap-in-java/">
 	<meta property="og:site_name" content="飞狐的部落格">
 	<meta property="og:title" content="在Java代码中集成LDAP">
@@ -72,6 +85,16 @@
   <div class="mobile-header-logo">
     <a href="/" class="logo">Rosen&#39;s World</a>
   </div>
+  <button type="button" class="theme-toggle" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+  <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+  </svg>
+  <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4"></circle>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+  </svg>
+</button>
+
   <div class="mobile-navbar-icon">
     <span></span>
     <span></span>
@@ -108,24 +131,36 @@
 
 
 
-<nav class="site-navbar"><ul id="menu" class="menu">
-    <li class="menu-item">
-        <a class="menu-item-link" href="/">主页</a>
-      </li><li class="menu-item">
-        <a class="menu-item-link" href="/post/">归档</a>
-      </li><li class="menu-item">
-        <a class="menu-item-link" href="/categories/">分类</a>
-      </li><li class="menu-item">
-        <a class="menu-item-link" href="/tags/">标签</a>
-      </li><li class="menu-item">
-        <a class="menu-item-link" href="/about/">关于我</a>
-      </li><li class="menu-item">
-        <a class="menu-item-link" href="/search/">搜索</a>
-      </li><li class="menu-item">
-        <a class="menu-item-link" href="https://tech.lucumt.info" target="_blank" rel="noopener">外链</a>
-      </li>
-  </ul>
-</nav>
+<div class="header-actions">
+  <nav class="site-navbar"><ul id="menu" class="menu">
+      <li class="menu-item">
+          <a class="menu-item-link" href="/">主页</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/post/">归档</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/categories/">分类</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/tags/">标签</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/about/">关于我</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="/search/">搜索</a>
+        </li><li class="menu-item">
+          <a class="menu-item-link" href="https://tech.lucumt.info" target="_blank" rel="noopener">外链</a>
+        </li>
+    </ul>
+  </nav>
+  <button type="button" class="theme-toggle" aria-label="切换到夜间模式" title="切换到夜间模式" aria-pressed="false">
+  <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+  </svg>
+  <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4"></circle>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+  </svg>
+</button>
+
+</div>
     </header><main id="main" class="main">
       <div class="content-wrapper">
         <div id="content" class="content">
@@ -505,7 +540,7 @@ keytool -import -alias ldap-ca -file ldap-lucumt.crt \
       <i class="iconfont icon-up"></i>
     </div>
   </div><script type="text/javascript" src="/lib/jquery/jquery-3.6.4.min.js"></script>
-  <script type="text/javascript" src="/lib/slideout/slideout-1.0.1.min.js"></script><script type="text/javascript" src="/lib/fancybox/jquery.fancybox-3.1.20.min.js"></script><script type="text/javascript" src="/js/main.min.02f55d309816965a4de110010cdbe1a468a13966ca3845d06f146b729cf1ff40.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7546563545653680"
+  <script type="text/javascript" src="/lib/slideout/slideout-1.0.1.min.js"></script><script type="text/javascript" src="/lib/fancybox/jquery.fancybox-3.1.20.min.js"></script><script type="text/javascript" src="/js/main.min.4e5a2a57dd6b43a4f1b596480d1856d4c874307730a7b099f980666f288ed8ba.js"></script><script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7546563545653680"
             crossorigin="anonymous"></script><script id="baidu_analytics">
 	  var _hmt = _hmt || [];
 	  (function() {

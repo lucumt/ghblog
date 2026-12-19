@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sat, 19 Dec 2026 21:45:00 +0800</lastBuildDate>
+			<lastBuildDate>Sat, 19 Dec 2026 23:07:00 +0800</lastBuildDate>
 		
 			<atom:link href="https://lucumt.info/tags/hugo/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>为博客添加白天与夜间模式切换功能</title>
+				<link>https://lucumt.info/post/hugo/add-day-night-theme-toggle/</link>
+				<pubDate>Sat, 19 Dec 2026 23:00:00 +0800</pubDate>
+				<guid>https://lucumt.info/post/hugo/add-day-night-theme-toggle/</guid>
+				<description>&lt;div class=&#34;admonition warning&#34;&gt;&lt;p class=&#34;admonition-title&#34;&gt;说明&lt;/p&gt;&#xA;&lt;p&gt;本文由AI生成，介意者勿看。&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;博客完成主题改版后，整体配色以浅色蓝青风格为主，白天阅读体验比较清爽，但晚上长时间浏览时屏幕亮度仍然偏高。因此这次为站点补充了白天与夜间模式的切换能力：切换按钮放在页面右上角，与顶部导航菜单保持水平对齐，选择结果会保存在浏览器本地，刷新或再次访问时自动恢复。&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Hugo博客改版升级记录</title>
 				<link>https://lucumt.info/post/hugo/hugo-website-upgrade/</link>
