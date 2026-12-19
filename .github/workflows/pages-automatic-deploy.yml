@@ -20,8 +20,15 @@ jobs:
           hugo-version: '0.170.0'
           extended: true
 
-      - name: Install Sass
-        run: npm install --global sass
+      - name: Install Dart Sass
+        env:
+          DART_SASS_VERSION: 1.105.0
+        run: |
+          mkdir -p "${HOME}/.local"
+          curl -fsSL --output "${RUNNER_TEMP}/dart-sass.tar.gz" "https://github.com/sass/dart-sass/releases/download/${DART_SASS_VERSION}/dart-sass-${DART_SASS_VERSION}-linux-x64.tar.gz"
+          tar -xzf "${RUNNER_TEMP}/dart-sass.tar.gz" -C "${HOME}/.local"
+          echo "${HOME}/.local/dart-sass" >> "${GITHUB_PATH}"
+          "${HOME}/.local/dart-sass/sass" --version
 
       - name: Build Hugo
         run: hugo -b "https://lucumt.info/" -e "production"
