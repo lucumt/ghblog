@@ -34,7 +34,7 @@
 
 以下命令基于 `hugo server -w -D --renderToMemory`：
 
-### 1）包含所有文档（含草稿）
+### 包含所有文档（含草稿）
 
 ```bash
 hugo server -w -D --renderToMemory
@@ -44,7 +44,7 @@ hugo server -w -D --renderToMemory
 - `-D`：同时构建草稿文章
 - `--renderToMemory`：将页面渲染到内存，不写入 `public/` 目录
 
-### 2）只包含非草稿文档
+### 只包含非草稿文档
 
 ```bash
 hugo server -w --renderToMemory
@@ -52,7 +52,7 @@ hugo server -w --renderToMemory
 
 去掉 `-D` 后，Hugo 默认不会构建草稿文章。
 
-### 3）指定域名
+### 指定域名
 
 ```bash
 hugo server -w -D --renderToMemory --baseURL https://lucumt.info/ --appendPort=false
@@ -60,7 +60,7 @@ hugo server -w -D --renderToMemory --baseURL https://lucumt.info/ --appendPort=f
 
 将 `https://lucumt.info/` 替换为实际域名；`--appendPort=false` 用于避免在域名后追加本地端口。
 
-### 4）生成静态 HTML 文件
+### 生成静态 HTML 文件
 
 ```bash
 hugo -D --minify
