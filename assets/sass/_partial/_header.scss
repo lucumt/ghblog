@@ -1,3 +1,8 @@
+@use "../variables" as *;
+@use "../_common/utils" as *;
+@use "_header/logo" as *;
+@use "_header/menu" as *;
+
 // ==============================
 // Header
 // ==============================
@@ -6,8 +11,8 @@
   @include clearfix;
   padding: $header-padding;
 
-  @import '_header/logo';
-  @import '_header/menu';
+  @include header-logo;
+  @include header-menu;
 
   .language-selector {
     float: right;

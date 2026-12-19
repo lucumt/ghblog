@@ -1,3 +1,5 @@
+@use "../variables" as *;
+
 @mixin underline-from-center() {
   display: inline-block;
   vertical-align: middle;

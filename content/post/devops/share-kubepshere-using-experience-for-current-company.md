@@ -5,7 +5,6 @@ lastmod: 2023-04-17T14:31:45+08:00
 draft: false
 tags: ["kubesphere","kubernetes","docker","jenkins","nacos","shell"]
 description: "KubeSphere在当前公司提升研发效率的使用实践分享"
-tags: ["kubesphere","kubernetes","docker","jenkins","nacos","shell"]
 categories: ["持续集成"]
 author: "Rosen Lu"
 

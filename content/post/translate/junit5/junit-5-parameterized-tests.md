@@ -1,7 +1,7 @@
 ---
 title: "[译]JUnit 5 参数化测试实用指南"
-date: 2023-06-17T9:21:43+08:00
-lastmod: 2023-06-17T9:21:43+08:00
+date: 2023-06-17T09:21:43+08:00
+lastmod: 2023-06-17T09:21:43+08:00
 draft: false
 keywords: ["junit5"]
 description: "JUnit5翻译专题，主要是关于JUnit5参数化测试实用指南"

@@ -1,16 +1,23 @@
+@use "sass:color";
+@use "sass:list";
+@use "sass:map";
+
 // ==============================
 // Variables
 // ==============================
 
 // ========== Theme Color ========== //
 // Config here to change theme color
-// Default | Mint Green | Cobalt Blue | Hot Pink | Dark Violet
-$theme-color-config: 'Mint Green';
+// Default | Sage | Mint Green | Cobalt Blue | Hot Pink | Dark Violet
+$theme-color-config: 'Lucumt';
 
 // Default theme color map
 $theme-color-map: (
   'Default': #c05b4d #f8f5ec,
+  'Sage': #3c9979 #f7f8f7,
+  'Lucumt': #067a92 #f4f8fd,
   'Mint Green': #16982B #f5f5f5,
+  'Emerald': #0d9f6e #eef7f3,
   'Cobalt Blue': #0047AB #f0f2f5,
   'Hot Pink': #FF69B4 #f8f5f5,
   'Dark Violet': #9932CC #f5f4fa
@@ -18,75 +25,82 @@ $theme-color-map: (
 
 // Check theme color config.
 // if it does not exist, use default theme color.
-@if not(map-has-key($theme-color-map, $theme-color-config)) {
+@if not(map.has-key($theme-color-map, $theme-color-config)) {
   $theme-color-config: 'Default';
 }
-$theme-color-list: map-get($theme-color-map, $theme-color-config);
+$theme-color-list: map.get($theme-color-map, $theme-color-config);
 
 // Default theme color of the site.
-$theme-color: nth($theme-color-list, 1) !default;
+$theme-color: list.nth($theme-color-list, 1) !default;
 
 // Deputy theme color of the site.
-$deputy-color: nth($theme-color-list, 2) !default;
+$deputy-color: list.nth($theme-color-list, 2) !default;
 
 
 // ========== Color ========== //
-$black: #0a0a0a !default;
+$black: #0f1b33 !default;
 $white: #fefefe !default;
-$light-gray: #e6e6e6 !default;
-$gray: #cacaca !default;
-$dark-gray: #8a8a8a !default;
+$light-gray: #e3ebf4 !default;
+$gray: #cbd7e6 !default;
+$dark-gray: #5d6f88 !default;
 
 
 // ========== Global ========== //
 // Text color of the body.
-$global-font-color: #34495e !default;
+$global-font-color: #0f1b33 !default;
 
 // Font size attribute applied to '<html>' and '<body>'.
 $global-font-size: 16px !default;
 
 // Global width of '<body>'.
-$global-body-width: 1000px !default;
+$global-body-width: 1120px !default;
+
+// Responsive breakpoints.
+$screen-wide-min: 1120px !default;
+$screen-mobile-max: 1024px !default;
+$screen-toc-hide: 1180px !default;
+$screen-tablet: 960px !default;
+$screen-phone: 640px !default;
 
 // Padding of container main
-$global-container-padding: 0 20px !default;
+$global-container-padding: 0 28px !default;
 
 // Default line height for all type. `$global-lineheight` is 24px while `$global-font-size` is 16px.
-$global-lineheight: 2 !default;
+$global-lineheight: 1.9 !default;
 
 // Font family of the site.
-$global-font-family: Lato,PingFang SC,Microsoft YaHei,sans-serif;
+$global-font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
 
 // Global title font weight
 $global-title-font-weight: 700;
 
 // Global body font weight
-$global-body-font-weight: 300;
+$global-body-font-weight: 400;
 
 $global-list-font-weight: 400;
 
 $global-table-font-size-13: 13px;
 
 // Serif font family of the site.
-$global-serif-font-family: Lato,PingFang SC,Microsoft YaHei,sans-serif;
+$global-serif-font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, "Segoe UI", sans-serif;
 
 // Background color of the site.
-$global-background: $white !default;
+$global-background: #f4f8fd !default;
 
 // Headings font size of the site.
 $global-headings: (
-  h1: 26px,
+  h1: 28px,
   h2: 24px,
   h3: 20px,
-  h4: 16px,
-  h5: 14px,
+  h4: 17px,
+  h5: 15px,
   h6: 14px
 ) !default;
 
 
 // ========== Header ========== //
 // Padding of the site header.
-$header-padding: 20px 20px !default;
+$header-padding: 18px 28px !default;
 
 // Font family: Chancery
 @font-face {
@@ -103,7 +117,7 @@ $header-padding: 20px 20px !default;
 }
 
 // Font size of the logo.
-$logo-font-size: 48px !default;
+$logo-font-size: 40px !default;
 
 // Font family of the logo.
 $logo-font-family: 'Chancery', cursive, LiSu, sans-serif !default;
@@ -131,7 +145,7 @@ $post-padding: 1.5em 0 !default;
 $post-border: 1px solid $light-gray !default;
 
 // Font size of post title.
-$post-title-font-size: 27px !default;
+$post-title-font-size: 28px !default;
 
 // Font weight of post title.
 $post-title-font-weight: $global-title-font-weight;
@@ -194,18 +208,17 @@ $content-blockquote-backgroud: rgba($theme-color, 0.05) !default;
 $content-blockquote-border-left: 3px solid rgba($theme-color, 0.3) !default;
 
 // Border color of the table.
-$content-table-border-color: darken($deputy-color, 3%) !default;
+$content-table-border-color: color.adjust($deputy-color, $lightness: -3%) !default;
 
 // ========== Code ========== //
 // Color of the code.
-$code-color: #c7254e !default;
+$code-color: #075466 !default;
 
 // Font size of code.
 $code-font-size: 0.85em !default;
 
 // Font family of the code.
-$code-font-family: Consolas, Monaco, Menlo, "DejaVu Sans Mono",
- "Bitstream Vera Sans Mono", "Courier New", monospace !default;
+$code-font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace !default;
 
 // Color of code highlight, solarized.
 $code-highlight-color: (
@@ -271,7 +284,7 @@ $code-type-list: (
 ) !default;
 
 // Color of the code background.
-$code-background: $deputy-color !default;
+$code-background: #e3eef9 !default;
 
 
 // ========== Pagination ========== //

@@ -19,7 +19,7 @@
     <script type="text/javascript" src="{{ "lib/timeago/timeago.locales-3.0.2.min.js" | relURL -}}"></script>
   {{- end -}}
   <script><!-- NOTE: timeago.js uses the language code format like "zh_CN" (underscore and case sensitive) -->
-    var languageCode = {{ .Site.LanguageCode }}.replace(/-/g, '_').replace(/_(.*)/, function ($0, $1) {return $0.replace($1, $1.toUpperCase());});
+    var languageCode = {{ .Site.Language.Locale }}.replace(/-/g, '_').replace(/_(.*)/, function ($0, $1) {return $0.replace($1, $1.toUpperCase());});
     timeago().render(document.querySelectorAll('.timeago'), languageCode);
     timeago.cancel();  // stop update
   </script>
@@ -118,13 +118,13 @@
 
 <!-- highcharts js -->
 {{- if and (or .Params.highchartsDiagrams.enable (and .Site.Params.highchartsDiagrams.enable (ne .Params.highchartsDiagrams.enable false))) (or .IsPage .IsHome) -}}
-  <script src="https://code.highcharts.com/highcharts.js"></script>
-  <script src="https://code.highcharts.com/highcharts-more.js"></script>
-  <script src="https://code.highcharts.com/highcharts-3d.js"></script>
-  <script src="https://code.highcharts.com/modules/heatmap.js"></script>
-  <script src="https://code.highcharts.com/modules/tilemap.js"></script>
-  <script src="https://code.highcharts.com/modules/sankey.js"></script>
-  <script src="https://code.highcharts.com/modules/arc-diagram.js"></script>
+  <script src="{{ "lib/highcharts/highcharts.js" | relURL }}"></script>
+  <script src="{{ "lib/highcharts/highcharts-more.js" | relURL }}"></script>
+  <script src="{{ "lib/highcharts/highcharts-3d.js" | relURL }}"></script>
+  <script src="{{ "lib/highcharts/modules/heatmap.js" | relURL }}"></script>
+  <script src="{{ "lib/highcharts/modules/tilemap.js" | relURL }}"></script>
+  <script src="{{ "lib/highcharts/modules/sankey.js" | relURL }}"></script>
+  <script src="{{ "lib/highcharts/modules/arc-diagram.js" | relURL }}"></script>
   <!-- depends on your requirements,needs to add more extra js file -->
   <script type="text/javascript">
 	  document.addEventListener('DOMContentLoaded', initHighcharts);
@@ -185,8 +185,8 @@
     {{- end -}}
 
 	<!-- Analytics -->
-	{{- if .Site.GoogleAnalytics -}}
-	  {{ template "_internal/google_analytics_async.html" . }}
+	{{- with site.Config.Services.GoogleAnalytics.ID -}}
+	  {{ template "_internal/google_analytics.html" $ }}
 	{{- end -}}
 
 	{{- with .Site.Params.baiduAnalytics -}}

@@ -1,7 +1,7 @@
 ---
 title: "[非原创]解决Gitbook安装过程中出现的Error: Missing required argument #1错误"
 date: 2023-10-13T19:10:56+08:00
-lastmod: 2023-10-3T19:10:56+08:00
+lastmod: 2023-10-03T19:10:56+08:00
 draft: false
 keywords: ["gitbook install","gitbook plugin","npm"]
 description: "基于CSDN博文，记录解决Gitbook安装过程中出现的Error: Missing required argument #1"

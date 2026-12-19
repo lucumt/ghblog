@@ -13,18 +13,17 @@
   </title>
   {{ partial "head.html" . }}
 </head>
-<body>
-
+<body class="{{ if and .IsPage (eq .Section "post") }}is-article{{ end }}">
   {{- with .Site.Params.githubForkUrl -}}
-	  <!-- fork me on github --->
-	  <!-- see https://github.blog/2008-12-19-github-ribbons/ -->
-	  <a href="{{ . }}" title="{{ . }}" target="_blank">  
-	  <img style="position: fixed; top: 0; right: 0; border: 0; z-index:9999;" 
-		 src="/blog_img/forkme_right_gray.png" 
-		 alt="Fork me on GitHub">
-	  </a>
+    <!-- fork me on github -->
+    <!-- see https://github.blog/2008-12-19-github-ribbons/ -->
+    <a class="github-fork-ribbon" href="{{ . }}" title="{{ . }}" target="_blank" rel="noopener">
+      <img style="position: fixed; top: 0; right: 0; border: 0; z-index: 9999;"
+           src="{{ "blog_img/forkme_right_gray.png" | relURL }}"
+           alt="Fork me on GitHub">
+    </a>
   {{- end -}}
-
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
 
   {{- partial "slideout.html" . -}}
   <div class="container" id="mobile-panel">

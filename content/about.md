@@ -50,8 +50,6 @@ sequenceDiagrams:
 * `MySQL`、`MongoDB`
 * `HTML`、`Javascript`、`jQuery`、`CSS`
 
-<a href="https://stackexchange.com/users/3830865/lucumt"><img src="https://stackexchange.com/users/flair/3830865.png" width="208" height="58" alt="profile for lucumt on Stack Exchange, a network of free, community-driven Q&amp;A sites" title="Profile for lucumt on Stack Exchange, a network of free, community-driven Q&amp;A sites" /></a>
-
 ![Python网络爬虫](/blog_img/about/elance_work_record.png "Python网络爬虫工作截图")
 
 ## 个人信息

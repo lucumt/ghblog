@@ -35,65 +35,65 @@ hideHeaderAndFooter: false
 flowchartDiagrams:
   enable: true
   options: "{
-		'arrow-end': 'block',
-		'element-color': 'black',
-		'fill': 'white',
-		'flowstate': {
-			'approved': {
-				'fill': '#58C4A3',
-				'font-size': 12,
-				'no-text': 'N',
-				'yes-text': 'Y'
-			},
-			'current': {
-				'fill': '#917044',
-				'font-color': 'white',
-				'font-weight': 'bold'
-			},
-			'future': {
-				'fill': '#FFFF99'
-			},
-			'invalid': {
-				'fill': '#6c5696'
-			},
-			'past': {
-				'fill': '#CCCCCC',
-				'font-size': 12
-			},
-			'rejected': {
-				'fill': '#C45879',
-				'font-size': 12,
-				'no-text': 'N',
-				'yes-text': 'Y'
-			},
-			'request': {
-				'fill': '#569656'
-			}
-		},
-		'font-color': 'black',
-		'font-size': 14,
-		'line-color': 'black',
-		'line-length': 50,
-		'line-width': 1,
-		'no-text': 'no',
-		'scale': 1,
-		'symbols': {
-			'end': {
-				'class': 'end-element',
-				'font-color': '#068c30',
-				'font-weight': 'bold'
-			},
-			'start': {
-				'fill': '#8c2106',
-				'font-color': '#068c30',
-				'font-weight': 'bold'
-			}
-		},
-		'text-margin': 10,
-		'width': 1,
-		'x': 5,
-		'y': 10,
-	}"
+        'arrow-end': 'block',
+        'element-color': 'black',
+        'fill': 'white',
+        'flowstate': {
+            'approved': {
+                'fill': '#58C4A3',
+                'font-size': 12,
+                'no-text': 'N',
+                'yes-text': 'Y'
+            },
+            'current': {
+                'fill': '#917044',
+                'font-color': 'white',
+                'font-weight': 'bold'
+            },
+            'future': {
+                'fill': '#FFFF99'
+            },
+            'invalid': {
+                'fill': '#6c5696'
+            },
+            'past': {
+                'fill': '#CCCCCC',
+                'font-size': 12
+            },
+            'rejected': {
+                'fill': '#C45879',
+                'font-size': 12,
+                'no-text': 'N',
+                'yes-text': 'Y'
+            },
+            'request': {
+                'fill': '#569656'
+            }
+        },
+        'font-color': 'black',
+        'font-size': 14,
+        'line-color': 'black',
+        'line-length': 50,
+        'line-width': 1,
+        'no-text': 'no',
+        'scale': 1,
+        'symbols': {
+            'end': {
+                'class': 'end-element',
+                'font-color': '#068c30',
+                'font-weight': 'bold'
+            },
+            'start': {
+                'fill': '#8c2106',
+                'font-color': '#068c30',
+                'font-weight': 'bold'
+            }
+        },
+        'text-margin': 10,
+        'width': 1,
+        'x': 5,
+        'y': 10,
+    }"
 
 sequenceDiagrams: 
   enable: false

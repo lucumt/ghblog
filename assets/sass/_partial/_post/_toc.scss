@@ -1,3 +1,7 @@
+@use "../../variables" as *;
+@use "../../_common/utils" as *;
+
+@mixin post-toc {
 .post-toc {
   position: absolute;
   width: $post-toc-width;
@@ -53,4 +57,5 @@
   .post-toc {
     display: none;
   }
+}
 }

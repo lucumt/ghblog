@@ -1,7 +1,7 @@
 ---
 title: "Kubesphere集成LDAP踩坑记录"
 date: 2022-09-04T09:35:50+08:00
-lastmod: 2022-09-04T09S:35:50+08:00
+lastmod: 2022-09-04T09:35:50+08:00
 draft: false
 keywords: ["kubesphere","Jenkins","持续集成","持续部署","LDAP"]
 description: "简要记录自己Kubesphere集成LDAP中所遇到的坑"

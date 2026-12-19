@@ -4,13 +4,14 @@
 <meta http-equiv="Cache-Control" content="no-transform" />
 <meta http-equiv="Cache-Control" content="no-siteapp" />
 
-<meta name="theme-color" content="#f8f5ec" />
-<meta name="msapplication-navbutton-color" content="#f8f5ec">
+{{- $themeColor := .Site.Params.themeColor | default "#067a92" -}}
+<meta name="theme-color" content="{{ $themeColor }}" />
+<meta name="msapplication-navbutton-color" content="{{ $themeColor }}">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="#f8f5ec">
+<meta name="apple-mobile-web-app-status-bar-style" content="{{ $themeColor }}">
 
 <!-- author & description & keywords  -->
-<meta name="author" content="{{ if .Params.author }}{{ .Params.author | safeHTML }}{{ else }}{{ .Site.Author.name | safeHTML }}{{ end }}" />
+<meta name="author" content="{{ if .Params.author }}{{ .Params.author | safeHTML }}{{ else }}{{ .Site.Params.author.name | safeHTML }}{{ end }}" />
 
 {{- if .Description -}}
   <meta name="description" content="{{ .Description | safeHTML }}" />
@@ -33,7 +34,7 @@
 {{- with .Site.Params.googleVerification -}}<meta name="google-site-verification" content="{{- . -}}" />{{- end -}}
 
 <!-- Site Generator -->
-<meta name="generator" content="Hugo {{- .Site.Hugo.Version -}} with theme even" />
+<meta name="generator" content="Hugo {{- hugo.Version -}} with theme even" />
 
 <!-- Permalink & RSSlink -->
 <link rel="canonical" href="{{- .Permalink -}}" />
@@ -43,11 +44,13 @@
 {{- end -}}
 
 <!-- Favicon and Touch icons -->
-<link rel="apple-touch-icon" sizes="180x180" href="{{- "apple-touch-icon.png" | relURL -}}">
+<link rel="icon" href="{{- "favicon.ico" | relURL -}}" sizes="any">
+<link rel="icon" type="image/svg+xml" href="{{- "favicon.svg" | relURL -}}">
 <link rel="icon" type="image/png" sizes="32x32" href="{{- "favicon-32x32.png" | relURL -}}">
 <link rel="icon" type="image/png" sizes="16x16" href="{{- "favicon-16x16.png" | relURL -}}">
+<link rel="apple-touch-icon" sizes="180x180" href="{{- "apple-touch-icon.png" | relURL -}}">
 <link rel="manifest" href="{{- "manifest.json" | relURL -}}">
-<link rel="mask-icon" href="{{- "safari-pinned-tab.svg" | relURL -}}" color="#5bbad5">
+<link rel="mask-icon" href="{{- "safari-pinned-tab.svg" | relURL -}}" color="#067a92">
 
 <!-- debug -->
 {{- if .Site.Params.debug -}}
@@ -56,7 +59,7 @@
 {{- end -}}
 
 <!-- busuanzi -->
-{{- if and (.Site.Params.busuanzi.enable) (in (slice (getenv "HUGO_ENV") hugo.Environment) "production") -}}
+{{- if .Site.Params.busuanzi.enable -}}
   <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
 {{- end -}}
 

@@ -1,3 +1,6 @@
+@use "../../variables" as *;
+
+@mixin post-code {
 code, pre {
   /* padding: 7px;
   font-size: $code-font-size;*/
@@ -7,10 +10,11 @@ code, pre {
 
 code {
   /*padding: 3px 5px;*/
-  border-radius: 4px;
+  border-radius: var(--radius-xs);
   color: $code-color;
 }
 
 pre[class*=language-] {
    font-size: $code-font-size;
+}
 }

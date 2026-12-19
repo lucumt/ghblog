@@ -1,3 +1,4 @@
+{{- $chartPrimary := .Site.Params.themeColor | default "#067a92" -}}
 {{ $terms := .Data.Terms.ByCount -}}
 {{ $tagCloud := slice -}}
 {{- range $key, $value := $terms -}}
@@ -5,10 +6,26 @@
 {{ end -}}
 <div id="tag_cloud_chart" class="chart_style"></div>
 <div id="tag_heat_chart" class="chart_style"></div>
-<script src="https://code.highcharts.com/highcharts.js"></script>
-<script src="https://code.highcharts.com/modules/wordcloud.js"></script>
-<script src="https://code.highcharts.com/modules/treemap.js"></script>
+<script src="{{ "lib/highcharts/highcharts.js" | relURL }}"></script>
+<script src="{{ "lib/highcharts/modules/wordcloud.js" | relURL }}"></script>
+<script src="{{ "lib/highcharts/modules/treemap.js" | relURL }}"></script>
 <script type="text/javascript">
+const chartPrimaryColor = "{{ $chartPrimary }}";
+Highcharts.setOptions({
+    colors: [chartPrimaryColor, "#2caffe", "#544fc5", "#2aa5bd", "#fe6a35", "#6b8abc", "#d568fb", "#056478", "#fa4b42", "#feb56a"]
+});
+const treemapPalette = [
+  chartPrimaryColor,
+  "#2a8ea6",
+  "#3f7c94",
+  "#056478",
+  "#4b9b84",
+  "#6a9f92",
+  "#5c85a6",
+  "#7b98ad",
+  "#c2a06b",
+  "#b08d6a"
+];
 var getRandomPosition = function getRandomPosition(size) {
   return Math.round((size * (Math.random() + 0.5)) / 2);
 };
@@ -46,7 +63,7 @@ let heatData = cloudData.map(item => {
     ...item,
 	val: item.val,
 	value: item.weight,
-	color: Highcharts.getOptions().colors[((Math.random() * 10 ) << 0)%10]
+	color: treemapPalette[Math.floor(Math.random() * treemapPalette.length)]
   };
 });
 

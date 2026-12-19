@@ -1,3 +1,7 @@
+@use "../variables" as *;
+@use "_footer/social" as *;
+@use "_footer/copyright" as *;
+
 // ==============================
 // Post footer
 // =============================
@@ -5,6 +9,6 @@
 .footer {
   margin-top: $footer-margin-top;
 
-  @import "_footer/social";
-  @import "_footer/copyright";
+  @include footer-social;
+  @include footer-copyright;
 }

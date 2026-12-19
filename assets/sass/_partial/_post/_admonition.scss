@@ -1,3 +1,6 @@
+@use "../../iconfont" as *;
+
+@mixin post-admonition {
 .admonition {
   box-shadow: 0 2px 2px 0 rgba(0,0,0,.14),
       0 1px 5px 0 rgba(0,0,0,.12),
@@ -6,7 +9,7 @@
   margin: .9765em 0;
   padding: 0 .75rem;
   border-left: .25rem solid #448aff;
-  border-radius: .125rem;
+  border-radius: var(--radius-xs);
   overflow: auto;
 
   .admonition-title {
@@ -207,4 +210,5 @@ details.admonition[open] {
   > summary:after {
     transform: rotate(180deg);
   }
+}
 }

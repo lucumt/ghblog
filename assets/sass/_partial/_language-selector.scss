@@ -1,9 +1,12 @@
+@use "sass:color";
+@use "../variables" as *;
+
 .language-selector {
   width: max-content;
 
   .languages-list {
     padding: 0;
-    background: darken($deputy-color, 3%);
+    background: color.adjust($deputy-color, $lightness: -3%);
 
     .language-item {
       display: inline-block;

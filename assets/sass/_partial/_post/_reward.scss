@@ -1,3 +1,6 @@
+@use "../../variables" as *;
+
+@mixin post-reward {
 .post-reward {
   margin-top: 20px;
   padding-top: 10px;
@@ -51,4 +54,5 @@
       height: 200px;
     }
   }
+}
 }

@@ -56,48 +56,48 @@ flowchartDiagrams:
               },
               'flowstate': {
                 'approved': {
-					'fill': '#58C4A3',
-					'font-size': 12
-				},
-				'current': {
-					'fill': '#008080',
-					'font-color': 'white',
-					'font-weight': 'bold'
-				},
-				'future': {
-					'fill': '#8A624A'
-				},
-				'success': {
-					'fill': '#0B6623',
-					'font-color': 'white',
-					'font-weight': 'bold'
-				},
-				'invalid': {
-					'fill': '#6c5696'
-				},
-				'past': {
-					'fill': '#CCCCCC',
-					'font-size': 12
-				},
-				'select': {
-					'fill': '#E1AD01',
-					'font-size': 12,
+                    'fill': '#58C4A3',
+                    'font-size': 12
+                },
+                'current': {
+                    'fill': '#008080',
+                    'font-color': 'white',
+                    'font-weight': 'bold'
+                },
+                'future': {
+                    'fill': '#8A624A'
+                },
+                'success': {
+                    'fill': '#0B6623',
+                    'font-color': 'white',
+                    'font-weight': 'bold'
+                },
+                'invalid': {
+                    'fill': '#6c5696'
+                },
+                'past': {
+                    'fill': '#CCCCCC',
+                    'font-size': 12
+                },
+                'select': {
+                    'fill': '#E1AD01',
+                    'font-size': 12,
                     'yes-text': '是',
                     'no-text': '否'
-				},
-				'rejected': {
-					'fill': '#C45879',
-					'font-size': 12
-				},
-				'request': {
-					'fill': '#569656'
-				},
-				'yellowgreen':{
-					'fill': 'yellowgreen'
-				},
-				'failed':{
-					'fill': '#800020'
-				},
+                },
+                'rejected': {
+                    'fill': '#C45879',
+                    'font-size': 12
+                },
+                'request': {
+                    'fill': '#569656'
+                },
+                'yellowgreen':{
+                    'fill': 'yellowgreen'
+                },
+                'failed':{
+                    'fill': '#800020'
+                },
                 'approved': {'fill': 'peru'}
               }
             }"

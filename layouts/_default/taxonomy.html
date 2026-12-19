@@ -1,4 +1,10 @@
 {{- define "title" }}{{ .Title }} · {{ .Site.Title }}{{ end -}}
 {{- define "content" }}
+  <header class="page-toolbar">
+    <h1 class="page-summary">
+      <span class="page-scope">{{ if eq .Data.Plural "categories" }}分类{{ else }}标签{{ end }} · {{ .Title }}</span>
+      <span>共计 <strong>{{ len .Data.Pages }}</strong> 篇文章</span>
+    </h1>
+  </header>
   {{ partial "taxonomy.html" . }}
 {{- end }}

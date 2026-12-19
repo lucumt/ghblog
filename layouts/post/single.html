@@ -1,79 +1,96 @@
 {{ define "content" -}}
-  <article class="post">
-    <!-- post-header -->
-    <header class="post-header">
-      <h1 class="post-title">{{ .Title }}</h1>
+  {{- $showToc := or .Params.toc (and .Site.Params.toc (ne .Params.toc false)) -}}
+  <article class="post single-post{{ if not $showToc }} no-toc{{ end }}">
+    <div class="post-body">
+      <!-- post-header -->
+      <header class="post-header">
+        <div class="post-card-top">
+          <div class="post-categories">
+            {{- with .Params.categories -}}
+              {{- range . -}}
+                <a class="post-cat" href="{{ "categories" | relLangURL }}/{{ . | urlize }}/">{{ . }}</a>
+              {{- end -}}
+            {{- end }}
+          </div>
+          <span class="post-reading">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg>
+            {{ .ReadingTime }} 分钟阅读
+          </span>
+        </div>
+        <h1 class="post-title">{{ .Title }}</h1>
 
-      <div class="post-meta">
-        <span class="post-time"> {{ .Date.Format (.Site.Params.dateFormatToUse | default "2006-01-02") }} </span>
-        {{ with .Params.categories -}}
-          <div class="post-category">
+        <div class="post-meta">
+          <span class="post-time">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 11h18"></path></svg>
+            <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format (.Site.Params.dateFormatToUse | default "2006-01-02") }}</time>
+          </span>
+          {{- if .Site.Params.moreMeta }}
+            <span class="more-meta"> {{ T "wordCount" .WordCount }} </span>
+          {{- end }}
+          {{ if and (.Site.Params.busuanzi.enable) (.Site.Params.busuanzi.pagePV) -}}
+            {{ $valueSpan := printf `<span id="busuanzi_value_page_pv"><img src="%s" alt="spinner.svg"/></span>` ("img/spinner.svg" | relURL) -}}
+            <span id="busuanzi_container_page_pv" class="more-meta"> {{ printf (T "pagePV") $valueSpan | safeHTML }} </span>
+          {{- end }}
+        </div>
+      </header>
+
+      <!-- Outdated Info Warning -->
+      {{- partial "post/outdated-info-warning.html" . -}}
+
+      <!-- Content -->
+      {{ $class := slice "post-content" }}
+      {{- if eq .Page.Params.centerImage true }}
+        {{ $class = $class | append "image-center" }}
+      {{ end }}
+      {{- if not (eq .Page.Params.borderImage false) }}
+        {{ $class = $class | append "image-border" }}
+      {{ end }}
+      <div class="{{ delimit ($class) " " }}">
+        {{ .Content }}
+      </div>
+
+      <!-- Copyright -->
+      {{- partial "post/copyright.html" . -}}
+
+      <!-- Reward -->
+      {{- partial "post/reward.html" . -}}
+
+      <footer class="post-footer">
+        {{ with .Params.tags -}}
+          <div class="post-tags">
+            <span class="post-tags-label">标签</span>
             {{ range . -}}
-              <a href="{{ "categories" | relLangURL }}/{{ . | urlize }}/"> {{ . }} </a>
+              <a href="{{ "tags" | relLangURL }}/{{ . | urlize }}{{ if $.Site.Params.uglyURLs }}.html{{ else }}/{{ end }}">{{ . }}</a>
             {{ end -}}
           </div>
-        {{- end }}
-        {{- if or .Site.Params.moreMeta .Params.moreMeta }}
-          <span class="more-meta"> {{ T "wordCount" .WordCount }} </span>
-          <span class="more-meta"> {{ T "readingTime" .ReadingTime }} </span>
-        {{- end }}
-        {{ if and (.Site.Params.busuanzi.enable) (.Site.Params.busuanzi.pagePV) (in (slice (getenv "HUGO_ENV") hugo.Environment) "production") -}}
-          {{ $valueSpan := printf `<span id="busuanzi_value_page_pv"><img src="%s" alt="spinner.svg"/></span>` ("img/spinner.svg" | relURL) -}}
-          <span id="busuanzi_container_page_pv" class="more-meta"> {{ printf (T "pagePV") $valueSpan | safeHTML }} </span>
-        {{- end }}
-      </div>
-    </header>
+        {{- end -}}
 
-    <!-- TOC -->
-    {{- partial "post/toc.html" . -}}
-
-    <!-- Outdated Info Warning -->
-    {{- partial "post/outdated-info-warning.html" . -}}
-
-    <!-- Content -->
-	{{ $class := slice "post-content" }}
-	{{- if eq .Page.Params.centerImage true }} 
-	  	{{ $class = $class | append "image-center" }}
-	{{ end }}
-	{{- if not (eq .Page.Params.borderImage false) }} 
-	  	{{ $class = $class | append "image-border" }}
-	{{ end }}
-    <div class="{{ delimit ($class) " " }}">
-	 {{ .Content }}
+        <!-- Post Pagination -->
+        {{- $hasPrev := .NextInSection -}}
+        {{- $hasNext := .PrevInSection -}}
+        <nav class="post-nav{{ if or (not $hasPrev) (not $hasNext) }} nav-single{{ end }}">
+          {{ with .NextInSection -}}
+            <a class="prev" href="{{ .RelPermalink }}">
+              <span class="nav-direction"><i class="iconfont icon-left"></i> {{ T "prevPost" }}</span>
+              <span class="nav-title nav-default">{{ .Title }}</span>
+              <span class="nav-title nav-mobile">{{ T "prevPost" }}</span>
+            </a>
+          {{- end }}
+          {{ with .PrevInSection -}}
+            <a class="next" href="{{ .RelPermalink }}">
+              <span class="nav-direction">{{ T "nextPost" }} <i class="iconfont icon-right"></i></span>
+              <span class="nav-title nav-default">{{ .Title }}</span>
+              <span class="nav-title nav-mobile">{{ T "nextPost" }}</span>
+            </a>
+          {{- end }}
+        </nav>
+      </footer>
     </div>
 
-    <!-- Copyright -->
-    {{- partial "post/copyright.html" . -}}
-
-    <!-- Reward -->
-    {{- partial "post/reward.html" . -}}
-
-    <footer class="post-footer">
-      {{ with .Params.tags -}}
-        <div class="post-tags">
-          {{ range . -}}
-            <a href="{{ "tags" | relLangURL }}/{{ . | urlize }}{{ if $.Site.Params.uglyURLs }}.html{{ else }}/{{ end }}">{{ . }}</a>
-          {{ end -}}
-        </div>
-      {{- end -}}
-
-      <!-- Post Pagination -->
-      <nav class="post-nav">
-        {{ with .NextInSection -}}
-          <a class="prev" href="{{ .RelPermalink }}">
-            <i class="iconfont icon-left"></i>
-            <span class="prev-text nav-default">{{ .Title }}</span>
-            <span class="prev-text nav-mobile">{{ T "prevPost" }}</span>
-          </a>
-        {{- end }}
-        {{ with .PrevInSection -}}
-          <a class="next" href="{{ .RelPermalink }}">
-            <span class="next-text nav-default">{{ .Title }}</span>
-            <span class="next-text nav-mobile">{{ T "nextPost" }}</span>
-            <i class="iconfont icon-right"></i>
-          </a>
-        {{- end }}
-      </nav>
-    </footer>
+    {{- if $showToc }}
+    <aside class="post-sidebar" aria-label="{{ T "toc" }}">
+      {{- partial "post/toc.html" . -}}
+    </aside>
+    {{- end }}
   </article>
 {{- end }}

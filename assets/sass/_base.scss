@@ -1,4 +1,7 @@
-@import '_common/normalize';
+@use "variables" as *;
+@use "_common/utils" as *;
+@use "_common/normalize";
+
 
 html {
   font-size: $global-font-size;

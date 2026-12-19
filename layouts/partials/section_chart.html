@@ -1,3 +1,4 @@
+{{- $chartPrimary := .Site.Params.themeColor | default "#067a92" -}}
 <!-- 按年统计 -->
 {{ $yearAddLineData := slice -}}
 {{ $yearAddDraftLineData := slice -}}
@@ -62,14 +63,15 @@
 <div id="section_month_chart_1" class="chart_style"></div>
 <div id="section_year_chart_2" class="chart_style"></div>
 <div id="section_month_chart_2" class="chart_style"></div>
-<script src="https://code.highcharts.com/highcharts.js"></script>
-<script src="https://code.highcharts.com/highcharts-more.js"></script>
+<script src="{{ "lib/highcharts/highcharts.js" | relURL }}"></script>
+<script src="{{ "lib/highcharts/highcharts-more.js" | relURL }}"></script>
 <script type="text/javascript">
+const chartPrimaryColor = "{{ $chartPrimary }}";
 let sectionYearChartData = [
 {
 	name: {{ if not hugo.IsProduction }} '按年完成' {{ else }}'按年新增'{{ end -}},
 	type: 'column',
-	color:"#16982b",
+	color: chartPrimaryColor,
 	yAxis: 1,
 	data: JSON.parse({{ jsonify $yearAddLineData -}}),
 	tooltip: {
@@ -145,13 +147,13 @@ Highcharts.chart('section_year_chart_1', {
         labels: {
             format: '{value} 篇',
             style: {
-                color: "#16982b"
+                color: chartPrimaryColor
             }
         },
         title: {
             text: '按年新增',
             style: {
-                color:"#16982b"
+                color: chartPrimaryColor
             }
         }
     }],
@@ -251,13 +253,13 @@ Highcharts.chart('section_month_chart_1', {
         labels: {
             format: '{value} 篇',
             style: {
-                color: "#16982b"
+                color: chartPrimaryColor
             }
         },
         title: {
             text: '按月新增',
             style: {
-                color: "#16982b"
+                color: chartPrimaryColor
             }
         }
     }, { // Secondary yAxis
@@ -294,7 +296,7 @@ Highcharts.chart('section_month_chart_1', {
     },
     series: [{
         name: '按月新增',
-		color:"#16982b",
+		color: chartPrimaryColor,
         type: 'column',
         data: JSON.parse({{ jsonify $monthAddData -}}),
         tooltip: {

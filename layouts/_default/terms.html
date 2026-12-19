@@ -4,13 +4,21 @@
   {{ $name := .Data.Plural -}}
   {{ $terms := .Data.Terms.ByCount -}}
   {{ $length := len $terms -}}
-  
+
+  <header class="page-toolbar">
+    {{- if or (eq $name "categories") (eq $name "tags") }}
+    <div class="view-toggle" role="group" aria-label="视图切换">
+      <input id="toggle-on" class="toggle toggle-left" name="toggle" value="false" type="radio" checked>
+      <label for="toggle-on" class="toggle-btn">列表</label>
+      <input id="toggle-off" class="toggle toggle-right" name="toggle" value="true" type="radio">
+      <label for="toggle-off" class="toggle-btn">图表</label>
+    </div>
+    {{- end }}
+    <h1 class="page-summary">共计 <strong>{{ $length }}</strong> {{ if eq $name "categories" }}个分类{{ else }}个标签{{ end }}</h1>
+  </header>
+
   {{ if eq $name "categories" -}}
-		<input id="toggle-on" class="toggle toggle-left" name="toggle" value="false" type="radio" checked>
-		<label for="toggle-on" class="toggle-btn">列表</label>
-		<input id="toggle-off" class="toggle toggle-right" name="toggle" value="true" type="radio">
-		<label for="toggle-off" class="toggle-btn">图表</label>
-		
+
 		<div class="toggle-on-content">
 			<div class="terms">
 			  <div class="terms-title">
@@ -30,18 +38,14 @@
 			  </div>
 			</div>
 		</div>
-		
+
 		<div class="toggle-off-content">
             {{ partial "category_chart.html" . -}}
 		</div>
 
-  
+
   {{- else if eq $name "tags" -}}
-    <input id="toggle-on" class="toggle toggle-left" name="toggle" value="false" type="radio" checked>
-    <label for="toggle-on" class="toggle-btn">列表</label>
-	<input id="toggle-off" class="toggle toggle-right" name="toggle" value="true" type="radio">
-	<label for="toggle-off" class="toggle-btn">图表</label>
-	
+
 	<div class="toggle-on-content">
 		<div class="terms">
 		  <div class="terms-title">
@@ -61,7 +65,7 @@
 		  </div>
 		</div>
 	</div>
-    
+
     <div class="toggle-off-content">
         {{ partial "tag_chart.html" . -}}
 	</div>

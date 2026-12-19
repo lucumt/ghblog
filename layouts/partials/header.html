@@ -6,15 +6,24 @@
       {{ .Site.Title }}
     {{- end -}}
   </a>
+  {{- with .Site.Params.tagline -}}
+    <span class="logo-tagline">{{ . }}</span>
+  {{- end -}}
 </div>
 
 {{ partial "header/language-selector.html" . }}
 
 <nav class="site-navbar">
+  {{- $current := .RelPermalink -}}
+  {{- $sectionMenus := slice "/categories/" "/tags/" -}}
   <ul id="menu" class="menu">
     {{ range .Site.Menus.main -}}
-      <li class="menu-item">
-        <a class="menu-item-link" href="{{ .URL | safeURL }}">{{ .Name }}</a>
+      {{- $active := eq $current .URL -}}
+      {{- if and (in $sectionMenus .URL) (hasPrefix $current .URL) -}}
+        {{- $active = true -}}
+      {{- end -}}
+      <li class="menu-item{{ if $active }} active{{ end }}">
+        <a class="menu-item-link" href="{{ .URL | safeURL }}"{{ if $active }} aria-current="page"{{ end }}{{ if hasPrefix .URL "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Name }}</a>
       </li>
     {{- end }}
   </ul>

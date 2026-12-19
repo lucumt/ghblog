@@ -1,3 +1,5 @@
+@use "../variables" as *;
+
 // ==============================
 // slideout (https://github.com/mango/slideout)
 // ==============================
@@ -7,7 +9,7 @@
   top: 0;
   left: 0px;
   bottom: 0;
-  width: 180px;
+  width: var(--slideout-width);
   min-height: 100vh;
   overflow-y: hidden;
   -webkit-overflow-scrolling: touch;

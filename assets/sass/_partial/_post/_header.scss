@@ -1,3 +1,8 @@
+@use "../../variables" as *;
+@use "../../_common/utils" as *;
+@use "../../_common/animation" as *;
+
+@mixin post-header {
 .post-header {
   margin-bottom: 20px;
 
@@ -43,4 +48,5 @@
     }
 
   }
+}
 }

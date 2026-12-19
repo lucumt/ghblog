@@ -21,10 +21,13 @@ Even.backToTop = function() {
 Even.mobileNavbar = function() {
   const $mobileNav = $('#mobile-navbar');
   const $mobileNavIcon = $('.mobile-navbar-icon');
+  const slideoutWidth = parseInt(
+    getComputedStyle(document.documentElement).getPropertyValue('--slideout-width'), 10
+  ) || 220;
   const slideout = new Slideout({
     'panel': document.getElementById('mobile-panel'),
     'menu': document.getElementById('mobile-menu'),
-    'padding': 180,
+    'padding': slideoutWidth,
     'tolerance': 70,
   });
   slideout.disableTouch();
@@ -49,43 +52,9 @@ Even.mobileNavbar = function() {
 };
 
 Even._initToc = function() {
-  const SPACING = 20;
-  const $toc = $('.post-toc');
-  const $footer = $('.post-footer');
-
-  if ($toc.length) {
-    const minScrollTop = $toc.offset().top - SPACING;
-    const maxScrollTop = $footer.offset().top - $toc.height() - SPACING;
-
-    const tocState = {
-      start: {
-        'position': 'absolute',
-        'top': minScrollTop,
-      },
-      process: {
-        'position': 'fixed',
-        'top': SPACING,
-      },
-      end: {
-        'position': 'absolute',
-        'top': maxScrollTop,
-      },
-    };
-
-    $(window).scroll(function() {
-      const scrollTop = $(window).scrollTop();
-
-      if (scrollTop < minScrollTop) {
-        $toc.css(tocState.start);
-      } else if (scrollTop > maxScrollTop) {
-        $toc.css(tocState.end);
-      } else {
-        $toc.css(tocState.process);
-      }
-    });
-  }
-
-  const HEADERFIX = 30;
+  // NOTE: the TOC is laid out by CSS (sticky sidebar). Only the active
+  // section highlight is handled here.
+  const HEADERFIX = 110;
   const $toclink = $('.toc-link');
   const $headerlink = $('.headerlink');
   const $tocLinkLis = $('.post-toc-content li');

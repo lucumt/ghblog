@@ -1,4 +1,5 @@
 {{- $paginator := .Paginate .Data.Pages .Site.Params.archivePaginate -}}
+{{- $hasDrafts := gt (len (where .Data.Pages "Draft" true)) 0 -}}
 <section id="archive" class="archive">
   {{ if not $paginator.HasPrev -}}
     {{ if eq .Data.Plural "tags" -}}
@@ -17,15 +18,9 @@
       <span class="archive-post-time">
         {{ .Date.Format (.Site.Params.dateFormatToUse | default "2006-01-02") }}
       </span>
-	  <!-- show draft status in none production environment -->
-	  {{- if not hugo.IsProduction -}}
-		  <span class="archive-post-status">
-			  {{ if .Draft }} 
-				 &#9711;
-			  {{ else }}
-				 &#9632;
-			  {{ end }}
-		  </span>
+	  <!-- show status icons only when the list contains draft pages -->
+	  {{- if $hasDrafts -}}
+		  {{ partial "post/status-icon.html" . }}
 	  {{ end }}
       <span class="archive-post-title">
         <a href="{{ .RelPermalink }}" class="archive-post-link">

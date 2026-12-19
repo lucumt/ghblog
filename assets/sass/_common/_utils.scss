@@ -1,3 +1,5 @@
+@use "../variables" as *;
+
 @mixin clearfix() {
   &:before,
   &:after {
@@ -10,13 +12,13 @@
   }
 }
 
-@mixin min-screen($min-width: $global-body-width) {
+@mixin min-screen($min-width: $screen-wide-min) {
    @media screen and (min-width: $min-width) {
      @content;
    }
 }
 
-@mixin max-screen($max-width: $global-body-width) {
+@mixin max-screen($max-width: $screen-mobile-max) {
    @media screen and (max-width: $max-width) {
      @content;
    }
@@ -32,12 +34,12 @@
     transition: background 600ms ease, color 600ms ease;
 }
 
-.toggle-left:checked ~ .toggle-off-content{
+.content:has(.toggle-left:checked) .toggle-off-content {
   display: none;
 }
 
-.toggle-right:checked ~ .toggle-on-content,
-.toggle-right:checked ~ .toggle-off-content .archive-title {
+.content:has(.toggle-right:checked) .toggle-on-content,
+.content:has(.toggle-right:checked) .toggle-off-content .archive-title {
   display: none;
 }
 

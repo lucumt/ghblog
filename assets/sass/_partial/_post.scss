@@ -1,3 +1,12 @@
+@use "../variables" as *;
+@use "_post/header" as *;
+@use "_post/toc" as *;
+@use "_post/content" as *;
+@use "_post/copyright" as *;
+@use "_post/reward" as *;
+@use "_post/footer" as *;
+@use "_post/outdated" as *;
+
 // ==============================
 // Post
 // ==============================
@@ -14,11 +23,11 @@
     border-top: $post-border;
   }
 
-  @import '_post/header';
-  @import '_post/toc';
-  @import '_post/content';
-  @import '_post/copyright';
-  @import '_post/reward';
-  @import '_post/footer';
-  @import '_post/outdated';
+  @include post-header;
+  @include post-toc;
+  @include post-content;
+  @include post-copyright;
+  @include post-reward;
+  @include post-footer;
+  @include post-outdated;
 }

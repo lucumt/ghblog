@@ -1,23 +1,23 @@
-{{ define "main" }}
-	<section>
-	  <div>
-		<form action="{{ "search" | absURL }}">
-		  <input id="search-query" name="s"/>
-		</form>
-		<div id="search-results">
-		 <h3 id="search-results-info">Matching pages</h3>
-		</div>
-	  </div>
-	</section>
-	<script id="search-result-template" type="text/x-js-template">
-	  <div id="summary-${key}" class="search_list">
-		<h4><a href="${link}">${title}</a></h4>
-		<p>${snippet}</p>
-		<small>
-			${ isset tags }<div><b>标签:</b> ${tags}</div>${ end }
-			${ isset categories }<div><b>类别:</b> ${categories}</div>${ end }
-			<span class="post-time"><b>时间:</b> ${date}</span>
-		</small>
-	  </div>
-	</script>
+{{ define "content" }}
+  <section class="search-page">
+    <form class="search-form" action="{{ "search" | absURL }}" role="search">
+      <input id="search-query" name="s" type="search" placeholder="输入关键词，检索文章的标题、正文、标签与分类" autocomplete="off" aria-label="搜索关键词"/>
+      <button type="submit" class="search-submit">搜索</button>
+    </form>
+    <div id="search-results">
+      <h3 id="search-results-info">Matching pages</h3>
+    </div>
+  </section>
+
+  <script id="search-result-template" type="text/x-js-template">
+    <div id="summary-${key}" class="search_list">
+      <h4><a href="${link}">${title}</a></h4>
+      <p>${snippet}</p>
+      <small>
+        ${ isset tags }<div><b>标签:</b> ${tags}</div>${ end }
+        ${ isset categories }<div><b>类别:</b> ${categories}</div>${ end }
+        <span class="post-time"><b>时间:</b> ${date}</span>
+      </small>
+    </div>
+  </script>
 {{ end }}

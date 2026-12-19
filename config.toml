@@ -1,31 +1,31 @@
 baseURL = "http://localhost:1313/"
-languageCode = "en"
+locale = "zh-cn"
 defaultContentLanguage = "zh-cn"                             # en / zh-cn / ... (This field determines which i18n file to use)
 title = "飞狐的部落格"
-preserveTaxonomyNames = true
 enableRobotsTXT = true
 enableEmoji = true
 enableGitInfo = false # use git commit log to generate lastmod record # 可根据 Git 中的提交生成最近更新记录。
 
-# Syntax highlighting by Chroma. NOTE: Don't enable `highlightInClient` and `chroma` at the same time!
-pygmentsOptions = "linenos=table"
-pygmentsCodefences = true
-pygmentsUseClasses = true
-pygmentsCodefencesGuessSyntax = true
-# pygmentsStyle  = "native"
 
 hasCJKLanguage = true     # has chinese/japanese/korean ? # 自动检测是否包含 中文\日文\韩文
-paginate = 10                                              # 首页每页显示的文章数
-disqusShortname = ""      # disqus_shortname
-googleAnalytics = "UA-75123653-1"      # UA-XXXXXXXX-X
 copyright = ""            # default: author.name ↓        # 默认为下面配置的author.name ↓
+
+[pagination]
+  pagerSize = 10
+
+[services.googleAnalytics]
+  id = "UA-75123653-1"
+
+[markup.highlight]
+  codeFences = true
+  guessSyntax = true
+  lineNos = "table"
+  noClasses = false
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
-[sitemap]                 # essential                     # 必需
-  changefreq = "weekly"
-  priority = 0.5
+[sitemap]
   filename = "sitemap.xml"
 
 [[menu.main]]             # config your menu              # 配置目录
@@ -40,22 +40,22 @@ copyright = ""            # default: author.name ↓        # 默认为下面配
   url = "/post/"
 [[menu.main]]
   name = "标签"
-  weight = 30
+  weight = 40
   identifier = "tags"
   url = "/tags/"
 [[menu.main]]
   name = "分类"
-  weight = 40
+  weight = 30
   identifier = "categories"
   url = "/categories/"
 [[menu.main]]
 	name = "搜索"
-	weight = 50
+	weight = 60
 	identifier = "search"
 	url = "/search/"
 [[menu.main]]
 	name = "外链"
-	weight = 50
+	weight = 70
 	identifier = "links"
 	url = "https://tech.lucumt.info"
 [[menu.main]]
@@ -83,6 +83,8 @@ copyright = ""            # default: author.name ↓        # 默认为下面配
   logoTitle = "Rosen's World"        # default: the title value    # 默认值: 上面设置的title值
   keywords = ["Hugo", "theme","even"]
   description = "飞狐的个人博客,博主是一个混迹于帝都的程序猿，主要从事Java、Python和Golang相关的开发工作，欢迎互相交流!"
+  tagline = "记录技术 · 分享思考"
+  themeColor = "#067a92"
 
   # paginate of archives, tags and categories             # 归档、标签、分类每页显示的文章数目，建议修改为一个较大的值
   archivePaginate = 50
@@ -135,7 +137,7 @@ copyright = ""            # default: author.name ↓        # 默认为下面配
   # Show language selector for multilingual site.
   showLanguageSelector = false
   
-  [param.author]                  # essential                     # 必需
+  [params.author]                  # essential                     # 必需
   name = "Rosen Lu"
 
   [params.publicCDN]        # load these files from public cdn                          # 启用公共CDN，需自行定义

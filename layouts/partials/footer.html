@@ -1,50 +1,51 @@
-<div class="social-links">
-  {{- range $name, $path := .Site.Params.social }}
-    {{- if $path }}
-      {{- $realName := slicestr $name 2 }}
-      <a href="{{ $path | safeURL }}" class="iconfont icon-{{ $realName }}" title="{{ $realName }}"></a>
-    {{- end }}
-  {{- end }}
-  {{ if .Site.LanguagePrefix -}}
-    <a href="{{ .Site.LanguagePrefix | absURL }}/index.xml" type="application/rss+xml" class="iconfont icon-rss" title="rss"></a>
-  {{- else -}}
-    <a href="{{ with .OutputFormats.Get "RSS" }}{{ .RelPermalink }}{{ end }}" type="application/rss+xml" class="iconfont icon-rss" title="rss"></a>
-  {{- end }}
-</div>
+<div class="footer-inner">
+  <div class="footer-top">
+    <div class="footer-links-wrap">
+      <h3 class="footer-heading">关注我</h3>
 
-<div class="copyright">
-  <span class="power-by">
-    {{ (printf (T "powered") `<a class="hexo-link" href="https://gohugo.io">Hugo</a>`) | safeHTML }}
-  </span>
-  <span class="division">|</span>
-  <span class="theme-info">
-    {{ T "theme" }} - 
-    <a class="theme-link" href="https://github.com/olOwOlo/hugo-theme-even">Even</a>
-  </span>
+      <div class="social-links">
+        {{- range $name, $path := .Site.Params.social }}
+          {{- if $path }}
+            {{- $realName := slicestr $name 2 }}
+            <a href="{{ $path | safeURL }}" class="iconfont icon-{{ $realName }}" title="{{ $realName }}" aria-label="{{ $realName }}"></a>
+          {{- end }}
+        {{- end }}
+        {{ if .Site.LanguagePrefix -}}
+          <a href="{{ .Site.LanguagePrefix | absURL }}/index.xml" type="application/rss+xml" class="iconfont icon-rss" title="rss" aria-label="rss"></a>
+        {{- else -}}
+          <a href="{{ with .OutputFormats.Get "RSS" }}{{ .RelPermalink }}{{ end }}" type="application/rss+xml" class="iconfont icon-rss" title="rss" aria-label="rss"></a>
+        {{- end }}
+      </div>
+    </div>
+  </div>
 
-  {{ if and (.Site.Params.busuanzi.enable) (in (slice (getenv "HUGO_ENV") hugo.Environment) "production") -}}
-  <div class="busuanzi-footer">
-    {{ $spinner := "img/spinner.svg" | relURL -}}
-    {{ if and .Site.Params.busuanzi.enable .Site.Params.busuanzi.sitePV -}}
-      {{ $valueSpan := printf `<span id="busuanzi_value_site_pv"><img src="%s" alt="spinner.svg"/></span>` $spinner -}}
-      <span id="busuanzi_container_site_pv"> {{ printf (T "sitePV") $valueSpan | safeHTML }} </span>
-      {{ if .Site.Params.busuanzi.siteUV }}<span class="division">|</span>{{ end }}
-    {{- end }}
-    {{ if and .Site.Params.busuanzi.enable .Site.Params.busuanzi.siteUV -}}
-      {{ $valueSpan := printf `<span id="busuanzi_value_site_uv"><img src="%s" alt="spinner.svg"/></span>` $spinner -}}
-      <span id="busuanzi_container_site_uv"> {{ printf (T "siteUV") $valueSpan | safeHTML }} </span>
+  <div class="footer-bottom">
+    <div class="copyright">
+      <span class="copyright-year">
+        &copy;
+        {{- if ne .Site.Params.since (now.Format "2006") }} {{ .Site.Params.since }} - {{ end }}
+        {{ now.Format "2006" }}
+        <span class="copyright-author">{{ if .Site.Copyright }}{{ .Site.Copyright | safeHTML }}{{ else }}{{ .Site.Params.author.name | safeHTML }}{{ end }}</span>
+      </span>
+      <span class="footer-sep">·</span>
+      <span class="power-by">{{ (printf (T "powered") `<a class="hexo-link" href="https://gohugo.io">Hugo</a>`) | safeHTML }}</span>
+      <span class="footer-sep">·</span>
+      <span class="theme-info">{{ T "theme" }} <a class="theme-link" href="https://github.com/olOwOlo/hugo-theme-even">Even</a></span>
+    </div>
+
+    {{ if .Site.Params.busuanzi.enable -}}
+    <div class="busuanzi-footer">
+      {{ $spinner := "img/spinner.svg" | relURL -}}
+      {{ if and .Site.Params.busuanzi.enable .Site.Params.busuanzi.sitePV -}}
+        {{ $valueSpan := printf `<span id="busuanzi_value_site_pv"><img src="%s" alt="spinner.svg"/></span>` $spinner -}}
+        <span id="busuanzi_container_site_pv"> {{ printf (T "sitePV") $valueSpan | safeHTML }} </span>
+        {{ if .Site.Params.busuanzi.siteUV }}<span class="division">|</span>{{ end }}
+      {{- end }}
+      {{ if and .Site.Params.busuanzi.enable .Site.Params.busuanzi.siteUV -}}
+        {{ $valueSpan := printf `<span id="busuanzi_value_site_uv"><img src="%s" alt="spinner.svg"/></span>` $spinner -}}
+        <span id="busuanzi_container_site_uv"> {{ printf (T "siteUV") $valueSpan | safeHTML }} </span>
+      {{- end }}
+    </div>
     {{- end }}
   </div>
-  {{- end }}
-
-  <span class="copyright-year">
-    {{- $current := now.Format "2006" }}
-    &copy; 
-    {{ if ne .Site.Params.since $current -}}
-      {{ .Site.Params.since }} - 
-    {{ end }}
-    {{- $current -}}
-    <span class="heart"><i class="iconfont icon-heart"></i></span><!--
-    --><span>{{if .Site.Copyright }}{{ .Site.Copyright | safeHTML }}{{ else }}{{ .Site.Author.name | safeHTML }}{{ end }}</span>
-  </span>
 </div>

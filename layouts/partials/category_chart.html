@@ -1,3 +1,4 @@
+{{- $chartPrimary := .Site.Params.themeColor | default "#067a92" -}}
 {{- $terms := .Data.Terms.ByCount -}}
 {{- $data := slice -}}
 {{- $heatData := slice -}}
@@ -36,16 +37,32 @@
 {{- end -}}
 <div id="category_heat_chart" class="chart_style"></div>
 <div id="category_bubble_chart" class="chart_style"></div>
-<script src="https://code.highcharts.com/highcharts.js"></script>
-<script src="https://code.highcharts.com/highcharts-more.js"></script>
-<script src="https://code.highcharts.com/modules/treemap.js"></script>
+<script src="{{ "lib/highcharts/highcharts.js" | relURL }}"></script>
+<script src="{{ "lib/highcharts/highcharts-more.js" | relURL }}"></script>
+<script src="{{ "lib/highcharts/modules/treemap.js" | relURL }}"></script>
 <script type="text/javascript">
+const chartPrimaryColor = "{{ $chartPrimary }}";
+Highcharts.setOptions({
+    colors: [chartPrimaryColor, "#2caffe", "#544fc5", "#2aa5bd", "#fe6a35", "#6b8abc", "#d568fb", "#056478", "#fa4b42", "#feb56a"]
+});
+const treemapPalette = [
+  chartPrimaryColor,
+  "#2a8ea6",
+  "#3f7c94",
+  "#056478",
+  "#4b9b84",
+  "#6a9f92",
+  "#5c85a6",
+  "#7b98ad",
+  "#c2a06b",
+  "#b08d6a"
+];
 Highcharts.chart('category_bubble_chart', {
     chart: {
         type: 'packedbubble',
         height: '70%'
     },
-    colors: [ "#16982B","#2caffe", "#544fc5", "#00e272", "#fe6a35"],
+    colors: [chartPrimaryColor, "#2caffe", "#544fc5", "#2aa5bd", "#fe6a35"],
     title: {
         text: '',
     },
@@ -109,7 +126,7 @@ heatData = heatData.map(item => {
     ...item,
 	val: item.value,
 	value: (item.value-heatMin)/(heatMax-heatMin),
-    color: Highcharts.getOptions().colors[(item['color'] + random)%10]
+    color: treemapPalette[(item['color'] + random) % treemapPalette.length]
   };
 });
 Highcharts.chart('category_heat_chart', {

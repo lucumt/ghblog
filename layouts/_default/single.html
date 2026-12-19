@@ -1,7 +1,19 @@
 {{ define "content" -}}
-<article class="post">
-  <div class="post-content">
-    {{ .Content }}
+<article class="post single-post no-toc single-page">
+  <div class="post-body">
+    {{- $isAbout := and .File (eq .File.BaseFileName "about") -}}
+    {{- if not $isAbout }}
+    <header class="post-header">
+      <p class="page-eyebrow">PAGE</p>
+      <h1 class="post-title">{{ .Title }}</h1>
+      {{- if .Description }}
+      <p class="post-description">{{ .Description }}</p>
+      {{- end }}
+    </header>
+    {{- end }}
+    <div class="post-content">
+      {{ .Content }}
+    </div>
   </div>
 </article>
 {{- end }}

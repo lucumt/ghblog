@@ -1,3 +1,6 @@
+@use "../../variables" as *;
+
+@mixin footer-social {
 // ==============================
 // Social
 // =============================
@@ -16,4 +19,5 @@
       color: $theme-color;
     }
   }
+}
 }

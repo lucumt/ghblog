@@ -1,3 +1,7 @@
+@use "sass:color";
+@use "../variables" as *;
+@use "../_common/utils" as *;
+
 // ==============================
 // Archive
 // =============================
@@ -72,11 +76,11 @@
       transform: $archive-post-hover-transform;
 
       .archive-post-time {
-        color: darken($dark-gray, 10%);
+        color: color.adjust($dark-gray, $lightness: -10%);
       }
 
       .archive-post-title .archive-post-link {
-        color: darken($theme-color, 10%);
+        color: color.adjust($theme-color, $lightness: -10%);
       }
     }
   }

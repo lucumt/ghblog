@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Rosen's World">
+  <defs>
+    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="0.55" stop-color="#067a92"/>
+      <stop offset="1" stop-color="#0b7a5d"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#bg)"/>
+  <rect x="4" y="4" width="56" height="56" rx="13" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+  <path fill="#ffffff" d="M12 25 L18.5 9 L28 18.5 L32 14.5 L36 18.5 L45.5 9 L52 25 L32 55 Z"/>
+  <path fill="url(#bg)" d="M20.5 25 L26.5 27.5 L21.5 30.5 Z"/>
+  <path fill="url(#bg)" d="M43.5 25 L37.5 27.5 L42.5 30.5 Z"/>
+</svg>

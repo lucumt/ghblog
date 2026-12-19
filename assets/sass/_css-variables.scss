@@ -1,0 +1,104 @@
+@use "variables" as *;
+
+// ==============================
+// Design tokens (CSS custom properties)
+// ==============================
+// All component styles reference these variables instead of hard-coding
+// colors, fonts, radii or shadows. The palette below is aligned with the
+// light theme used by https://tech.lucumt.info/ (cool blue surfaces,
+// deep navy text, teal primary color and green accent).
+
+:root {
+  // ---------- Brand ----------
+  --color-primary: #{$theme-color};
+  --color-primary-dark: #056478;
+  --color-primary-light: #2aa5bd;
+  --color-primary-soft: rgba(8, 145, 178, 0.09);
+  --color-primary-softer: rgba(8, 145, 178, 0.05);
+  --color-primary-border: rgba(8, 145, 178, 0.24);
+  --color-on-primary: #ffffff;
+  --color-mint: #0b7a5d;
+  --color-success: #0b7a5d;
+  --color-warning: #b45309;
+
+  // ---------- Text ----------
+  --color-heading: #0f1b33;
+  --color-text: #{$global-font-color};
+  --color-text-strong: #0f1b33;
+  --color-text-soft: #42536b;
+  --color-muted: #5d6f88;
+  --color-faint: #8ea0b8;
+
+  // ---------- Surfaces ----------
+  --color-bg: #{$global-background};
+  --color-bg-top: #f7fbff;
+  --color-bg-bottom: #edf3fa;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f7fbff;
+  --color-glass: rgba(248, 251, 255, 0.82);
+  --color-glass-strong: rgba(248, 251, 255, 0.94);
+  --color-border: rgba(21, 42, 74, 0.11);
+  --color-border-strong: rgba(21, 42, 74, 0.18);
+  --color-aurora: rgba(47, 112, 208, 0.06);
+  --color-highlight: rgba(45, 218, 240, 0.28);
+
+  // ---------- Soft sections (hero / footer) ----------
+  // Light, tinted surfaces for the hero and footer blocks.
+  --color-deep: #0f1b33;
+  --color-deep-2: #e6f6fc;
+  --color-deep-3: #e3eef9;
+  --color-on-deep: #0f1b33;
+  --color-on-deep-muted: #42536b;
+  --color-on-deep-faint: #66768c;
+  --color-on-deep-line: rgba(21, 42, 74, 0.08);
+  --color-on-deep-line-strong: rgba(21, 42, 74, 0.14);
+  --color-on-deep-glow: rgba(45, 218, 240, 0.14);
+
+  // ---------- Logo ----------
+  --color-logo-start: #0891b2;
+  --color-logo-end: #0e9f6e;
+
+  // ---------- Code ----------
+  --color-code-bg: #e3eef9;
+  --color-code-border: rgba(21, 42, 74, 0.14);
+  --color-code-inline: #075466;
+  --color-code-inline-bg: #e7f7fb;
+  --color-code-dark: #ffffff;
+  --color-token-key: #1d4ed8;
+  --color-token-str: #0b7a5d;
+  --color-token-com: #7f8ea4;
+  --color-token-num: #c2410c;
+  --color-token-fn: #7c3aed;
+  --color-token-bool: #a21caf;
+  --color-dot-red: #ff6b6b;
+  --color-dot-yellow: #ffd166;
+  --color-dot-green: #6ee7a8;
+
+  // ---------- Typography ----------
+  --font-sans: #{$global-font-family};
+  --font-script: #{$logo-font-family};
+  --font-mono: #{$code-font-family};
+
+  // ---------- Radius ----------
+  --radius-xs: 5px;
+  --radius-sm: 5px;
+  --radius-md: 5px;
+  --radius-lg: 5px;
+  --radius-xl: 5px;
+  --radius-pill: 5px;
+
+  // ---------- Elevation ----------
+  --shadow-xs: 0 1px 2px rgba(20, 53, 93, 0.06);
+  --shadow-sm: 0 8px 22px -16px rgba(20, 53, 93, 0.28);
+  --shadow-md: 0 18px 40px -24px rgba(20, 53, 93, 0.30);
+  --shadow-lg: 0 26px 60px -34px rgba(20, 53, 93, 0.34);
+  --shadow-glow: 0 0 0 6px rgba(8, 145, 178, 0.18);
+
+  // ---------- Layout / motion ----------
+  --container-width: #{$global-body-width};
+  --slideout-width: 220px;
+  --mobile-navbar-height: 56px;
+  --header-blur: 18px;
+  --transition-fast: 160ms ease;
+  --transition-base: 260ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}

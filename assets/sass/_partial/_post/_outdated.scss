@@ -1,3 +1,4 @@
+@mixin post-outdated {
 .post-outdated {
   .hint {
     position: relative;
@@ -19,7 +20,4 @@
     border-color: #f9cf63;
   }
 }
-
-
-
-
+}
