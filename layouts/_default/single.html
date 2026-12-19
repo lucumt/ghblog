@@ -1,8 +1,8 @@
 {{ define "content" -}}
 <article class="post single-post no-toc single-page">
   <div class="post-body">
-    {{- $isAbout := and .File (eq .File.BaseFileName "about") -}}
-    {{- if not $isAbout }}
+    {{- $hidePageHeader := or .Params.hidePageHeader (and .File (eq .File.BaseFileName "about")) -}}
+    {{- if not $hidePageHeader }}
     <header class="post-header">
       <p class="page-eyebrow">PAGE</p>
       <h1 class="post-title">{{ .Title }}</h1>

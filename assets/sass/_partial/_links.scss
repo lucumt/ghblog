@@ -1,0 +1,210 @@
+@use "../variables" as *;
+
+// ==============================
+// Links page
+// ==============================
+
+.single-page .links-page {
+  box-sizing: border-box;
+  color: var(--color-text);
+  line-height: 1.75;
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  // ---------- Hero ----------
+  .links-hero {
+    position: relative;
+    margin: 0 0 24px;
+    padding: 42px;
+    overflow: hidden;
+    isolation: isolate;
+    color: #f2fcff;
+    background:
+      radial-gradient(120% 150% at 88% 0%, rgba(94, 234, 212, 0.26), transparent 55%),
+      linear-gradient(128deg, #04495a 0%, #067a92 54%, #0b7a5d 120%);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+
+    &::before,
+    &::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      pointer-events: none;
+    }
+
+    &::before {
+      width: 400px;
+      height: 400px;
+      top: -200px;
+      right: -110px;
+      box-shadow: 0 0 0 44px rgba(255, 255, 255, 0.04);
+    }
+
+    &::after {
+      width: 260px;
+      height: 260px;
+      bottom: -165px;
+      left: -80px;
+    }
+  }
+
+  .links-eyebrow {
+    margin: 0 0 10px;
+    color: #9ff3e6;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+  }
+
+  .links-title {
+    margin: 0 0 10px;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 700;
+    line-height: 1.28;
+    letter-spacing: -0.02em;
+  }
+
+  .links-lead {
+    max-width: 560px;
+    margin: 0;
+    color: rgba(242, 252, 255, 0.88);
+    font-size: 15.5px;
+    line-height: 1.85;
+  }
+
+  // ---------- Link cards ----------
+  .links-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .links-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 24px 22px 22px;
+    color: var(--color-text-soft);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-xs);
+  }
+
+  .links-card-index {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    color: var(--color-primary);
+    font-family: var(--font-mono);
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1;
+    opacity: 0.1;
+    pointer-events: none;
+  }
+
+  .links-card-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    margin-bottom: 18px;
+    color: #ffffff;
+    background: linear-gradient(135deg, var(--color-logo-start) 0%, var(--color-logo-end) 100%);
+    border-radius: var(--radius-md);
+    box-shadow: 0 12px 24px -16px var(--color-primary);
+
+    svg {
+      display: block;
+    }
+  }
+
+  // Four-class selector overrides the theme's generic .post-content a:hover color.
+  .links-card .links-card-domain {
+    display: inline-block;
+    align-self: flex-start;
+    margin: 0 0 8px;
+    padding: 0;
+    color: var(--color-primary-dark);
+    background: transparent;
+    border: 0;
+    border-radius: 3px;
+    font-family: var(--font-mono);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+    text-decoration: none;
+    word-break: break-word;
+    transition: none;
+
+    &:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 3px;
+    }
+  }
+
+  .links-card-desc {
+    margin: 0;
+    color: var(--color-text-soft);
+    font-size: 14.5px;
+    line-height: 1.8;
+  }
+}
+
+@media screen and (max-width: $screen-tablet) {
+  .single-page .links-page {
+    .links-hero {
+      padding: 32px 28px;
+    }
+
+    .links-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .links-card:last-child {
+      grid-column: 1 / -1;
+    }
+  }
+}
+
+@media screen and (max-width: $screen-phone) {
+  .single-page .links-page {
+    .links-hero {
+      margin-bottom: 20px;
+      padding: 24px 18px;
+    }
+
+    .links-title {
+      font-size: 26px;
+    }
+
+    .links-lead {
+      font-size: 14.5px;
+    }
+
+    .links-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 12px;
+    }
+
+    .links-card,
+    .links-card:last-child {
+      grid-column: auto;
+    }
+  }
+}
