@@ -1233,6 +1233,10 @@ img {
     font-size: 0.86em;
   }
 
+  pre[class*="language-"].line-numbers {
+    padding-left: 3.8em;
+  }
+
   pre code {
     padding: 0;
     color: inherit;
