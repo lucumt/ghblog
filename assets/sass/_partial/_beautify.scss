@@ -707,6 +707,7 @@ img {
 // ---------- Footer ----------
 .footer {
   margin: 54px 0 32px;
+  padding: 0 28px;
 }
 
 .footer-inner {
@@ -854,10 +855,12 @@ img {
 
 // ---------- Article layout ----------
 .single-post {
+  --post-toc-width: 250px;
+  --post-layout-gap: 46px;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 250px;
+  grid-template-columns: minmax(0, 1fr) var(--post-toc-width);
   align-items: start;
-  gap: 46px;
+  gap: var(--post-layout-gap);
   margin: 0;
   padding: 26px 0 0;
   background: transparent;
@@ -869,7 +872,8 @@ img {
   }
 
   &.no-toc {
-    grid-template-columns: minmax(0, 820px);
+    // Keep the article width equal to the body + TOC columns of a page with TOC.
+    grid-template-columns: minmax(0, calc(100% - var(--post-layout-gap)));
     justify-content: center;
   }
 
@@ -2302,6 +2306,7 @@ details.admonition > summary::after {
 
   .footer {
     margin-top: 38px;
+    padding: 0 18px;
   }
 
   .footer-inner {
