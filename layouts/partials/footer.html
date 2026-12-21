@@ -34,18 +34,30 @@
     </div>
 
     {{ if .Site.Params.busuanzi.enable -}}
+      {{- $isPostPage := and .IsPage (eq .Section "post") -}}
+      {{- $isAboutPage := and .IsPage .File (eq .File.BaseFileName "about") -}}
+      {{- if .IsHome -}}
+        {{- if or .Site.Params.busuanzi.sitePV .Site.Params.busuanzi.siteUV }}
     <div class="busuanzi-footer">
       {{ $spinner := "img/spinner.svg" | relURL -}}
-      {{ if and .Site.Params.busuanzi.enable .Site.Params.busuanzi.sitePV -}}
+      {{ if .Site.Params.busuanzi.sitePV -}}
         {{ $valueSpan := printf `<span id="busuanzi_value_site_pv"><img src="%s" alt="spinner.svg"/></span>` $spinner -}}
         <span id="busuanzi_container_site_pv"> {{ printf (T "sitePV") $valueSpan | safeHTML }} </span>
         {{ if .Site.Params.busuanzi.siteUV }}<span class="division">|</span>{{ end }}
       {{- end }}
-      {{ if and .Site.Params.busuanzi.enable .Site.Params.busuanzi.siteUV -}}
+      {{ if .Site.Params.busuanzi.siteUV -}}
         {{ $valueSpan := printf `<span id="busuanzi_value_site_uv"><img src="%s" alt="spinner.svg"/></span>` $spinner -}}
         <span id="busuanzi_container_site_uv"> {{ printf (T "siteUV") $valueSpan | safeHTML }} </span>
       {{- end }}
     </div>
+        {{- end -}}
+      {{- else if and (or $isPostPage $isAboutPage) .Site.Params.busuanzi.pagePV }}
+    <div class="busuanzi-footer">
+      {{ $spinner := "img/spinner.svg" | relURL -}}
+      {{ $valueSpan := printf `<span id="busuanzi_value_page_pv"><img src="%s" alt="spinner.svg"/></span>` $spinner -}}
+      <span id="busuanzi_container_page_pv"> {{ printf (T "pagePV") $valueSpan | safeHTML }} </span>
+    </div>
+      {{- end -}}
     {{- end }}
   </div>
 </div>
