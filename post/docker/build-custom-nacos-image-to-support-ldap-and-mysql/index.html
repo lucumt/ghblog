@@ -55,7 +55,7 @@
 		<meta property="article:modified_time" content="2023-03-24T15:59:58+08:00">
 		<meta property="article:tag" content="Docker">
 		<meta property="article:tag" content="Nacos">
-		<meta property="article:tag" content="Ldap">
+		<meta property="article:tag" content="LDAP">
 
 	<meta itemprop="name" content="构建自定义的Nacos镜像支持MySQL数据源与LDAP认证">
 	<meta itemprop="description" content="Nacos官方的docker镜像不支持LDAP1同时在连接mysql方面在某些版本中会出现No Datasource Set 的异常，而其官方的release版本则很很稳定，同时又支持LDAP。目前部门很多项目都是基于docker部署的，处于简化使用，基于部署维护等原因，我决定通过Dockerfile来构建符合自己要求的nacos镜像，在确保性能稳定的同时也能支持ldap登录。">
@@ -186,7 +186,6 @@
             <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 11h18"></path></svg>
             <time datetime="2023-03-24">2023-03-24</time>
           </span>
-          <span id="busuanzi_container_page_pv" class="more-meta"> <span id="busuanzi_value_page_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次阅读 </span>
         </div>
       </header>
 
@@ -670,10 +669,9 @@ services:
       <span class="theme-info">主题 <a class="theme-link" href="https://github.com/olOwOlo/hugo-theme-even">Even</a></span>
     </div>
 
+    
     <div class="busuanzi-footer">
-      <span id="busuanzi_container_site_pv"> 本站总访问量 <span id="busuanzi_value_site_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次 </span>
-        <span class="division">|</span>
-      <span id="busuanzi_container_site_uv"> 本站总访客数 <span id="busuanzi_value_site_uv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 人 </span>
+      <span id="busuanzi_container_page_pv"> <span id="busuanzi_value_page_pv"><img src="/img/spinner.svg" alt="spinner.svg"/></span> 次阅读 </span>
     </div>
   </div>
 </div>
