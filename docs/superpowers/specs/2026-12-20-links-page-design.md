@@ -54,3 +54,8 @@
 4. 三个站点地址链接直接使用主题链接色（`--color-primary-dark`）显示，去除卡片与链接的鼠标悬停动效（上浮、顶部渐变条、图标缩放、变色、下划线），仅保留 `cursor: pointer` 与键盘 `:focus-visible` 轮廓。
 
 对应移除 `_links.scss` 中 `.links-hero-meta`、`.links-section*`、`.links-card-foot`、`.links-card-action`、`.links-card-arrow` 样式，以及卡片与链接的 `:hover`、`transition` 与 `::before` 规则。
+
+## 后续调整（2026-12-25）
+
+1. 新增第四张卡片：`https://tank.lucumt.info/` — 基于AI开发的网页版坦克大战游戏，在线/离线均可运行（游戏手柄图标，编号 04）。
+2. 卡片增至四张后，网格改为桌面端与平板端均为两列（2×2 排列）、手机端单列，并移除平板端「最后一张卡片占满整行」的规则。
