@@ -39,7 +39,7 @@ sequenceDiagrams:
   <section class="links-hero">
     <p class="links-eyebrow">EXTERNAL LINKS · 外链</p>
     <h1 class="links-title">我的其他站点</h1>
-    <p class="links-lead">除了飞狐的部落格，这里还收录了自己维护的几个站点。</p>
+    <p class="links-lead">除了飞狐的部落格，这里还收录了自己维护的几个站点和几款浏览器小游戏。</p>
   </section>
   <div class="links-grid">
     <article class="links-card">
@@ -66,13 +66,114 @@ sequenceDiagrams:
       <a class="links-card-domain" href="https://digital.lucumt.info" target="_blank" rel="noopener">digital.lucumt.info</a>
       <p class="links-card-desc">自己梦想中的OPC公司</p>
     </article>
-    <article class="links-card">
-      <span class="links-card-index" aria-hidden="true">04</span>
-      <span class="links-card-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" x2="10" y1="11" y2="11"></line><line x1="8" x2="8" y1="9" y2="13"></line><line x1="15" x2="15.01" y1="12" y2="12"></line><line x1="18" x2="18.01" y1="10" y2="10"></line><path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path></svg>
-      </span>
-      <a class="links-card-domain" href="https://tank.lucumt.info/" target="_blank" rel="noopener">tank.lucumt.info</a>
-      <p class="links-card-desc">基于AI开发的网页版坦克大战游戏，在线/离线均可运行</p>
-    </article>
   </div>
+  <section class="links-games" aria-labelledby="links-games-title">
+    <div class="links-section-head">
+      <p class="links-section-eyebrow">GAMES · 小游戏</p>
+      <h2 class="links-section-title" id="links-games-title">浏览器小游戏</h2>
+      <p class="links-section-desc">五款打开浏览器就能玩的纯前端小游戏，均由 AI 生成，无需安装或登录，电脑与手机均可体验。点击「开始游戏」直接进入在线版，点击「操作说明」查看完整的按键与玩法。</p>
+    </div>
+    <div class="game-grid">
+      <article class="game-card">
+        <a class="game-card-media" href="https://tech.lucumt.info/docs/game/shooting/" target="_blank" rel="noopener" aria-label="查看逐光 · RIFT RUNNER 操作说明">
+          <img src="/blog_img/links/game/shooting.jpg" alt="逐光 · RIFT RUNNER 游戏主界面截图" decoding="async" loading="lazy">
+        </a>
+        <div class="game-card-body">
+          <div class="game-card-head">
+            <h3 class="game-card-title"><a href="https://tech.lucumt.info/docs/game/shooting/" target="_blank" rel="noopener">逐光 · RIFT RUNNER</a></h3>
+            <span class="game-card-tag">3D 射击跑酷</span>
+          </div>
+          <p class="game-card-desc">驾驶掠光艇穿过赤漠峡谷，击落行走与飞行的恐龙、回收星核，在随分数不断收紧的龙群围猎中活下来。</p>
+          <div class="game-card-url">
+            <span class="game-card-url-label">访问地址</span>
+            <a href="https://shooting.lucumt.info" target="_blank" rel="noopener">https://shooting.lucumt.info</a>
+          </div>
+          <div class="game-card-actions">
+            <a class="game-btn game-btn-primary" href="https://shooting.lucumt.info" target="_blank" rel="noopener">开始游戏 ↗</a>
+            <a class="game-btn" href="https://tech.lucumt.info/docs/game/shooting/" target="_blank" rel="noopener">操作说明</a>
+          </div>
+        </div>
+      </article>
+      <article class="game-card">
+        <a class="game-card-media" href="https://tech.lucumt.info/docs/game/motorcycle/" target="_blank" rel="noopener" aria-label="查看苍岭天路 · 山道摩托骑行操作说明">
+          <img src="/blog_img/links/game/motorcycle.jpg" alt="苍岭天路 · 山道摩托骑行主界面截图" decoding="async" loading="lazy">
+        </a>
+        <div class="game-card-body">
+          <div class="game-card-head">
+            <h3 class="game-card-title"><a href="https://tech.lucumt.info/docs/game/motorcycle/" target="_blank" rel="noopener">苍岭天路 · 山道摩托骑行</a></h3>
+            <span class="game-card-tag">山道竞速</span>
+          </div>
+          <p class="game-card-desc">伪 3D 山道摩托骑行：穿越悬崖栈道、云脊悬索桥与陡坡发卡弯，避让车流、撞击能量球，在积分耗尽前跑得更远。</p>
+          <div class="game-card-url">
+            <span class="game-card-url-label">访问地址</span>
+            <a href="https://motorcycle.lucumt.info" target="_blank" rel="noopener">https://motorcycle.lucumt.info</a>
+          </div>
+          <div class="game-card-actions">
+            <a class="game-btn game-btn-primary" href="https://motorcycle.lucumt.info" target="_blank" rel="noopener">开始游戏 ↗</a>
+            <a class="game-btn" href="https://tech.lucumt.info/docs/game/motorcycle/" target="_blank" rel="noopener">操作说明</a>
+          </div>
+        </div>
+      </article>
+      <article class="game-card">
+        <a class="game-card-media" href="https://tech.lucumt.info/docs/game/tank-war/" target="_blank" rel="noopener" aria-label="查看坦克大战 · 装甲突击操作说明">
+          <img src="/blog_img/links/game/tank-war.jpg" alt="坦克大战 · 装甲突击游戏画面截图" decoding="async" loading="lazy">
+        </a>
+        <div class="game-card-body">
+          <div class="game-card-head">
+            <h3 class="game-card-title"><a href="https://tech.lucumt.info/docs/game/tank-war/" target="_blank" rel="noopener">坦克大战 · 装甲突击</a></h3>
+            <span class="game-card-tag">俯视角射击</span>
+          </div>
+          <p class="game-card-desc">俯视角坦克对战：在断墙、钢板、水面与灌木之间移动炮塔、瞄准开火，逐关击毁全部敌方坦克，完成三关战役。</p>
+          <div class="game-card-url">
+            <span class="game-card-url-label">访问地址</span>
+            <a href="https://tank.lucumt.info" target="_blank" rel="noopener">https://tank.lucumt.info</a>
+          </div>
+          <div class="game-card-actions">
+            <a class="game-btn game-btn-primary" href="https://tank.lucumt.info" target="_blank" rel="noopener">开始游戏 ↗</a>
+            <a class="game-btn" href="https://tech.lucumt.info/docs/game/tank-war/" target="_blank" rel="noopener">操作说明</a>
+          </div>
+        </div>
+      </article>
+      <article class="game-card">
+        <a class="game-card-media" href="https://tech.lucumt.info/docs/game/plane/" target="_blank" rel="noopener" aria-label="查看苍穹铸翼 · SKYFORGE 操作说明">
+          <img src="/blog_img/links/game/plane.jpg" alt="苍穹铸翼 · SKYFORGE 空战画面截图" decoding="async" loading="lazy">
+        </a>
+        <div class="game-card-body">
+          <div class="game-card-head">
+            <h3 class="game-card-title"><a href="https://tech.lucumt.info/docs/game/plane/" target="_blank" rel="noopener">苍穹铸翼 · SKYFORGE</a></h3>
+            <span class="game-card-tag">3D 空战</span>
+          </div>
+          <p class="game-card-desc">在机库设计自己的战机，从海上航母弹射起飞、穿云迎敌，用探测雷达、一键寻敌与眼镜蛇机动肃清空域。</p>
+          <div class="game-card-url">
+            <span class="game-card-url-label">访问地址</span>
+            <a href="https://plane.lucumt.info" target="_blank" rel="noopener">https://plane.lucumt.info</a>
+          </div>
+          <div class="game-card-actions">
+            <a class="game-btn game-btn-primary" href="https://plane.lucumt.info" target="_blank" rel="noopener">开始游戏 ↗</a>
+            <a class="game-btn" href="https://tech.lucumt.info/docs/game/plane/" target="_blank" rel="noopener">操作说明</a>
+          </div>
+        </div>
+      </article>
+      <article class="game-card">
+        <a class="game-card-media" href="https://tech.lucumt.info/docs/game/boat/" target="_blank" rel="noopener" aria-label="查看逐浪 · TIDEBREAKER 操作说明">
+          <img src="/blog_img/links/game/boat.jpg" alt="逐浪 · TIDEBREAKER 主界面截图" decoding="async" loading="lazy">
+        </a>
+        <div class="game-card-body">
+          <div class="game-card-head">
+            <h3 class="game-card-title"><a href="https://tech.lucumt.info/docs/game/boat/" target="_blank" rel="noopener">逐浪 · TIDEBREAKER</a></h3>
+            <span class="game-card-tag">3D 摩托艇竞速</span>
+          </div>
+          <p class="game-card-desc">十艘摩托艇同线起跑，在六条左右弯道交替的水上赛道中与九艘 AI 赛艇竞速；长按加速冲上 200 km/h，率先冲线者胜。</p>
+          <div class="game-card-url">
+            <span class="game-card-url-label">访问地址</span>
+            <a href="https://boat.lucumt.info" target="_blank" rel="noopener">https://boat.lucumt.info</a>
+          </div>
+          <div class="game-card-actions">
+            <a class="game-btn game-btn-primary" href="https://boat.lucumt.info" target="_blank" rel="noopener">开始游戏 ↗</a>
+            <a class="game-btn" href="https://tech.lucumt.info/docs/game/boat/" target="_blank" rel="noopener">操作说明</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
 </div>
